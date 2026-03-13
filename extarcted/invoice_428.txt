@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 14228
+
+Bill To:
+Doug Jacobs
+Ship To:
+Madrid, Madrid,
+Spain
+Date:
+Ship Mode:
+Balance Due:
+Sep 14 2012
+Standard Class
+$5,328.95
+
+Item Quantity Rate Amount
+
+Tenex Frame, Durable 7 $749.07 $5,243.49
+Furnishings, Furniture, FUR-FU-6255
+
+Subtotal:
+Shipping:
+Total:
+$5,243.49
+$85.46
+$5,328.95
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-DJ13630120-41166

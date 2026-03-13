@@ -1,0 +1,26 @@
+SuperStore INVOICE
+# 7833
+
+Date: Nov 24 2012
+Bill To: Ship To: Ship Mode: First Class
+Russell D'Ascenzo Chimaltenango,
+Chimaltenango, Balance Due: $4,853.53
+Guatemala
+
+Item Quantity Rate Amount
+
+Safco Classic Bookcase, Mobile 4 $1,175.12 $4,700.48
+Bookcases, Furniture, FUR-BO-5761
+
+Subtotal:
+Shipping:
+Total:
+$4,700.48
+$153.05
+$4,853.53
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-RD1993051-41237

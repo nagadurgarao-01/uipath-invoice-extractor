@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 379
+
+Bill To:
+Patricia Hirasaki
+Ship To:
+Ijuí, Rio Grande do
+Sul, Brazil
+Date:
+Ship Mode:
+Balance Due:
+Sep 08 2012
+Standard Class
+$6,935.12
+
+Item Quantity Rate Amount
+
+Dania Classic Bookcase, Traditional 5 $1,369.20 $6,846.00
+Bookcases, Furniture, FUR-BO-3892
+
+Subtotal:
+Shipping:
+Total:
+$6,846.00
+$89.12
+$6,935.12
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-PH1879018-41160

@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 14380
+
+Bill To:
+Trudy Schmidt
+Ship To:
+London, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Jan 10 2013
+Standard Class
+$12,725.04
+
+Item Quantity Rate Amount
+
+Hewlett Fax Machine, High-Speed 7 $2,004.16 $14,029.09
+Copiers, Technology, TEC-CO-4577
+
+Subtotal: $14,029.09
+Discount (10%): $1,402.91
+Shipping: $98.86
+Total: $12,725.04
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2013-TS21655139-41284

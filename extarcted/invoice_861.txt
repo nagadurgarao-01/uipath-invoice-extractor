@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 27994
+
+Bill To:
+Sandra Glassco
+Ship To:
+Gorakhpur, Haryana,
+India
+Date:
+Ship Mode:
+Balance Due:
+Oct 26 2012
+Standard Class
+$11,641.02
+
+Item Quantity Rate Amount
+
+Bush 3-Shelf Cabinet, Metal 9 $1,285.47 $11,569.23
+Bookcases, Furniture, FUR-BO-3615
+
+Subtotal:
+Shipping:
+Total:
+$11,569.23
+$71.79
+$11,641.02
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SG2008058-41208

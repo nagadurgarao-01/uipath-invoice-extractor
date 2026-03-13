@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 13684
+
+Date: Dec 08 2012
+Bill To: Ship To: Ship Mode: First Class
+Matthew Grinstein Lunel, Languedoc-
+Roussillon-Midi- Balance Due: $551.35
+Pyrénées, France
+
+Item Quantity Rate Amount
+
+Harbour Creations Executive Leather Armchair, Red 1 $428.27 $428.27
+Chairs, Furniture, FUR-CH-4532
+
+Subtotal: $428.27
+Discount (10%): $42.83
+Shipping: $165.91
+Total: $551.35
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-MG1765045-41251

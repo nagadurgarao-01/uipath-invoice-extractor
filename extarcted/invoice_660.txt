@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 13682
+
+Date: Dec 08 2012
+Bill To: Ship To: Ship Mode: First Class
+Matthew Grinstein Lunel, Languedoc-
+Roussillon-Midi- Balance Due: $574.75
+Pyrénées, France
+
+Item Quantity Rate Amount
+
+Motorola Audio Dock, with Caller ID 2 $294.73 $589.46
+Phones, Technology, TEC-PH-5249
+
+Subtotal: $589.46
+Discount (15%): $88.42
+Shipping: $73.71
+Total: $574.75
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-MG1765045-41251

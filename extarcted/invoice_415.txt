@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 6773
+
+Bill To:
+Dianna Arnett
+Ship To:
+Sancti Spíritus,
+Sancti Spíritus, Cuba
+Date:
+Ship Mode:
+Balance Due:
+Oct 17 2012
+Second Class
+$2,495.31
+
+Item Quantity Rate Amount
+
+Canon Wireless Fax, Laser 3 $755.81 $2,267.42
+Copiers, Technology, TEC-CO-3710
+
+Subtotal: $2,267.42
+Discount (0.2%): $4.53
+Shipping: $232.42
+Total: $2,495.31
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-DA1345031-41199

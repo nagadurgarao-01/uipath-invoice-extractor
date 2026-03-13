@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 9575
+
+Bill To:
+Justin Hirsh
+Ship To:
+Chinautla,
+Guatemala,
+Guatemala
+Date:
+Ship Mode:
+Balance Due:
+Jul 12 2012
+First Class
+$3,615.21
+
+Item Quantity Rate Amount
+
+Motorola Signal Booster, Cordless 6 $583.92 $3,503.52
+Phones, Technology, TEC-PH-5263
+
+Subtotal:
+Shipping:
+Total:
+$3,503.52
+$111.69
+$3,615.21
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-JH1618051-41102

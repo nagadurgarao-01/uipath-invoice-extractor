@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 1702
+
+Date: Sep 14 2012
+Bill To: Ship To: Ship Mode: First Class
+Steven Cartwright Petrópolis, Rio de
+Janeiro, Brazil Balance Due: $5,301.27
+
+Item Quantity Rate Amount
+
+Barricks Computer Table, Fully Assembled 5 $1,274.24 $6,371.20
+Tables, Furniture, FUR-TA-3341
+
+Subtotal: $6,371.20
+Discount (20%): $1,274.24
+Shipping: $204.31
+Total: $5,301.27
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-SC2072518-41166

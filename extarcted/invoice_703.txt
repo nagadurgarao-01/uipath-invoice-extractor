@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 24650
+
+Bill To:
+Mike Vittorini
+Ship To:
+Nellore, Andhra
+Pradesh, India
+Date:
+Ship Mode:
+Balance Due:
+Mar 20 2012
+Standard Class
+$4,772.09
+
+Item Quantity Rate Amount
+
+HP Ink, Color 6 $780.84 $4,685.04
+Copiers, Technology, TEC-CO-4777
+
+Subtotal:
+Shipping:
+Total:
+$4,685.04
+$87.05
+$4,772.09
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-MV1819058-40988

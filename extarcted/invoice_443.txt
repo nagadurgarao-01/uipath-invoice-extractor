@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 6440
+
+Bill To:
+Emily Ducich
+Ship To:
+Los Mochis, Sinaloa,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+Oct 02 2012
+Standard Class
+$8,757.78
+
+Item Quantity Rate Amount
+
+Panasonic Printer, White 7 $1,236.20 $8,653.40
+Machines, Technology, TEC-MA-5573
+
+Subtotal:
+Shipping:
+Total:
+$8,653.40
+$104.38
+$8,757.78
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-ED1388582-41184

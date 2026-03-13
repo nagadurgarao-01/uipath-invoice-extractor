@@ -1,0 +1,26 @@
+SuperStore INVOICE
+# 49553
+
+Date: Apr 03 2012
+Bill To: Ship To: Ship Mode: First Class
+Dianna Arnett Kinshasa, Kinshasa,
+Democratic Republic Balance Due: $2,748.44
+of the Congo
+
+Item Quantity Rate Amount
+
+Novimex Swivel Stool, Red 4 $657.84 $2,631.36
+Chairs, Furniture, FUR-CH-5413
+
+Subtotal:
+Shipping:
+Total:
+$2,631.36
+$117.08
+$2,748.44
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CG-2012-DA345033-41002

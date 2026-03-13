@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 5179
+
+Date: Oct 14 2012
+Bill To: Ship To: Ship Mode: First Class
+Max Jones Chihuahua,
+Chihuahua, Mexico Balance Due: $1,096.78
+
+Item Quantity Rate Amount
+
+Sharp Fax and Copier, Color 3 $339.40 $1,018.20
+Copiers, Technology, TEC-CO-5993
+
+Subtotal: $1,018.20
+Discount (0.2%): $2.04
+Shipping: $80.62
+Total: $1,096.78
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-MJ1774082-41196

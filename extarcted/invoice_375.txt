@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 21194
+
+Date: Nov 06 2012
+Bill To: Ship To: Ship Mode: Same Day
+Dave Brooks Yangzhou, Jiangsu,
+China Balance Due: $2,731.18
+
+Item Quantity Rate Amount
+
+Samsung Smart Phone, Full Size 2 $1,274.88 $2,549.76
+Phones, Technology, TEC-PH-5840
+
+Subtotal:
+Shipping:
+Total:
+$2,549.76
+$181.42
+$2,731.18
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DB1306027-41219

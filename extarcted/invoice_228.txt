@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 33134
+
+Bill To:
+Barbara Fisher
+Ship To:
+28205, Charlotte,
+North Carolina,
+United States
+Date:
+Ship Mode:
+Balance Due:
+Jul 31 2012
+Standard Class
+$44.03
+
+Item Quantity Rate Amount
+
+Self-Adhesive Address Labels for Typewriters by Universal 3 $17.54 $52.63
+Labels, Office Supplies, OFF-LA-5976
+
+Subtotal: $52.63
+Discount (20%): $10.53
+Shipping: $1.93
+Total: $44.03
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-BF10975140-41121

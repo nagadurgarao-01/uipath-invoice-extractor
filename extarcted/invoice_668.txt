@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 42343
+
+Bill To:
+Maya Herman
+Ship To:
+Soweto, Gauteng,
+South Africa
+Date:
+Ship Mode:
+Balance Due:
+Nov 16 2012
+First Class
+$2,723.64
+
+Item Quantity Rate Amount
+
+StarTech Phone, White 6 $437.58 $2,625.48
+Machines, Technology, TEC-MA-6145
+
+Subtotal:
+Shipping:
+Total:
+$2,625.48
+$98.16
+$2,723.64
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SF-2012-MH7785117-41229

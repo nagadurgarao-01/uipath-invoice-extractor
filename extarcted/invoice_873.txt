@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 523
+
+Bill To:
+Sarah Jordon
+Ship To:
+Monclova, Coahuila,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+Oct 12 2012
+Standard Class
+$1,997.95
+
+Item Quantity Rate Amount
+
+Brother Fax Machine, Digital 3 $635.09 $1,905.26
+Copiers, Technology, TEC-CO-3596
+
+Subtotal: $1,905.26
+Discount (0.2%): $3.81
+Shipping: $96.50
+Total: $1,997.95
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-SJ2021582-41194

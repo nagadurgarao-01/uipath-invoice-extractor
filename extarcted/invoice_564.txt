@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 48487
+
+Date: Aug 29 2012
+Bill To: Ship To: Ship Mode: Same Day
+Joe Kamberova Vladimir, Vladimir,
+Russia Balance Due: $7,396.32
+
+Item Quantity Rate Amount
+
+Chromcraft Computer Table, Adjustable Height 4 $1,782.48 $7,129.92
+Tables, Furniture, FUR-TA-3759
+
+Subtotal:
+Shipping:
+Total:
+$7,129.92
+$266.40
+$7,396.32
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : RS-2012-JK5730108-41150

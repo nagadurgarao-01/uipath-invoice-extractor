@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 15772
+
+Bill To:
+Jack O'Briant
+Ship To:
+Thonon-les-Bains,
+Auvergne-Rhône-
+Alpes, France
+Date:
+Ship Mode:
+Balance Due:
+Jun 12 2012
+Standard Class
+$1,644.15
+
+Item Quantity Rate Amount
+
+Dania Stackable Bookrack, Mobile 4 $437.72 $1,750.90
+Bookcases, Furniture, FUR-BO-3905
+
+Subtotal: $1,750.90
+Discount (10%): $175.09
+Shipping: $68.34
+Total: $1,644.15
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-JO1514545-41072

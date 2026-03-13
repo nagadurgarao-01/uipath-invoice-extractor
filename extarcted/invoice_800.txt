@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 25048
+
+Bill To:
+Ralph Ritter
+Ship To:
+Kanpur, Uttar
+Pradesh, India
+Date:
+Ship Mode:
+Balance Due:
+Oct 12 2012
+Standard Class
+$2,388.62
+
+Item Quantity Rate Amount
+
+KitchenAid Stove, Black 2 $1,139.16 $2,278.32
+Appliances, Office Supplies, OFF-AP-4964
+
+Subtotal:
+Shipping:
+Total:
+$2,278.32
+$110.30
+$2,388.62
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-RR1931558-41194

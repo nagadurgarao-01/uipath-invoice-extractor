@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 16678
+
+Bill To:
+Randy Bradley
+Ship To:
+Pamplona, Navarra,
+Spain
+Date:
+Ship Mode:
+Balance Due:
+Jun 17 2012
+Second Class
+$9,345.88
+
+Item Quantity Rate Amount
+
+Ikea Library with Doors, Metal 5 $1,814.25 $9,071.25
+Bookcases, Furniture, FUR-BO-4860
+
+Subtotal:
+Shipping:
+Total:
+$9,071.25
+$274.63
+$9,345.88
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-RB19330120-41077

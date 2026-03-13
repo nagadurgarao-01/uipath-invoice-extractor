@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 6029
+
+Bill To:
+Michael Kennedy
+Ship To:
+Caracas, Distrito
+Capital, Venezuela
+Date:
+Ship Mode:
+Balance Due:
+Aug 30 2012
+Standard Class
+$1,939.10
+
+Item Quantity Rate Amount
+
+Chromcraft Wood Table, Rectangular 8 $768.14 $6,145.15
+Tables, Furniture, FUR-TA-3779
+
+Subtotal: $6,145.15
+Discount (70%): $4,301.61
+Shipping: $95.56
+Total: $1,939.10
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-MK17905143-41151

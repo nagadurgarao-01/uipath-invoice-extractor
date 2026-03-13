@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 22665
+
+Bill To:
+Maya Herman
+Ship To:
+Bandung, Jawa
+Barat, Indonesia
+Date:
+Ship Mode:
+Balance Due:
+Nov 08 2012
+First Class
+$2,403.47
+
+Item Quantity Rate Amount
+
+Tenex Lockers, Blue 4 $677.78 $2,711.11
+Storage, Office Supplies, OFF-ST-6261
+
+Subtotal: $2,711.11
+Discount (17%): $460.89
+Shipping: $153.25
+Total: $2,403.47
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-MH1778559-41221

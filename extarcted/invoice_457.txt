@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 49650
+
+Bill To:
+Erica Hernandez
+Ship To:
+Dakar, Dakar,
+Senegal
+Date:
+Ship Mode:
+Balance Due:
+Feb 26 2013
+Standard Class
+$1,383.47
+
+Item Quantity Rate Amount
+
+Brother Fax Machine, High-Speed 2 $633.48 $1,266.96
+Copiers, Technology, TEC-CO-3597
+
+Subtotal:
+Shipping:
+Total:
+$1,266.96
+$116.51
+$1,383.47
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SG-2013-EH4005111-41331

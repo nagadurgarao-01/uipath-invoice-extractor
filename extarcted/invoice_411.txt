@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 50607
+
+Bill To:
+Denny Ordway
+Ship To:
+Porto-Novo, Ouémé,
+Benin
+Date:
+Ship Mode:
+Balance Due:
+Sep 20 2012
+Standard Class
+$13,993.97
+
+Item Quantity Rate Amount
+
+Nokia Signal Booster, Full Size 10 $1,377.90 $13,779.00
+Phones, Technology, TEC-PH-5351
+
+Subtotal:
+Shipping:
+Total:
+$13,779.00
+$214.97
+$13,993.97
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : BN-2012-DO343515-41172

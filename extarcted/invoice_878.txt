@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 10963
+
+Bill To:
+Scot Wooten
+Ship To:
+Vienna, Vienna,
+Austria
+Date:
+Ship Mode:
+Balance Due:
+Mar 07 2013
+Second Class
+$5,338.08
+
+Item Quantity Rate Amount
+
+Hewlett Fax Machine, Color 4 $1,285.44 $5,141.76
+Copiers, Technology, TEC-CO-4575
+
+Subtotal:
+Shipping:
+Total:
+$5,141.76
+$196.32
+$5,338.08
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-SW202458-41340

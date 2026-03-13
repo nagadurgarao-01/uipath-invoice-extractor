@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 10403
+
+Date: Oct 16 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Greg Tran Barcelona, Catalonia,
+Spain Balance Due: $1,576.32
+
+Item Quantity Rate Amount
+
+Dania Library with Doors, Metal 2 $723.72 $1,447.44
+Bookcases, Furniture, FUR-BO-3901
+
+Subtotal:
+Shipping:
+Total:
+$1,447.44
+$128.88
+$1,576.32
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-GT14710120-41198

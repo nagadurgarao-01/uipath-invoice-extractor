@@ -1,0 +1,22 @@
+SuperStore INVOICE
+# 42617
+
+Date: Mar 10 2012
+Bill To: Ship To: Ship Mode: Second Class
+Peter McVee Tehran, Tehran, Iran
+Balance Due: $928.52
+
+Item Quantity Rate Amount
+
+Motorola Smart Phone, Full Size 1 $642.69 $642.69
+Phones, Technology, TEC-PH-5268
+
+Subtotal: $642.69
+Shipping: $285.83
+Total: $928.52
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IR-2012-PM913560-40978

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 4855
+
+Bill To:
+Katrina Edelman
+Ship To:
+Curitiba, Parana,
+Brazil
+Date:
+Ship Mode:
+Balance Due:
+Oct 05 2012
+Second Class
+$15,223.28
+
+Item Quantity Rate Amount
+
+Novimex Executive Leather Armchair, Red 7 $2,147.60 $15,033.20
+Chairs, Furniture, FUR-CH-5380
+
+Subtotal:
+Shipping:
+Total:
+$15,033.20
+$190.08
+$15,223.28
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-KE1642018-41187

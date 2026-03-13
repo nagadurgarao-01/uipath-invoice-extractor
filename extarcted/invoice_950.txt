@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 10342
+
+Bill To:
+Thomas Boland
+Ship To:
+Taverny, Ile-de-
+France, France
+Date:
+Ship Mode:
+Balance Due:
+Aug 25 2012
+Same Day
+$985.06
+
+Item Quantity Rate Amount
+
+Canon Fax Machine, High-Speed 2 $538.20 $1,076.41
+Copiers, Technology, TEC-CO-3688
+
+Subtotal: $1,076.41
+Discount (15%): $161.46
+Shipping: $70.11
+Total: $985.06
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-TB2117545-41146

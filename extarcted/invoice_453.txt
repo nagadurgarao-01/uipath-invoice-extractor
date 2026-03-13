@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 27070
+
+Bill To:
+Erica Hackney
+Ship To:
+Pune, Maharashtra,
+India
+Date:
+Ship Mode:
+Balance Due:
+Oct 05 2012
+Standard Class
+$1,323.03
+
+Item Quantity Rate Amount
+
+Cisco Speaker Phone, with Caller ID 3 $415.44 $1,246.32
+Phones, Technology, TEC-PH-3818
+
+Subtotal:
+Shipping:
+Total:
+$1,246.32
+$76.71
+$1,323.03
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-EH1399058-41187

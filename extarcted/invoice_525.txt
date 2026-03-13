@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 44795
+
+Bill To:
+Jamie Frazer
+Ship To:
+Beykoz, Istanbul,
+Turkey
+Date:
+Ship Mode:
+Balance Due:
+Jul 31 2012
+Standard Class
+$4,938.15
+
+Item Quantity Rate Amount
+
+Office Star Executive Leather Armchair, Adjustable 8 $1,503.74 $12,029.95
+Chairs, Furniture, FUR-CH-5441
+
+Subtotal: $12,029.95
+Discount (60%): $7,217.97
+Shipping: $126.17
+Total: $4,938.15
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : TU-2012-JF5190134-41121

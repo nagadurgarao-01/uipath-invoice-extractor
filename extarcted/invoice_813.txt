@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 22988
+
+Date: Feb 24 2013
+Bill To: Ship To: Ship Mode: Standard Class
+Richard Eichhorn Mackay, Queensland,
+Australia Balance Due: $1,381.94
+
+Item Quantity Rate Amount
+
+Safco Library with Doors, Metal 2 $700.65 $1,401.30
+Bookcases, Furniture, FUR-BO-5785
+
+Subtotal: $1,401.30
+Discount (10%): $140.13
+Shipping: $120.77
+Total: $1,381.94
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-RE194507-41329

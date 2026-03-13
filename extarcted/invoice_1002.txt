@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 5434
+
+Bill To:
+Yana Sorensen
+Ship To:
+Matagalpa,
+Matagalpa, Nicaragua
+Date:
+Ship Mode:
+Balance Due:
+May 31 2012
+Standard Class
+$1,031.66
+
+Item Quantity Rate Amount
+
+Dania Library with Doors, Metal 2 $482.48 $964.96
+Bookcases, Furniture, FUR-BO-3901
+
+Subtotal:
+Shipping:
+Total:
+$964.96
+$66.70
+$1,031.66
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-YS2188093-41060

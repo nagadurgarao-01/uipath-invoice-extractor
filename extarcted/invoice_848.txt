@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 4993
+
+Bill To:
+Russell Applegate
+Ship To:
+Itamaraju, Bahia,
+Brazil
+Date:
+Ship Mode:
+Balance Due:
+Nov 13 2012
+First Class
+$3,134.35
+
+Item Quantity Rate Amount
+
+Hamilton Beach Refrigerator, Red 3 $1,000.26 $3,000.78
+Appliances, Office Supplies, OFF-AP-4502
+
+Subtotal:
+Shipping:
+Total:
+$3,000.78
+$133.57
+$3,134.35
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-RA1991518-41226

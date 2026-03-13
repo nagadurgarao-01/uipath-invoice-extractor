@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 19346
+
+Bill To:
+Daniel Raglin
+Ship To:
+Berlin, Berlin,
+Germany
+Date:
+Ship Mode:
+Balance Due:
+Jun 27 2012
+Standard Class
+$1,128.34
+
+Item Quantity Rate Amount
+
+Ikea Classic Bookcase, Mobile 2 $662.83 $1,325.66
+Bookcases, Furniture, FUR-BO-4849
+
+Subtotal: $1,325.66
+Discount (20%): $265.13
+Shipping: $67.81
+Total: $1,128.34
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-DR1294048-41087

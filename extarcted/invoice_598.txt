@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 24476
+
+Bill To:
+Katherine Nockton
+Ship To:
+Semarang, Jawa
+Tengah, Indonesia
+Date:
+Ship Mode:
+Balance Due:
+Oct 25 2012
+Standard Class
+$2,534.14
+
+Item Quantity Rate Amount
+
+Canon Fax Machine, High-Speed 3 $883.29 $2,649.86
+Copiers, Technology, TEC-CO-3688
+
+Subtotal: $2,649.86
+Discount (7%): $185.49
+Shipping: $69.77
+Total: $2,534.14
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-KN1639059-41207

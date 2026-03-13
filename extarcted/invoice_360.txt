@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 28046
+
+Bill To:
+Dan Lawera
+Ship To:
+Brisbane,
+Queensland,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Jan 10 2012
+First Class
+$13,603.20
+
+Item Quantity Rate Amount
+
+Nokia Smart Phone, with Caller ID 5 $2,875.10 $14,375.48
+Phones, Technology, TEC-PH-5356
+
+Subtotal: $14,375.48
+Discount (10%): $1,437.55
+Shipping: $665.27
+Total: $13,603.20
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DL128657-40918

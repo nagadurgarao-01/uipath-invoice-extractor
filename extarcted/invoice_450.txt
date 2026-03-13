@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 46049
+
+Bill To:
+Eric Murdock
+Ship To:
+Casablanca, Grand
+Casablanca, Morocco
+Date:
+Ship Mode:
+Balance Due:
+Feb 12 2012
+First Class
+$2,928.42
+
+Item Quantity Rate Amount
+
+SAFCO Swivel Stool, Adjustable 4 $681.72 $2,726.88
+Chairs, Furniture, FUR-CH-5805
+
+Subtotal:
+Shipping:
+Total:
+$2,726.88
+$201.54
+$2,928.42
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MO-2012-EM396086-40951

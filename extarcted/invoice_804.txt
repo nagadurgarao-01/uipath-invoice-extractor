@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 24452
+
+Date: Jun 02 2012
+Bill To: Ship To: Ship Mode: First Class
+Randy Ferguson Jiangyan, Jiangsu,
+China Balance Due: $2,149.47
+
+Item Quantity Rate Amount
+
+Lesro Wood Table, Adjustable Height 3 $986.20 $2,958.61
+Tables, Furniture, FUR-TA-5071
+
+Subtotal: $2,958.61
+Discount (30%): $887.58
+Shipping: $78.44
+Total: $2,149.47
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-RF1934527-41062

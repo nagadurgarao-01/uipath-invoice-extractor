@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 30303
+
+Bill To:
+Jill Matthias
+Ship To:
+Whangarei,
+Northland, New
+Zealand
+Date:
+Ship Mode:
+Balance Due:
+May 13 2012
+Second Class
+$7,520.37
+
+Item Quantity Rate Amount
+
+SAFCO Executive Leather Armchair, Black 4 $1,836.00 $7,344.00
+Chairs, Furniture, FUR-CH-5774
+
+Subtotal:
+Shipping:
+Total:
+$7,344.00
+$176.37
+$7,520.37
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JM1558092-41042

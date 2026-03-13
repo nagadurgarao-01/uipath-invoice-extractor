@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 36943
+
+Bill To:
+Andrew Gjertsen
+Ship To:
+22304, Alexandria,
+Virginia, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Jan 03 2013
+Standard Class
+$2,711.23
+
+Item Quantity Rate Amount
+
+DAX Wood Document Frame 14 $192.22 $2,691.08
+Furnishings, Furniture, FUR-FU-3924
+
+Subtotal:
+Shipping:
+Total:
+$2,691.08
+$20.15
+$2,711.23
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2013-AG10495140-41277

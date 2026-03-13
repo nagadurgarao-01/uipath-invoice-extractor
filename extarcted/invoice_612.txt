@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 22588
+
+Bill To:
+Kunst Miller
+Ship To:
+Kota Kinabalu,
+Sabah, Malaysia
+Date:
+Ship Mode:
+Balance Due:
+May 22 2012
+Same Day
+$1,941.11
+
+Item Quantity Rate Amount
+
+SAFCO Executive Leather Armchair, Black 2 $918.00 $1,836.00
+Chairs, Furniture, FUR-CH-5774
+
+Subtotal:
+Shipping:
+Total:
+$1,836.00
+$105.11
+$1,941.11
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-KM1672078-41051

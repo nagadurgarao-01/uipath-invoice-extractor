@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 21586
+
+Date: May 01 2012
+Bill To: Ship To: Ship Mode: First Class
+Jason Klamczynski Suzhou, Anhui,
+China Balance Due: $17,276.47
+
+Item Quantity Rate Amount
+
+SAFCO Executive Leather Armchair, Black 6 $2,754.00 $16,524.00
+Chairs, Furniture, FUR-CH-5774
+
+Subtotal:
+Shipping:
+Total:
+$16,524.00
+$752.47
+$17,276.47
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JK1532527-41030

@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 29146
+
+Date: Mar 07 2012
+Bill To: Ship To: Ship Mode: Second Class
+Jim Radford Ballarat, Victoria,
+Australia Balance Due: $5,565.83
+
+Item Quantity Rate Amount
+
+Apple Signal Booster, with Caller ID 7 $860.90 $6,026.27
+Phones, Technology, TEC-PH-3146
+
+Subtotal: $6,026.27
+Discount (10%): $602.63
+Shipping: $142.19
+Total: $5,565.83
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JR156707-40975

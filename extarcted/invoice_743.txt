@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 13789
+
+Bill To:
+Nora Preis
+Ship To:
+Fuengirola,
+Andalusía, Spain
+Date:
+Ship Mode:
+Balance Due:
+Nov 24 2012
+Standard Class
+$6,596.55
+
+Item Quantity Rate Amount
+
+Belkin Router, USB 5 $1,294.80 $6,474.00
+Accessories, Technology, TEC-AC-3405
+
+Subtotal:
+Shipping:
+Total:
+$6,474.00
+$122.55
+$6,596.55
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-NP18700120-41237

@@ -1,0 +1,26 @@
+SuperStore INVOICE
+# 50394
+
+Date: Feb 10 2012
+Bill To: Ship To: Ship Mode: Second Class
+John Huston Port Elizabeth,
+Eastern Cape, South Balance Due: $5,885.79
+Africa
+
+Item Quantity Rate Amount
+
+Cisco Headset, Full Size 8 $717.84 $5,742.72
+Phones, Technology, TEC-PH-3791
+
+Subtotal:
+Shipping:
+Total:
+$5,742.72
+$143.07
+$5,885.79
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SF-2012-JH5820117-40949

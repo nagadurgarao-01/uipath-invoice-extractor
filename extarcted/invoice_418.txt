@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 15501
+
+Bill To:
+Dianna Wilson
+Ship To:
+Brest, Brittany,
+France
+Date:
+Ship Mode:
+Balance Due:
+Sep 11 2012
+First Class
+$9,454.21
+
+Item Quantity Rate Amount
+
+Fiskars Shears, High Speed 14 $666.96 $9,337.44
+Supplies, Office Supplies, OFF-SU-4320
+
+Subtotal:
+Shipping:
+Total:
+$9,337.44
+$116.77
+$9,454.21
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-DW1348045-41163

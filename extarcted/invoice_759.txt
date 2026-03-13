@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 26021
+
+Date: Mar 17 2012
+Bill To: Ship To: Ship Mode: Second Class
+Patrick O'Donnell Manila, National
+Capital, Philippines Balance Due: $4,237.49
+
+Item Quantity Rate Amount
+
+Hamilton Beach Blender, Silver 9 $543.46 $4,891.10
+Appliances, Office Supplies, OFF-AP-4491
+
+Subtotal: $4,891.10
+Discount (15%): $733.67
+Shipping: $80.06
+Total: $4,237.49
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-PO18865102-40985

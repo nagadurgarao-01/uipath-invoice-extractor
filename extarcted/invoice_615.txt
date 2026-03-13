@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 2642
+
+Bill To:
+Larry Hughes
+Ship To:
+Santo Domingo,
+Santo Domingo,
+Dominican Republic
+Date:
+Ship Mode:
+Balance Due:
+Aug 08 2012
+Same Day
+$8,981.34
+
+Item Quantity Rate Amount
+
+Hoover Stove, Red 6 $1,819.10 $10,914.62
+Appliances, Office Supplies, OFF-AP-4743
+
+Subtotal: $10,914.62
+Discount (20%): $2,182.92
+Shipping: $249.64
+Total: $8,981.34
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-LH1675036-41129

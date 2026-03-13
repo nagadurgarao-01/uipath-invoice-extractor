@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 35319
+
+Bill To:
+Anna Andreadi
+Ship To:
+19013, Chester,
+Pennsylvania, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Jun 21 2012
+Standard Class
+$3,077.05
+
+Item Quantity Rate Amount
+
+Hon Deluxe Fabric Upholstered Stacking Chairs, Rounded Back 5 $853.93 $4,269.65
+Chairs, Furniture, FUR-CH-4650
+
+Subtotal: $4,269.65
+Discount (30%): $1,280.90
+Shipping: $88.30
+Total: $3,077.05
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AA10645140-41081

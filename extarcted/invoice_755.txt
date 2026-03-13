@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 28726
+
+Bill To:
+Patrick Jones
+Ship To:
+Geelong, Victoria,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Oct 20 2012
+Standard Class
+$4,795.36
+
+Item Quantity Rate Amount
+
+Dania Library with Doors, Metal 4 $1,302.70 $5,210.78
+Bookcases, Furniture, FUR-BO-3901
+
+Subtotal: $5,210.78
+Discount (10%): $521.08
+Shipping: $105.66
+Total: $4,795.36
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-PJ188357-41202

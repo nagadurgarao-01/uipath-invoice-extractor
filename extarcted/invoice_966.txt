@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 16794
+
+Date: Apr 17 2012
+Bill To: Ship To: Ship Mode: Second Class
+Tom Stivers Brindisi, Apulia, Italy
+Balance Due: $1,303.38
+
+Item Quantity Rate Amount
+
+Eldon Lockers, Blue 4 $474.98 $1,899.94
+Storage, Office Supplies, OFF-ST-4078
+
+Subtotal: $1,899.94
+Discount (40%): $759.98
+Shipping: $163.42
+Total: $1,303.38
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-TS2143064-41016

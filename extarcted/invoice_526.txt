@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 23581
+
+Date: Oct 02 2012
+Bill To: Ship To: Ship Mode: Same Day
+Jamie Kunitz Alice Springs,
+Northern Territory, Balance Due: $3,612.31
+Australia
+
+Item Quantity Rate Amount
+
+Motorola Audio Dock, with Caller ID 5 $780.17 $3,900.83
+Phones, Technology, TEC-PH-5249
+
+Subtotal: $3,900.83
+Discount (10%): $390.08
+Shipping: $101.56
+Total: $3,612.31
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JK152057-41184

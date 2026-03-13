@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 30585
+
+Bill To:
+Troy Staebel
+Ship To:
+Paraparaumu,
+Wellington, New
+Zealand
+Date:
+Ship Mode:
+Balance Due:
+Jan 31 2012
+Standard Class
+$7,773.25
+
+Item Quantity Rate Amount
+
+Barricks Computer Table, Fully Assembled 4 $1,917.24 $7,668.96
+Tables, Furniture, FUR-TA-3341
+
+Subtotal:
+Shipping:
+Total:
+$7,668.96
+$104.29
+$7,773.25
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-TS2161092-40939

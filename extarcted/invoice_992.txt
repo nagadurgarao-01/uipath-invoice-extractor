@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 22655
+
+Date: Nov 17 2012
+Bill To: Ship To: Ship Mode: Second Class
+Valerie Takahito Handan, Hebei, China
+Balance Due: $6,590.50
+
+Item Quantity Rate Amount
+
+Hon Rocking Chair, Adjustable 7 $931.77 $6,522.39
+Chairs, Furniture, FUR-CH-4681
+
+Subtotal:
+Shipping:
+Total:
+$6,522.39
+$68.11
+$6,590.50
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-VT2170027-41230

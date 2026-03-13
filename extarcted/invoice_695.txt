@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 7142
+
+Date: Dec 19 2012
+Bill To: Ship To: Ship Mode: Second Class
+Mick Brown San Luis Potosí, San
+Luis Potosí, Mexico Balance Due: $1,668.29
+
+Item Quantity Rate Amount
+
+Bush Classic Bookcase, Pine 3 $662.45 $1,987.34
+Bookcases, Furniture, FUR-BO-3626
+
+Subtotal: $1,987.34
+Discount (20%): $397.47
+Shipping: $78.42
+Total: $1,668.29
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-MB1808582-41262

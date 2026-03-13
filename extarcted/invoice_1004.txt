@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 31061
+
+Bill To:
+Yoseph Carroll
+Ship To:
+Manukau City,
+Auckland, New
+Zealand
+Date:
+Ship Mode:
+Balance Due:
+Nov 30 2012
+Standard Class
+$2,921.43
+
+Item Quantity Rate Amount
+
+Bevis Computer Table, Adjustable Height 4 $1,181.02 $4,724.06
+Tables, Furniture, FUR-TA-3417
+
+Subtotal: $4,724.06
+Discount (40%): $1,889.62
+Shipping: $86.99
+Total: $2,921.43
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-YC2189592-41243

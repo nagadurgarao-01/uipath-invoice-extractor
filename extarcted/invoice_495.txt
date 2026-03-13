@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 22023
+
+Date: Sep 06 2012
+Bill To: Ship To: Ship Mode: First Class
+Greg Tran Vadodara, Gujarat,
+India Balance Due: $2,245.57
+
+Item Quantity Rate Amount
+
+Motorola Speaker Phone, Full Size 4 $524.28 $2,097.12
+Phones, Technology, TEC-PH-5271
+
+Subtotal:
+Shipping:
+Total:
+$2,097.12
+$148.45
+$2,245.57
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-GT1471058-41158

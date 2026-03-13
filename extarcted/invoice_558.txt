@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 9873
+
+Date: Oct 09 2012
+Bill To: Ship To: Ship Mode: Second Class
+Jim Kriz Santo Domingo,
+Santo Domingo, Balance Due: $4,411.21
+Dominican Republic
+
+Item Quantity Rate Amount
+
+Hamilton Beach Microwave, Red 6 $904.03 $5,424.19
+Appliances, Office Supplies, OFF-AP-4498
+
+Subtotal: $5,424.19
+Discount (20%): $1,084.84
+Shipping: $71.86
+Total: $4,411.21
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-JK1564036-41191

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 10670
+
+Bill To:
+Alice McCarthy
+Ship To:
+Harrogate, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Aug 15 2012
+Standard Class
+$31,604.76
+
+Item Quantity Rate Amount
+
+Nokia Smart Phone, Cordless 7 $4,453.05 $31,171.35
+Phones, Technology, TEC-PH-5354
+
+Subtotal:
+Shipping:
+Total:
+$31,171.35
+$433.41
+$31,604.76
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-AM10360139-41136

@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 29256
+
+Date: Sep 24 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Peter Fuller Sydney, New South
+Wales, Australia Balance Due: $18,341.07
+
+Item Quantity Rate Amount
+
+Novimex Executive Leather Armchair, Black 7 $2,885.09 $20,195.60
+Chairs, Furniture, FUR-CH-5379
+
+Subtotal: $20,195.60
+Discount (10%): $2,019.56
+Shipping: $165.03
+Total: $18,341.07
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-PF191207-41176

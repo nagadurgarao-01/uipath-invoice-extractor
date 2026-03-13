@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 38989
+
+Bill To:
+Arianne Irving
+Ship To:
+94513, Brentwood,
+California, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Dec 28 2012
+Standard Class
+$540.70
+
+Item Quantity Rate Amount
+
+Alphabetical Labels for Top Tab Filing 6 $88.80 $532.80
+Labels, Office Supplies, OFF-LA-3083
+
+Subtotal: $532.80
+Shipping: $7.90
+Total: $540.70
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AI10855140-41271

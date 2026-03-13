@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 30191
+
+Bill To:
+Phillip Breyer
+Ship To:
+Taipei, Taipei City,
+Taiwan
+Date:
+Ship Mode:
+Balance Due:
+Dec 16 2012
+First Class
+$4,155.89
+
+Item Quantity Rate Amount
+
+Lesro Conference Table, with Bottom Storage 2 $1,715.16 $3,430.32
+Tables, Furniture, FUR-TA-5060
+
+Subtotal:
+Shipping:
+Total:
+$3,430.32
+$725.57
+$4,155.89
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-PB19210127-41259

@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 22563
+
+Date: Feb 09 2013
+Bill To: Ship To: Ship Mode: First Class
+Michelle Arnett Medan, Sumatera
+Utara, Indonesia Balance Due: $2,459.40
+
+Item Quantity Rate Amount
+
+Harbour Creations Chairmat, Black 8 $406.29 $3,250.31
+Chairs, Furniture, FUR-CH-4523
+
+Subtotal: $3,250.31
+Discount (27%): $877.58
+Shipping: $86.67
+Total: $2,459.40
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-MA1799559-41314

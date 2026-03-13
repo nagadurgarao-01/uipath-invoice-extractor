@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 18927
+
+Bill To:
+Gary Zandusky
+Ship To:
+Hardenberg,
+Overijssel,
+Netherlands
+Date:
+Ship Mode:
+Balance Due:
+Feb 15 2012
+Standard Class
+$1,827.54
+
+Item Quantity Rate Amount
+
+Sauder Classic Bookcase, Pine 4 $874.68 $3,498.72
+Bookcases, Furniture, FUR-BO-5950
+
+Subtotal: $3,498.72
+Discount (50%): $1,749.36
+Shipping: $78.18
+Total: $1,827.54
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-GZ1447091-40954

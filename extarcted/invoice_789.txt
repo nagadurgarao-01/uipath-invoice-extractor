@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 11501
+
+Bill To:
+Phillip Breyer
+Ship To:
+Coventry, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Feb 22 2013
+First Class
+$1,159.25
+
+Item Quantity Rate Amount
+
+SanDisk Router, USB 2 $513.12 $1,026.24
+Accessories, Technology, TEC-AC-5897
+
+Subtotal:
+Shipping:
+Total:
+$1,026.24
+$133.01
+$1,159.25
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-PB19210139-41327

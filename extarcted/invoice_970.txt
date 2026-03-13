@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 2967
+
+Bill To:
+Tom Zandusky
+Ship To:
+Santo Domingo,
+Santo Domingo,
+Dominican Republic
+Date:
+Ship Mode:
+Balance Due:
+May 17 2012
+Standard Class
+$5,609.49
+
+Item Quantity Rate Amount
+
+Breville Refrigerator, Black 5 $1,383.36 $6,916.80
+Appliances, Office Supplies, OFF-AP-3574
+
+Subtotal: $6,916.80
+Discount (20%): $1,383.36
+Shipping: $76.05
+Total: $5,609.49
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-TZ2144536-41046

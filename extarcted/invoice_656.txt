@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 6793
+
+Bill To:
+MaryBeth Skach
+Ship To:
+Guacara, Carabobo,
+Venezuela
+Date:
+Ship Mode:
+Balance Due:
+Nov 08 2012
+Standard Class
+$554.69
+
+Item Quantity Rate Amount
+
+Chromcraft Conference Table, with Bottom Storage 3 $523.60 $1,570.81
+Tables, Furniture, FUR-TA-3766
+
+Subtotal: $1,570.81
+Discount (70%): $1,099.57
+Shipping: $83.45
+Total: $554.69
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-MS17530143-41221

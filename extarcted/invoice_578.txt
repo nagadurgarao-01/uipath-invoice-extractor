@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 27551
+
+Bill To:
+John Stevenson
+Ship To:
+Vadodara, Gujarat,
+India
+Date:
+Ship Mode:
+Balance Due:
+May 29 2012
+Standard Class
+$6,781.92
+
+Item Quantity Rate Amount
+
+Nokia Signal Booster, VoIP 7 $956.13 $6,692.91
+Phones, Technology, TEC-PH-5352
+
+Subtotal:
+Shipping:
+Total:
+$6,692.91
+$89.01
+$6,781.92
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JS1588058-41058

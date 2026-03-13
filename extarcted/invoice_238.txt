@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 41083
+
+Bill To:
+Barry Gonzalez
+Ship To:
+23666, Hampton,
+Virginia, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Nov 04 2012
+Same Day
+$764.76
+
+Item Quantity Rate Amount
+
+Global Stack Chair with Arms, Black 5 $149.90 $749.50
+Chairs, Furniture, FUR-CH-4422
+
+Subtotal: $749.50
+Shipping: $15.26
+Total: $764.76
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-BG11035140-41217

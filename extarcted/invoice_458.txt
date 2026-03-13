@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 6094
+
+Date: Nov 02 2012
+Bill To: Ship To: Ship Mode: Second Class
+Erica Hernandez Nueva Gerona, Isla
+de la Juventud, Cuba Balance Due: $1,854.77
+
+Item Quantity Rate Amount
+
+Nokia Headset, VoIP 6 $292.80 $1,756.80
+Phones, Technology, TEC-PH-5341
+
+Subtotal:
+Shipping:
+Total:
+$1,756.80
+$97.97
+$1,854.77
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-EH1400531-41215

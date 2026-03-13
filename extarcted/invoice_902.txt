@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 3832
+
+Bill To:
+Sonia Cooley
+Ship To:
+Palma Soriano,
+Santiago de Cuba,
+Cuba
+Date:
+Ship Mode:
+Balance Due:
+May 20 2012
+Standard Class
+$6,127.63
+
+Item Quantity Rate Amount
+
+Rogers File Cart, Industrial 8 $755.20 $6,041.60
+Storage, Office Supplies, OFF-ST-5692
+
+Subtotal:
+Shipping:
+Total:
+$6,041.60
+$86.03
+$6,127.63
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-SC2057531-41049

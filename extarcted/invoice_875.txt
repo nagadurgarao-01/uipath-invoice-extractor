@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 29686
+
+Date: Jun 21 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Scot Coram Avadi, Tamil Nadu,
+India Balance Due: $16,022.83
+
+Item Quantity Rate Amount
+
+Safco Classic Bookcase, Pine 6 $2,637.00 $15,822.00
+Bookcases, Furniture, FUR-BO-5762
+
+Subtotal:
+Shipping:
+Total:
+$15,822.00
+$200.83
+$16,022.83
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SC2023058-41081

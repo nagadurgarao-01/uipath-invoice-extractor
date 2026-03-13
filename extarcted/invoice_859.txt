@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 48389
+
+Bill To:
+Sandra Flanagan
+Ship To:
+Donets'k, Donetsk,
+Ukraine
+Date:
+Ship Mode:
+Balance Due:
+Sep 05 2012
+Second Class
+$12,343.63
+
+Item Quantity Rate Amount
+
+Rogers Trays, Industrial 14 $870.24 $12,183.36
+Storage, Office Supplies, OFF-ST-5710
+
+Subtotal:
+Shipping:
+Total:
+$12,183.36
+$160.27
+$12,343.63
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : UP-2012-SF10065137-41157

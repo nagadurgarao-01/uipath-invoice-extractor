@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 19775
+
+Bill To:
+Pauline Johnson
+Ship To:
+London, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Dec 14 2012
+Standard Class
+$9,134.93
+
+Item Quantity Rate Amount
+
+Safco Classic Bookcase, Mobile 5 $1,983.02 $9,915.08
+Bookcases, Furniture, FUR-BO-5761
+
+Subtotal: $9,915.08
+Discount (10%): $991.51
+Shipping: $211.36
+Total: $9,134.93
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-PJ19015139-41257

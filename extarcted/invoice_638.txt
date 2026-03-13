@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 14466
+
+Date: Jan 02 2013
+Bill To: Ship To: Ship Mode: First Class
+Logan Currie Ponferrada, Castile
+and León, Spain Balance Due: $769.42
+
+Item Quantity Rate Amount
+
+Smead Lockers, Industrial 2 $358.02 $716.04
+Storage, Office Supplies, OFF-ST-6047
+
+Subtotal: $716.04
+Discount (10%): $71.60
+Shipping: $124.98
+Total: $769.42
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-LC17140120-41276

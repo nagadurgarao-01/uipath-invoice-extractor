@@ -1,0 +1,22 @@
+SuperStore INVOICE
+# 26456
+
+Date: Mar 24 2012
+Bill To: Ship To: Ship Mode: First Class
+Greg Guthrie Shanghai, Shanghai,
+China Balance Due: $468.49
+
+Item Quantity Rate Amount
+
+Harbour Creations Steel Folding Chair, Black 2 $190.92 $381.84
+Chairs, Furniture, FUR-CH-4558
+
+Subtotal: $381.84
+Shipping: $86.65
+Total: $468.49
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-GG1465027-40992

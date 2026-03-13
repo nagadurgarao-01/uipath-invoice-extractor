@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 18062
+
+Bill To:
+Paul Stevenson
+Ship To:
+Prato, Tuscany, Italy
+Date:
+Ship Mode:
+Balance Due:
+Jan 22 2012
+Standard Class
+$1,727.80
+
+Item Quantity Rate Amount
+
+Bush Classic Bookcase, Traditional 2 $825.36 $1,650.72
+Bookcases, Furniture, FUR-BO-3627
+
+Subtotal:
+Shipping:
+Total:
+$1,650.72
+$77.08
+$1,727.80
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-PS1897064-40930

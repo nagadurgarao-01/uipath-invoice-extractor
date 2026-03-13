@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 24518
+
+Bill To:
+Alejandro Grove
+Ship To:
+Shantou,
+Guangdong, China
+Date:
+Ship Mode:
+Balance Due:
+Jan 11 2013
+Standard Class
+$19,782.76
+
+Item Quantity Rate Amount
+
+Safco Floating Shelf Set, Metal 10 $1,962.00 $19,620.00
+Bookcases, Furniture, FUR-BO-5777
+
+Subtotal:
+Shipping:
+Total:
+$19,620.00
+$162.76
+$19,782.76
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-AG1027027-41285

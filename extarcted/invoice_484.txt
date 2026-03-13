@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 7539
+
+Bill To:
+Giulietta Dortch
+Ship To:
+Miguel Hidalgo,
+Distrito Federal,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+Jul 28 2012
+Second Class
+$1,958.45
+
+Item Quantity Rate Amount
+
+Office Star Swivel Stool, Adjustable 5 $470.48 $2,352.40
+Chairs, Furniture, FUR-CH-5454
+
+Subtotal: $2,352.40
+Discount (20%): $470.48
+Shipping: $76.53
+Total: $1,958.45
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-GD1459082-41118

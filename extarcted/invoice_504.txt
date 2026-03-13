@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 2536
+
+Bill To:
+Harold Pawlan
+Ship To:
+Atlixco, Puebla,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+May 27 2012
+Standard Class
+$4,005.94
+
+Item Quantity Rate Amount
+
+Cisco Smart Phone, Cordless 3 $1,302.96 $3,908.88
+Phones, Technology, TEC-PH-3805
+
+Subtotal:
+Shipping:
+Total:
+$3,908.88
+$97.06
+$4,005.94
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-HP1481582-41056

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 16552
+
+Date: Feb 02 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Evan Henry Reims, Alsace-
+Champagne- Balance Due: $1,251.69
+Ardenne-Lorraine,
+France
+
+Item Quantity Rate Amount
+
+Hewlett Copy Machine, Color 6 $549.93 $3,299.56
+Copiers, Technology, TEC-CO-4568
+
+Subtotal: $3,299.56
+Discount (65%): $2,144.71
+Shipping: $96.84
+Total: $1,251.69
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-EH1418545-40941

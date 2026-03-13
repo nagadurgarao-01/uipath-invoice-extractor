@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 25322
+
+Date: Feb 28 2012
+Bill To: Ship To: Ship Mode: First Class
+Paul Stevenson Seoul, Seoul, South
+Korea Balance Due: $1,452.24
+
+Item Quantity Rate Amount
+
+Hamilton Beach Stove, White 3 $810.72 $2,432.16
+Appliances, Office Supplies, OFF-AP-4508
+
+Subtotal: $2,432.16
+Discount (50%): $1,216.08
+Shipping: $236.16
+Total: $1,452.24
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-PS18970118-40967

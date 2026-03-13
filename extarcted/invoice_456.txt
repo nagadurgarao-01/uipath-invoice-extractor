@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 15648
+
+Bill To:
+Erica Hernandez
+Ship To:
+London, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Jun 05 2012
+Standard Class
+$3,596.91
+
+Item Quantity Rate Amount
+
+Lesro Wood Table, Fully Assembled 3 $1,266.03 $3,798.09
+Tables, Furniture, FUR-TA-5072
+
+Subtotal: $3,798.09
+Discount (10%): $379.81
+Shipping: $178.63
+Total: $3,596.91
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-EH14005139-41065

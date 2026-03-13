@@ -1,0 +1,29 @@
+SuperStore INVOICE
+# 49218
+
+Bill To:
+Bobby Elias
+Ship To:
+Kindia, Kindia,
+Guinea
+Date:
+Ship Mode:
+Balance Due:
+Apr 07 2012
+First Class
+$621.93
+
+Item Quantity Rate Amount
+
+KitchenAid Refrigerator, White 1 $526.08 $526.08
+Appliances, Office Supplies, OFF-AP-4963
+
+Subtotal: $526.08
+Shipping: $95.85
+Total: $621.93
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : GV-2012-BE141052-41006

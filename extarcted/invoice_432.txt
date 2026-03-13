@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 625
+
+Date: May 19 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Ed Braxton Cuscatancingo, San
+Salvador, El Salvador Balance Due: $4,703.66
+
+Item Quantity Rate Amount
+
+Rogers File Cart, Industrial 7 $660.80 $4,625.60
+Storage, Office Supplies, OFF-ST-5692
+
+Subtotal:
+Shipping:
+Total:
+$4,625.60
+$78.06
+$4,703.66
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-EB1370539-41048

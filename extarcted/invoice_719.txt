@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 14653
+
+Date: Feb 13 2013
+Bill To: Ship To: Ship Mode: Second Class
+Natalie DeCherney London, England,
+United Kingdom Balance Due: $6,349.58
+
+Item Quantity Rate Amount
+
+Sharp Personal Copier, Digital 8 $861.41 $6,891.26
+Copiers, Technology, TEC-CO-6006
+
+Subtotal: $6,891.26
+Discount (10%): $689.13
+Shipping: $147.45
+Total: $6,349.58
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-ND18370139-41318

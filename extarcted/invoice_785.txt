@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 23159
+
+Date: Jun 29 2012
+Bill To: Ship To: Ship Mode: First Class
+Peter McVee Kendari, Sulawesi
+Tenggara, Indonesia Balance Due: $662.87
+
+Item Quantity Rate Amount
+
+Barricks Round Table, Fully Assembled 2 $533.16 $1,066.32
+Tables, Furniture, FUR-TA-3349
+
+Subtotal: $1,066.32
+Discount (47%): $501.17
+Shipping: $97.72
+Total: $662.87
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-PM1913559-41089

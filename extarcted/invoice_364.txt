@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 20861
+
+Bill To:
+Daniel Raglin
+Ship To:
+Townsville,
+Queensland,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Jun 06 2012
+Second Class
+$37,884.21
+
+Item Quantity Rate Amount
+
+KitchenAid Stove, Silver 9 $4,624.29 $41,618.61
+Appliances, Office Supplies, OFF-AP-4966
+
+Subtotal: $41,618.61
+Discount (10%): $4,161.86
+Shipping: $427.46
+Total: $37,884.21
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DR129407-41066

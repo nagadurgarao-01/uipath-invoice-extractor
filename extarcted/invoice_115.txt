@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 31611
+
+Bill To:
+Andy Gerbode
+Ship To:
+33710, Saint
+Petersburg, Florida,
+United States
+Date:
+Ship Mode:
+Balance Due:
+Aug 08 2012
+Standard Class
+$306.04
+
+Item Quantity Rate Amount
+
+AT&T 1070 Corded Phone 2 $178.38 $356.77
+Phones, Technology, TEC-PH-3160
+
+Subtotal: $356.77
+Discount (20%): $71.35
+Shipping: $20.62
+Total: $306.04
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AG10525140-41129

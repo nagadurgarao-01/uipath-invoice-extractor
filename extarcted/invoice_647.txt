@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 18843
+
+Bill To:
+Marc Harrigan
+Ship To:
+Leuven, Flemish
+Brabant, Belgium
+Date:
+Ship Mode:
+Balance Due:
+Jan 22 2012
+Standard Class
+$3,403.27
+
+Item Quantity Rate Amount
+
+Tenex File Cart, Blue 5 $666.00 $3,330.00
+Storage, Office Supplies, OFF-ST-6246
+
+Subtotal:
+Shipping:
+Total:
+$3,330.00
+$73.27
+$3,403.27
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-MH1729014-40930

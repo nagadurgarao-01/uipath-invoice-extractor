@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 5902
+
+Date: Jan 23 2012
+Bill To: Ship To: Ship Mode: Same Day
+Larry Tron Managua, Managua,
+Nicaragua Balance Due: $4,554.44
+
+Item Quantity Rate Amount
+
+Dania Classic Bookcase, Mobile 4 $1,102.08 $4,408.32
+Bookcases, Furniture, FUR-BO-3890
+
+Subtotal:
+Shipping:
+Total:
+$4,408.32
+$146.12
+$4,554.44
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-LT1676593-40931

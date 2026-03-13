@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 51080
+
+Bill To:
+Sara Luxemburg
+Ship To:
+Bouake, Vallee Du
+Bandama, Cote
+d'Ivoire
+Date:
+Ship Mode:
+Balance Due:
+Oct 30 2012
+Standard Class
+$6,057.53
+
+Item Quantity Rate Amount
+
+SAFCO Swivel Stool, Black 6 $993.06 $5,958.36
+Chairs, Furniture, FUR-CH-5806
+
+Subtotal:
+Shipping:
+Total:
+$5,958.36
+$99.17
+$6,057.53
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IV-2012-SL1015529-41212

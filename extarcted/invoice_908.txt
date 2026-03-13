@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 13707
+
+Bill To:
+Steve Chapman
+Ship To:
+Vienna, Vienna,
+Austria
+Date:
+Ship Mode:
+Balance Due:
+May 04 2012
+Standard Class
+$4,280.48
+
+Item Quantity Rate Amount
+
+Hewlett Copy Machine, Color 4 $1,047.48 $4,189.92
+Copiers, Technology, TEC-CO-4568
+
+Subtotal:
+Shipping:
+Total:
+$4,189.92
+$90.56
+$4,280.48
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-SC206958-41033

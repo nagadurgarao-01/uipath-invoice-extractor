@@ -1,0 +1,29 @@
+SuperStore INVOICE
+# 48563
+
+Bill To:
+Dennis Bolton
+Ship To:
+Kitwe, Copperbelt,
+Zambia
+Date:
+Ship Mode:
+Balance Due:
+Sep 07 2012
+Second Class
+$945.94
+
+Item Quantity Rate Amount
+
+Rogers Lockers, Industrial 2 $424.20 $848.40
+Storage, Office Supplies, OFF-ST-5701
+
+Subtotal: $848.40
+Shipping: $97.54
+Total: $945.94
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ZA-2012-DB3360146-41159

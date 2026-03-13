@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 23022
+
+Bill To:
+Juliana Krohn
+Ship To:
+Gold Coast,
+Queensland,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Sep 07 2012
+Standard Class
+$3,152.06
+
+Item Quantity Rate Amount
+
+Ikea Classic Bookcase, Traditional 3 $1,111.73 $3,335.18
+Bookcases, Furniture, FUR-BO-4851
+
+Subtotal: $3,335.18
+Discount (10%): $333.52
+Shipping: $150.40
+Total: $3,152.06
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JK160907-41159

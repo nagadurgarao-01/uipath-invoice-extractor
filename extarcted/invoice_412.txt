@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 25096
+
+Bill To:
+Dianna Arnett
+Ship To:
+Guwahati, Assam,
+India
+Date:
+Ship Mode:
+Balance Due:
+Dec 21 2012
+Standard Class
+$2,357.90
+
+Item Quantity Rate Amount
+
+Hoover Stove, Red 2 $1,136.94 $2,273.88
+Appliances, Office Supplies, OFF-AP-4743
+
+Subtotal:
+Shipping:
+Total:
+$2,273.88
+$84.02
+$2,357.90
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DA1345058-41264

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 22999
+
+Date: Feb 24 2013
+Bill To: Ship To: Ship Mode: Same Day
+Benjamin Patterson Surat, Gujarat, India
+Balance Due: $8,218.96
+
+Item Quantity Rate Amount
+
+Office Star Executive Leather Armchair, Red 4 $1,878.72 $7,514.88
+Chairs, Furniture, FUR-CH-5443
+
+Subtotal:
+Shipping:
+Total:
+$7,514.88
+$704.08
+$8,218.96
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-BP1123058-41329

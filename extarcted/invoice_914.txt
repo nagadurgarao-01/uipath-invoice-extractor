@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 9240
+
+Bill To:
+Steven Ward
+Ship To:
+Matagalpa,
+Matagalpa, Nicaragua
+Date:
+Ship Mode:
+Balance Due:
+Dec 07 2012
+Standard Class
+$9,184.50
+
+Item Quantity Rate Amount
+
+Nokia Signal Booster, VoIP 10 $910.60 $9,106.00
+Phones, Technology, TEC-PH-5352
+
+Subtotal:
+Shipping:
+Total:
+$9,106.00
+$78.50
+$9,184.50
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-SW2075593-41250

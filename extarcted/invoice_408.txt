@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 18210
+
+Bill To:
+Denny Joy
+Ship To:
+Athens, Attica,
+Greece
+Date:
+Ship Mode:
+Balance Due:
+Nov 18 2012
+Second Class
+$3,316.99
+
+Item Quantity Rate Amount
+
+Motorola Audio Dock, VoIP 7 $728.53 $5,099.72
+Phones, Technology, TEC-PH-5248
+
+Subtotal: $5,099.72
+Discount (40%): $2,039.89
+Shipping: $257.16
+Total: $3,316.99
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-DJ88887148-41231

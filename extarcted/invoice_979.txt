@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 13856
+
+Bill To:
+Tracy Poddar
+Ship To:
+Farnborough,
+England, United
+Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Jun 13 2012
+Standard Class
+$2,631.48
+
+Item Quantity Rate Amount
+
+Nokia Smart Phone, Full Size 2 $1,272.12 $2,544.24
+Phones, Technology, TEC-PH-5355
+
+Subtotal:
+Shipping:
+Total:
+$2,544.24
+$87.24
+$2,631.48
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-TP21565139-41073

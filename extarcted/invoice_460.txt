@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 21664
+
+Bill To:
+Erin Smith
+Ship To:
+Yunyang, Henan,
+China
+Date:
+Ship Mode:
+Balance Due:
+Feb 02 2012
+First Class
+$7,520.57
+
+Item Quantity Rate Amount
+
+Safco Stackable Bookrack, Pine 7 $1,052.31 $7,366.17
+Bookcases, Furniture, FUR-BO-5798
+
+Subtotal:
+Shipping:
+Total:
+$7,366.17
+$154.40
+$7,520.57
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-ES1408027-40941

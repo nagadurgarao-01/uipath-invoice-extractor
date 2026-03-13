@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 26889
+
+Date: Feb 23 2012
+Bill To: Ship To: Ship Mode: First Class
+Mitch Gastineau Thane, Maharashtra,
+India Balance Due: $6,425.61
+
+Item Quantity Rate Amount
+
+Hewlett Wireless Fax, Color 4 $1,526.52 $6,106.08
+Copiers, Technology, TEC-CO-4590
+
+Subtotal:
+Shipping:
+Total:
+$6,106.08
+$319.53
+$6,425.61
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-MG1820558-40962

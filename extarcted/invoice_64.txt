@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 40780
+
+Bill To:
+Alejandro Ballentine
+Ship To:
+90008, Los Angeles,
+California, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Jul 21 2012
+Standard Class
+$119.45
+
+Item Quantity Rate Amount
+
+Crayola Colored Pencils 6 $19.68 $118.08
+Art, Office Supplies, OFF-AR-3853
+
+Subtotal: $118.08
+Shipping: $1.37
+Total: $119.45
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AB10255140-41111

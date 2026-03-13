@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 28364
+
+Bill To:
+Noah Childs
+Ship To:
+Allahabad, Uttar
+Pradesh, India
+Date:
+Ship Mode:
+Balance Due:
+Oct 17 2012
+Standard Class
+$6,815.18
+
+Item Quantity Rate Amount
+
+SAFCO Rocking Chair, Adjustable 7 $961.80 $6,732.60
+Chairs, Furniture, FUR-CH-5793
+
+Subtotal:
+Shipping:
+Total:
+$6,732.60
+$82.58
+$6,815.18
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-NC1862558-41199

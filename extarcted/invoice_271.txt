@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 16305
+
+Bill To:
+Brendan Dodson
+Ship To:
+Leipzig, Saxony,
+Germany
+Date:
+Ship Mode:
+Balance Due:
+Nov 01 2012
+Standard Class
+$3,496.72
+
+Item Quantity Rate Amount
+
+Office Star Executive Leather Armchair, Black 3 $1,262.06 $3,786.18
+Chairs, Furniture, FUR-CH-5442
+
+Subtotal: $3,786.18
+Discount (10%): $378.62
+Shipping: $89.16
+Total: $3,496.72
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-BD1156048-41214

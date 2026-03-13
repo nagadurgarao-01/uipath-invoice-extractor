@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 13089
+
+Date: Aug 14 2012
+Bill To: Ship To: Ship Mode: Same Day
+Jill Fjeld Bolton, England,
+United Kingdom Balance Due: $2,460.30
+
+Item Quantity Rate Amount
+
+Wilson Jones Binding Machine, Clear 7 $338.94 $2,372.58
+Binders, Office Supplies, OFF-BI-6382
+
+Subtotal:
+Shipping:
+Total:
+$2,372.58
+$87.72
+$2,460.30
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-JF15565139-41135

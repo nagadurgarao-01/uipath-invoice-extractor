@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 2910
+
+Bill To:
+Jeremy Pistek
+Ship To:
+Teresópolis, Rio de
+Janeiro, Brazil
+Date:
+Ship Mode:
+Balance Due:
+Sep 22 2012
+Standard Class
+$4,534.14
+
+Item Quantity Rate Amount
+
+Bush Classic Bookcase, Mobile 4 $1,107.20 $4,428.80
+Bookcases, Furniture, FUR-BO-3625
+
+Subtotal:
+Shipping:
+Total:
+$4,428.80
+$105.34
+$4,534.14
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-JP1552018-41174

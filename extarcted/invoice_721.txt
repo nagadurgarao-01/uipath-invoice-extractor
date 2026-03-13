@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 13689
+
+Date: Jun 14 2012
+Bill To: Ship To: Ship Mode: First Class
+Natalie Fritzler Halmstad, Halland,
+Sweden Balance Due: $2,408.70
+
+Item Quantity Rate Amount
+
+Memorex Router, Bluetooth 6 $738.63 $4,431.78
+Accessories, Technology, TEC-AC-5223
+
+Subtotal: $4,431.78
+Discount (50%): $2,215.89
+Shipping: $192.81
+Total: $2,408.70
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-NF18385124-41074

@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 21740
+
+Bill To:
+Odella Nelson
+Ship To:
+Brisbane,
+Queensland,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Jun 08 2012
+Standard Class
+$2,813.95
+
+Item Quantity Rate Amount
+
+SAFCO Rocking Chair, Black 5 $596.16 $2,980.80
+Chairs, Furniture, FUR-CH-5794
+
+Subtotal: $2,980.80
+Discount (10%): $298.08
+Shipping: $131.23
+Total: $2,813.95
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-ON187157-41068

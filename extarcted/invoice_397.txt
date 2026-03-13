@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 43035
+
+Bill To:
+Delfina Latchford
+Ship To:
+Makhachkala,
+Dagestan, Russia
+Date:
+Ship Mode:
+Balance Due:
+Jan 22 2013
+Standard Class
+$3,466.69
+
+Item Quantity Rate Amount
+
+Rogers Lockers, Industrial 4 $848.40 $3,393.60
+Storage, Office Supplies, OFF-ST-5701
+
+Subtotal:
+Shipping:
+Total:
+$3,393.60
+$73.09
+$3,466.69
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : RS-2013-DL3315108-41296

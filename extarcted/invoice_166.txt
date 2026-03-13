@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 36399
+
+Bill To:
+Annie Zypern
+Ship To:
+75217, Dallas, Texas,
+United States
+Date:
+Ship Mode:
+Balance Due:
+Mar 16 2012
+Same Day
+$38.66
+
+Item Quantity Rate Amount
+
+Xerox 1967 3 $15.55 $46.66
+Paper, Office Supplies, OFF-PA-6523
+
+Subtotal: $46.66
+Discount (20%): $9.33
+Shipping: $1.33
+Total: $38.66
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AZ10750140-40984

@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 25237
+
+Bill To:
+Eugene Hildebrand
+Ship To:
+Manila, National
+Capital, Philippines
+Date:
+Ship Mode:
+Balance Due:
+Jul 07 2012
+Standard Class
+$8,706.14
+
+Item Quantity Rate Amount
+
+Panasonic Inkjet, White 7 $1,630.13 $11,410.88
+Machines, Technology, TEC-MA-5548
+
+Subtotal: $11,410.88
+Discount (25%): $2,852.72
+Shipping: $147.98
+Total: $8,706.14
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-EH14125102-41097

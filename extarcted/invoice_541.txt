@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 50219
+
+Bill To:
+Jennifer Patt
+Ship To:
+Mashhad, Razavi
+Khorasan, Iran
+Date:
+Ship Mode:
+Balance Due:
+Aug 03 2012
+Second Class
+$1,549.26
+
+Item Quantity Rate Amount
+
+Bush Library with Doors, Traditional 2 $728.64 $1,457.28
+Bookcases, Furniture, FUR-BO-3642
+
+Subtotal:
+Shipping:
+Total:
+$1,457.28
+$91.98
+$1,549.26
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IR-2012-JP546060-41124

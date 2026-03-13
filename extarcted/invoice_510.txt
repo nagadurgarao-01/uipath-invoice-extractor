@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 50724
+
+Date: Jan 08 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Henia Zydlo Benguela, Benguela,
+Angola Balance Due: $15,221.47
+
+Item Quantity Rate Amount
+
+Ikea Classic Bookcase, Pine 6 $2,478.60 $14,871.60
+Bookcases, Furniture, FUR-BO-4850
+
+Subtotal:
+Shipping:
+Total:
+$14,871.60
+$349.87
+$15,221.47
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : AO-2012-HZ49504-40916

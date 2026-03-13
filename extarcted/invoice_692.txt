@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 21566
+
+Date: Feb 18 2012
+Bill To: Ship To: Ship Mode: Second Class
+Michelle Lonsdale Brisbane,
+Queensland, Balance Due: $3,874.67
+Australia
+
+Item Quantity Rate Amount
+
+Cisco Audio Dock, Full Size 5 $825.12 $4,125.60
+Phones, Technology, TEC-PH-3785
+
+Subtotal: $4,125.60
+Discount (10%): $412.56
+Shipping: $161.63
+Total: $3,874.67
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-ML180407-40957

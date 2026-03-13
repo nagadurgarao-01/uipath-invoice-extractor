@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 48565
+
+Bill To:
+Dennis Bolton
+Ship To:
+Kitwe, Copperbelt,
+Zambia
+Date:
+Ship Mode:
+Balance Due:
+Sep 07 2012
+Second Class
+$8,853.33
+
+Item Quantity Rate Amount
+
+Bevis Wood Table, with Bottom Storage 4 $2,134.44 $8,537.76
+Tables, Furniture, FUR-TA-3442
+
+Subtotal:
+Shipping:
+Total:
+$8,537.76
+$315.57
+$8,853.33
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ZA-2012-DB3360146-41159

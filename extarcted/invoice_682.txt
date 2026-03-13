@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 27371
+
+Bill To:
+Michael Nguyen
+Ship To:
+Hefei, Anhui, China
+Date:
+Ship Mode:
+Balance Due:
+Aug 31 2012
+Standard Class
+$4,707.41
+
+Item Quantity Rate Amount
+
+Eldon File Cart, Single Width 6 $767.52 $4,605.12
+Storage, Office Supplies, OFF-ST-4057
+
+Subtotal:
+Shipping:
+Total:
+$4,605.12
+$102.29
+$4,707.41
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-MN1793527-41152

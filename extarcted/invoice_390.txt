@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 19009
+
+Date: Jan 04 2013
+Bill To: Ship To: Ship Mode: Standard Class
+Deanra Eno Paris, Ile-de-France,
+France Balance Due: $4,095.17
+
+Item Quantity Rate Amount
+
+Smead Lockers, Single Width 5 $893.03 $4,465.13
+Storage, Office Supplies, OFF-ST-6048
+
+Subtotal: $4,465.13
+Discount (10%): $446.51
+Shipping: $76.55
+Total: $4,095.17
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-DE1325545-41278

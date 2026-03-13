@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 14954
+
+Bill To:
+Mike Pelletier
+Ship To:
+Bordeaux, Aquitaine-
+Limousin-Poitou-
+Charentes, France
+Date:
+Ship Mode:
+Balance Due:
+May 11 2012
+First Class
+$1,022.07
+
+Item Quantity Rate Amount
+
+Chromcraft Wood Table, with Bottom Storage 2 $627.28 $1,254.55
+Tables, Furniture, FUR-TA-3780
+
+Subtotal: $1,254.55
+Discount (35%): $439.09
+Shipping: $206.61
+Total: $1,022.07
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-MP1817545-41040

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 15812
+
+Date: Feb 01 2013
+Bill To: Ship To: Ship Mode: First Class
+John Huston Hamburg, Hamburg,
+Germany Balance Due: $16,786.29
+
+Item Quantity Rate Amount
+
+Cisco Smart Phone, Full Size 5 $3,263.40 $16,317.00
+Phones, Technology, TEC-PH-3806
+
+Subtotal:
+Shipping:
+Total:
+$16,317.00
+$469.29
+$16,786.29
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-JH1582048-41306

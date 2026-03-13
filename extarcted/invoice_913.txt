@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 14184
+
+Bill To:
+Steven Roelle
+Ship To:
+Derby, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Jul 17 2012
+Standard Class
+$4,928.68
+
+Item Quantity Rate Amount
+
+StarTech Inkjet, Wireless 4 $1,207.08 $4,828.32
+Machines, Technology, TEC-MA-6142
+
+Subtotal:
+Shipping:
+Total:
+$4,828.32
+$100.36
+$4,928.68
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-SR20740139-41107

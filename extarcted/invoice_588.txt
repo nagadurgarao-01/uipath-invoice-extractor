@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 10425
+
+Bill To:
+Julie Creighton
+Ship To:
+Namur, Namur,
+Belgium
+Date:
+Ship Mode:
+Balance Due:
+Feb 24 2012
+Standard Class
+$10,577.11
+
+Item Quantity Rate Amount
+
+Bush Classic Bookcase, Mobile 5 $2,076.00 $10,380.00
+Bookcases, Furniture, FUR-BO-3625
+
+Subtotal:
+Shipping:
+Total:
+$10,380.00
+$197.11
+$10,577.11
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-JC1610514-40963

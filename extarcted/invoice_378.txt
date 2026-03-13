@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 22444
+
+Date: Mar 14 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Dave Kipp Tieling, Liaoning,
+China Balance Due: $3,492.27
+
+Item Quantity Rate Amount
+
+Belkin Mouse, Programmable 9 $379.89 $3,419.01
+Accessories, Technology, TEC-AC-3394
+
+Subtotal:
+Shipping:
+Total:
+$3,419.01
+$73.26
+$3,492.27
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DK1309027-40982

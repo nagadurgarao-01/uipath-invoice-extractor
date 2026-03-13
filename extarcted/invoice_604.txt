@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 23576
+
+Date: May 17 2012
+Bill To: Ship To: Ship Mode: Second Class
+Ken Brennan Ichalkaranji,
+Maharashtra, India Balance Due: $2,465.43
+
+Item Quantity Rate Amount
+
+Hewlett Copy Machine, Color 3 $785.61 $2,356.83
+Copiers, Technology, TEC-CO-4568
+
+Subtotal:
+Shipping:
+Total:
+$2,356.83
+$108.60
+$2,465.43
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-KB1660058-41046

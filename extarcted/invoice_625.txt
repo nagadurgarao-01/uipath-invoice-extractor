@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 26292
+
+Bill To:
+Lindsay Castell
+Ship To:
+Rajkot, Gujarat, India
+Date:
+Ship Mode:
+Balance Due:
+Nov 28 2012
+Standard Class
+$5,164.98
+
+Item Quantity Rate Amount
+
+Hewlett Fax Machine, High-Speed 4 $1,272.48 $5,089.92
+Copiers, Technology, TEC-CO-4577
+
+Subtotal:
+Shipping:
+Total:
+$5,089.92
+$75.06
+$5,164.98
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-LC1696058-41241

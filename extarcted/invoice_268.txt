@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 16669
+
+Bill To:
+Brad Thomas
+Ship To:
+Beauvais, Nord-Pas-
+de-Calais-Picardie,
+France
+Date:
+Ship Mode:
+Balance Due:
+Sep 25 2012
+Standard Class
+$5,791.12
+
+Item Quantity Rate Amount
+
+Cuisinart Microwave, Red 5 $1,253.07 $6,265.35
+Appliances, Office Supplies, OFF-AP-3865
+
+Subtotal: $6,265.35
+Discount (10%): $626.54
+Shipping: $152.31
+Total: $5,791.12
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-BT1148545-41177

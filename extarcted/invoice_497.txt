@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 27347
+
+Date: Jan 16 2013
+Bill To: Ship To: Ship Mode: Second Class
+Guy Armstrong Jiangdu, Jiangsu,
+China Balance Due: $10,612.05
+
+Item Quantity Rate Amount
+
+Cisco Smart Phone, Cordless 4 $2,605.92 $10,423.68
+Phones, Technology, TEC-PH-3805
+
+Subtotal:
+Shipping:
+Total:
+$10,423.68
+$188.37
+$10,612.05
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-GA1472527-41290

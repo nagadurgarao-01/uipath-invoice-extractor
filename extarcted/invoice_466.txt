@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 11508
+
+Bill To:
+Evan Henry
+Ship To:
+Schwerin,
+Mecklenburg-
+Vorpommern,
+Germany
+Date:
+Ship Mode:
+Balance Due:
+Aug 14 2012
+Second Class
+$10,736.19
+
+Item Quantity Rate Amount
+
+Hon Swivel Stool, Black 9 $1,305.88 $11,752.94
+Chairs, Furniture, FUR-CH-4702
+
+Subtotal: $11,752.94
+Discount (10%): $1,175.29
+Shipping: $158.54
+Total: $10,736.19
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-EH1418548-41135

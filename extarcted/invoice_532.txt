@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 21585
+
+Date: May 01 2012
+Bill To: Ship To: Ship Mode: First Class
+Jason Klamczynski Suzhou, Anhui,
+China Balance Due: $1,066.58
+
+Item Quantity Rate Amount
+
+Harbour Creations Bag Chairs, Red 4 $246.48 $985.92
+Chairs, Furniture, FUR-CH-4520
+
+Subtotal:
+Shipping:
+Total:
+$985.92
+$80.66
+$1,066.58
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JK1532527-41030

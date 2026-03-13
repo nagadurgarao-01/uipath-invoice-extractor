@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 21663
+
+Bill To:
+Erin Smith
+Ship To:
+Yunyang, Henan,
+China
+Date:
+Ship Mode:
+Balance Due:
+Feb 02 2012
+First Class
+$1,231.06
+
+Item Quantity Rate Amount
+
+Eldon File Cart, Blue 3 $380.88 $1,142.64
+Storage, Office Supplies, OFF-ST-4055
+
+Subtotal:
+Shipping:
+Total:
+$1,142.64
+$88.42
+$1,231.06
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-ES1408027-40941

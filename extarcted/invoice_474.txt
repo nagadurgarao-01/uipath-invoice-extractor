@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 24071
+
+Bill To:
+Frank Preis
+Ship To:
+Brisbane,
+Queensland,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Oct 02 2012
+Standard Class
+$5,733.21
+
+Item Quantity Rate Amount
+
+Sauder Classic Bookcase, Metal 4 $1,567.62 $6,270.48
+Bookcases, Furniture, FUR-BO-5948
+
+Subtotal: $6,270.48
+Discount (10%): $627.05
+Shipping: $89.78
+Total: $5,733.21
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-FP143207-41184

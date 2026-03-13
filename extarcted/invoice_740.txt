@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 25678
+
+Bill To:
+Noah Childs
+Ship To:
+Dhaka, Dhaka,
+Bangladesh
+Date:
+Ship Mode:
+Balance Due:
+May 12 2012
+Standard Class
+$37,419.08
+
+Item Quantity Rate Amount
+
+Belkin Router, Erganomic 12 $3,078.72 $36,944.64
+Accessories, Technology, TEC-AC-3403
+
+Subtotal:
+Shipping:
+Total:
+$36,944.64
+$474.44
+$37,419.08
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-NC1862511-41041

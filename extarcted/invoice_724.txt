@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 20418
+
+Bill To:
+Natalie Webber
+Ship To:
+Jieshou, Anhui,
+China
+Date:
+Ship Mode:
+Balance Due:
+Nov 21 2012
+First Class
+$1,173.56
+
+Item Quantity Rate Amount
+
+Advantus Door Stop, Erganomic 5 $218.25 $1,091.25
+Furnishings, Furniture, FUR-FU-3030
+
+Subtotal:
+Shipping:
+Total:
+$1,091.25
+$82.31
+$1,173.56
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-NW1840027-41234

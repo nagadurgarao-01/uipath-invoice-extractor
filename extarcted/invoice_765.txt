@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 29182
+
+Bill To:
+Paul Lucas
+Ship To:
+Huainan, Anhui,
+China
+Date:
+Ship Mode:
+Balance Due:
+Jan 18 2013
+Standard Class
+$2,415.66
+
+Item Quantity Rate Amount
+
+Canon Ink, Digital 4 $587.16 $2,348.64
+Copiers, Technology, TEC-CO-3695
+
+Subtotal:
+Shipping:
+Total:
+$2,348.64
+$67.02
+$2,415.66
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2013-PL1892527-41292

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 26054
+
+Date: Oct 04 2012
+Bill To: Ship To: Ship Mode: Second Class
+Emily Phan Guangshui, Hubei,
+China Balance Due: $4,381.84
+
+Item Quantity Rate Amount
+
+SAFCO Swivel Stool, Set of Two 5 $850.95 $4,254.75
+Chairs, Furniture, FUR-CH-5808
+
+Subtotal:
+Shipping:
+Total:
+$4,254.75
+$127.09
+$4,381.84
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-EP1391527-41186

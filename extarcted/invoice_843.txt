@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 18074
+
+Date: Jan 11 2012
+Bill To: Ship To: Ship Mode: Same Day
+Roy Collins Woking, England,
+United Kingdom Balance Due: $4,331.85
+
+Item Quantity Rate Amount
+
+SAFCO Executive Leather Armchair, Red 3 $1,384.29 $4,152.87
+Chairs, Furniture, FUR-CH-5775
+
+Subtotal:
+Shipping:
+Total:
+$4,152.87
+$178.98
+$4,331.85
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-RC19825139-40919

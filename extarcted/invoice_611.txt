@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 22587
+
+Bill To:
+Kunst Miller
+Ship To:
+Kota Kinabalu,
+Sabah, Malaysia
+Date:
+Ship Mode:
+Balance Due:
+May 22 2012
+Same Day
+$10,322.21
+
+Item Quantity Rate Amount
+
+Samsung Speaker Phone, Full Size 9 $1,120.77 $10,086.93
+Phones, Technology, TEC-PH-5844
+
+Subtotal:
+Shipping:
+Total:
+$10,086.93
+$235.28
+$10,322.21
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-KM1672078-41051

@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 21665
+
+Bill To:
+Erin Smith
+Ship To:
+Yunyang, Henan,
+China
+Date:
+Ship Mode:
+Balance Due:
+Feb 02 2012
+First Class
+$1,040.20
+
+Item Quantity Rate Amount
+
+Bevis Computer Table, Fully Assembled 2 $692.33 $1,384.66
+Tables, Furniture, FUR-TA-3418
+
+Subtotal: $1,384.66
+Discount (30%): $415.40
+Shipping: $70.94
+Total: $1,040.20
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-ES1408027-40941

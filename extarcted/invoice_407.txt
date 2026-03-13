@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 18208
+
+Bill To:
+Denny Joy
+Ship To:
+Athens, Attica,
+Greece
+Date:
+Ship Mode:
+Balance Due:
+Nov 18 2012
+Second Class
+$1,347.04
+
+Item Quantity Rate Amount
+
+Barricks Coffee Table, Adjustable Height 4 $607.38 $2,429.52
+Tables, Furniture, FUR-TA-3336
+
+Subtotal: $2,429.52
+Discount (50%): $1,214.76
+Shipping: $132.28
+Total: $1,347.04
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-DJ88887148-41231

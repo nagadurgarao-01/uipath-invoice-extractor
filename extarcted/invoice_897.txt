@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 14495
+
+Bill To:
+Shirley Schmidt
+Ship To:
+Groningen,
+Groningen,
+Netherlands
+Date:
+Ship Mode:
+Balance Due:
+Dec 27 2012
+Second Class
+$4,012.61
+
+Item Quantity Rate Amount
+
+Safco Classic Bookcase, Traditional 6 $1,314.45 $7,886.70
+Bookcases, Furniture, FUR-BO-5763
+
+Subtotal: $7,886.70
+Discount (50%): $3,943.35
+Shipping: $69.26
+Total: $4,012.61
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-SS2051591-41270

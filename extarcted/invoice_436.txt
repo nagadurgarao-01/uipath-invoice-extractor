@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 5436
+
+Date: Oct 15 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Ellis Ballard Matagalpa,
+Matagalpa, Nicaragua Balance Due: $1,867.78
+
+Item Quantity Rate Amount
+
+HP Fax Machine, Color 3 $601.55 $1,804.66
+Copiers, Technology, TEC-CO-4773
+
+Subtotal: $1,804.66
+Discount (0.2%): $3.61
+Shipping: $66.73
+Total: $1,867.78
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-EB1384093-41197

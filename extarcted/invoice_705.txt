@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 24643
+
+Bill To:
+Mitch Gastineau
+Ship To:
+Guangzhou,
+Guangdong, China
+Date:
+Ship Mode:
+Balance Due:
+Oct 13 2012
+Standard Class
+$5,204.46
+
+Item Quantity Rate Amount
+
+Office Star Rocking Chair, Red 6 $845.46 $5,072.76
+Chairs, Furniture, FUR-CH-5448
+
+Subtotal:
+Shipping:
+Total:
+$5,072.76
+$131.70
+$5,204.46
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-MG1820527-41195

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 11789
+
+Date: Sep 15 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Fred Harton Woking, England,
+United Kingdom Balance Due: $8,535.46
+
+Item Quantity Rate Amount
+
+Hon Training Table, Adjustable Height 5 $1,674.45 $8,372.25
+Tables, Furniture, FUR-TA-4705
+
+Subtotal:
+Shipping:
+Total:
+$8,372.25
+$163.21
+$8,535.46
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-FH14350139-41167

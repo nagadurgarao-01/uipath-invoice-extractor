@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 14388
+
+Date: Jul 13 2012
+Bill To: Ship To: Ship Mode: First Class
+Melanie Seite London, England,
+United Kingdom Balance Due: $4,189.36
+
+Item Quantity Rate Amount
+
+Apple Signal Booster, with Caller ID 6 $737.91 $4,427.46
+Phones, Technology, TEC-PH-3146
+
+Subtotal: $4,427.46
+Discount (10%): $442.75
+Shipping: $204.65
+Total: $4,189.36
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-MS17830139-41103

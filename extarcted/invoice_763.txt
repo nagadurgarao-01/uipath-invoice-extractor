@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 25629
+
+Date: Nov 15 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Paul Lucas Xinyi, Guangdong,
+China Balance Due: $4,386.58
+
+Item Quantity Rate Amount
+
+Safco 3-Shelf Cabinet, Mobile 5 $856.80 $4,284.00
+Bookcases, Furniture, FUR-BO-5746
+
+Subtotal:
+Shipping:
+Total:
+$4,284.00
+$102.58
+$4,386.58
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-PL1892527-41228

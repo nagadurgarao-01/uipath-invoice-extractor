@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 22532
+
+Date: Jul 31 2012
+Bill To: Ship To: Ship Mode: First Class
+Meg Tillman Shanghai, Shanghai,
+China Balance Due: $1,684.44
+
+Item Quantity Rate Amount
+
+Konica Card Printer, Red 3 $516.96 $1,550.88
+Machines, Technology, TEC-MA-5003
+
+Subtotal:
+Shipping:
+Total:
+$1,550.88
+$133.56
+$1,684.44
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-MT1781527-41121

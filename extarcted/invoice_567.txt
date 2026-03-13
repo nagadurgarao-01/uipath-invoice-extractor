@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 29555
+
+Bill To:
+John Castell
+Ship To:
+Bundaberg,
+Queensland,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Feb 05 2013
+First Class
+$1,796.80
+
+Item Quantity Rate Amount
+
+Novimex Executive Leather Armchair, Adjustable 2 $819.94 $1,639.87
+Chairs, Furniture, FUR-CH-5378
+
+Subtotal: $1,639.87
+Discount (10%): $163.99
+Shipping: $320.92
+Total: $1,796.80
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-JC157757-41310

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 49997
+
+Bill To:
+Natalie Webber
+Ship To:
+Abidjan, Lagunes,
+Cote d'Ivoire
+Date:
+Ship Mode:
+Balance Due:
+Aug 09 2012
+Standard Class
+$40,885.22
+
+Item Quantity Rate Amount
+
+Apple Smart Phone, Full Size 8 $5,100.00 $40,800.00
+Phones, Technology, TEC-PH-3148
+
+Subtotal:
+Shipping:
+Total:
+$40,800.00
+$85.22
+$40,885.22
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IV-2012-NW840029-41130

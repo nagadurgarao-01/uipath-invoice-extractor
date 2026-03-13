@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 18577
+
+Bill To:
+Eric Murdock
+Ship To:
+Liverpool, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Aug 31 2012
+Second Class
+$5,081.95
+
+Item Quantity Rate Amount
+
+Epson Inkjet, Wireless 4 $1,232.88 $4,931.52
+Machines, Technology, TEC-MA-4199
+
+Subtotal:
+Shipping:
+Total:
+$4,931.52
+$150.43
+$5,081.95
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-EM13960139-41152

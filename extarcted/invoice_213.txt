@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 38317
+
+Bill To:
+Arthur Prichep
+Ship To:
+80219, Denver,
+Colorado, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Aug 22 2012
+Standard Class
+$7.03
+
+Item Quantity Rate Amount
+
+Acme Titanium Bonded Scissors 1 $6.80 $6.80
+Supplies, Office Supplies, OFF-SU-3000
+
+Subtotal: $6.80
+Discount (20%): $1.36
+Shipping: $1.59
+Total: $7.03
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AP10915140-41143

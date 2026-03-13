@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 31788
+
+Bill To:
+Astrea Jones
+Ship To:
+14609, Rochester,
+New York, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Sep 13 2012
+Standard Class
+$2,264.78
+
+Item Quantity Rate Amount
+
+Fellowes Officeware Wire Shelving 5 $449.15 $2,245.75
+Storage, Office Supplies, OFF-ST-4273
+
+Subtotal:
+Shipping:
+Total:
+$2,245.75
+$19.03
+$2,264.78
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AJ10960140-41165

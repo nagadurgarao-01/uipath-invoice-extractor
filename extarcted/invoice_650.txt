@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 1259
+
+Bill To:
+Maribeth Dona
+Ship To:
+Cuernavaca, Morelos,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+Oct 20 2012
+Second Class
+$5,381.04
+
+Item Quantity Rate Amount
+
+Canon Fax Machine, High-Speed 5 $1,053.19 $5,265.95
+Copiers, Technology, TEC-CO-3688
+
+Subtotal: $5,265.95
+Discount (0.2%): $10.53
+Shipping: $125.62
+Total: $5,381.04
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-MD1735082-41202

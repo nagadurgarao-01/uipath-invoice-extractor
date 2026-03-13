@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 12378
+
+Date: May 25 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Gene Hale Portsmouth, England,
+United Kingdom Balance Due: $40,102.33
+
+Item Quantity Rate Amount
+
+Tenex Lockers, Single Width 14 $2,858.52 $40,019.28
+Storage, Office Supplies, OFF-ST-6263
+
+Subtotal:
+Shipping:
+Total:
+$40,019.28
+$83.05
+$40,102.33
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-GH14485139-41054

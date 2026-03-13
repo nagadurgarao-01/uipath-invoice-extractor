@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 4659
+
+Bill To:
+Dave Hallsten
+Ship To:
+San Salvador, San
+Salvador, El Salvador
+Date:
+Ship Mode:
+Balance Due:
+Sep 28 2012
+Second Class
+$2,280.47
+
+Item Quantity Rate Amount
+
+Fellowes Lockers, Single Width 4 $552.96 $2,211.84
+Storage, Office Supplies, OFF-ST-4268
+
+Subtotal:
+Shipping:
+Total:
+$2,211.84
+$68.63
+$2,280.47
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-DH1307539-41180

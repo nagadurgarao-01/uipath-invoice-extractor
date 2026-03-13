@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 9226
+
+Date: Nov 11 2012
+Bill To: Ship To: Ship Mode: Second Class
+Ted Trevino Santo Domingo,
+Santo Domingo, Balance Due: $925.25
+Dominican Republic
+
+Item Quantity Rate Amount
+
+Harbour Creations Executive Leather Armchair, Adjustable 2 $507.84 $1,015.68
+Chairs, Furniture, FUR-CH-4530
+
+Subtotal: $1,015.68
+Discount (20%): $203.14
+Shipping: $112.71
+Total: $925.25
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-TT2107036-41224

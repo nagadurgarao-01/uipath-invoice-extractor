@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 50411
+
+Date: Nov 08 2012
+Bill To: Ship To: Ship Mode: First Class
+Dianna Wilson Kharkiv, Kharkiv,
+Ukraine Balance Due: $8,025.28
+
+Item Quantity Rate Amount
+
+Chromcraft Round Table, Rectangular 4 $1,858.68 $7,434.72
+Tables, Furniture, FUR-TA-3771
+
+Subtotal:
+Shipping:
+Total:
+$7,434.72
+$590.56
+$8,025.28
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : UP-2012-DW3480137-41221

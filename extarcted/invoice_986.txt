@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 17041
+
+Bill To:
+Trudy Brown
+Ship To:
+Vienna, Vienna,
+Austria
+Date:
+Ship Mode:
+Balance Due:
+Nov 23 2012
+First Class
+$4,932.08
+
+Item Quantity Rate Amount
+
+Canon Fax and Copier, Color 5 $963.90 $4,819.50
+Copiers, Technology, TEC-CO-3682
+
+Subtotal:
+Shipping:
+Total:
+$4,819.50
+$112.58
+$4,932.08
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-TB216258-41236

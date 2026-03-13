@@ -1,0 +1,29 @@
+SuperStore INVOICE
+# 18063
+
+Bill To:
+Paul Stevenson
+Ship To:
+Prato, Tuscany, Italy
+Date:
+Ship Mode:
+Balance Due:
+Jan 22 2012
+Standard Class
+$3,829.96
+
+Item Quantity Rate Amount
+
+Rogers Lockers, Single Width 7 $888.93 $6,222.51
+Storage, Office Supplies, OFF-ST-5702
+
+Subtotal: $6,222.51
+Discount (40%): $2,489.00
+Shipping: $96.45
+Total: $3,829.96
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-PS1897064-40930

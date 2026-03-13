@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 33399
+
+Bill To:
+Adrian Hane
+Ship To:
+85705, Tucson,
+Arizona, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Jul 17 2012
+Same Day
+$860.38
+
+Item Quantity Rate Amount
+
+Office Star - Ergonomically Designed Knee Chair 4 $259.14 $1,036.54
+Chairs, Furniture, FUR-CH-5428
+
+Subtotal: $1,036.54
+Discount (20%): $207.31
+Shipping: $31.15
+Total: $860.38
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AH10120140-41107

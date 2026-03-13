@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 6817
+
+Bill To:
+Aaron Hawkins
+Ship To:
+Villa Canales,
+Guatemala,
+Guatemala
+Date:
+Ship Mode:
+Balance Due:
+Oct 23 2012
+Standard Class
+$10,672.30
+
+Item Quantity Rate Amount
+
+Samsung Smart Phone, VoIP 5 $2,120.80 $10,604.00
+Phones, Technology, TEC-PH-5841
+
+Subtotal:
+Shipping:
+Total:
+$10,604.00
+$68.30
+$10,672.30
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-AH1003051-41205

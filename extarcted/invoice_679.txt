@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 4853
+
+Date: Sep 20 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Michael Granlund Tegucigalpa,
+Francisco Morazán, Balance Due: $7,696.58
+Honduras
+
+Item Quantity Rate Amount
+
+Safco Library with Doors, Traditional 9 $1,403.24 $12,629.20
+Bookcases, Furniture, FUR-BO-5788
+
+Subtotal: $12,629.20
+Discount (40%): $5,051.68
+Shipping: $119.06
+Total: $7,696.58
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-MG1789055-41172

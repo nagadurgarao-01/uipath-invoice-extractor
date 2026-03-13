@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 38990
+
+Bill To:
+Arianne Irving
+Ship To:
+94513, Brentwood,
+California, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Dec 28 2012
+Standard Class
+$1,047.91
+
+Item Quantity Rate Amount
+
+HTC One 4 $319.97 $1,279.87
+Phones, Technology, TEC-PH-4793
+
+Subtotal: $1,279.87
+Discount (20%): $255.97
+Shipping: $24.01
+Total: $1,047.91
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AI10855140-41271

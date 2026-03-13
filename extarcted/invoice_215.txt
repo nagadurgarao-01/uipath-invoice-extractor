@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 38319
+
+Bill To:
+Arthur Prichep
+Ship To:
+80219, Denver,
+Colorado, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Aug 22 2012
+Standard Class
+$1,050.64
+
+Item Quantity Rate Amount
+
+Cisco SPA525G2 IP Phone - Wireless 9 $143.64 $1,292.76
+Phones, Technology, TEC-PH-3814
+
+Subtotal: $1,292.76
+Discount (20%): $258.55
+Shipping: $16.43
+Total: $1,050.64
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AP10915140-41143

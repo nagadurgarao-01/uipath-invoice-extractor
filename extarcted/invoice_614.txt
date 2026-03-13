@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 2641
+
+Bill To:
+Larry Hughes
+Ship To:
+Santo Domingo,
+Santo Domingo,
+Dominican Republic
+Date:
+Ship Mode:
+Balance Due:
+Aug 08 2012
+Same Day
+$10,233.03
+
+Item Quantity Rate Amount
+
+Samsung Smart Phone, Cordless 6 $2,044.80 $12,268.80
+Phones, Technology, TEC-PH-5839
+
+Subtotal: $12,268.80
+Discount (20%): $2,453.76
+Shipping: $417.99
+Total: $10,233.03
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-LH1675036-41129

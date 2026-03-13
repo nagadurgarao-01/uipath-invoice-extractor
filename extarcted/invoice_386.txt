@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 27262
+
+Bill To:
+David Philippe
+Ship To:
+Thane, Maharashtra,
+India
+Date:
+Ship Mode:
+Balance Due:
+Sep 21 2012
+Second Class
+$2,838.51
+
+Item Quantity Rate Amount
+
+Dania Floating Shelf Set, Mobile 4 $687.48 $2,749.92
+Bookcases, Furniture, FUR-BO-3898
+
+Subtotal:
+Shipping:
+Total:
+$2,749.92
+$88.59
+$2,838.51
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DP1316558-41173

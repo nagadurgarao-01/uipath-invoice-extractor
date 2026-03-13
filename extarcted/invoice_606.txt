@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 30450
+
+Bill To:
+Ken Lonsdale
+Ship To:
+Papakura, Auckland,
+New Zealand
+Date:
+Ship Mode:
+Balance Due:
+Jan 03 2012
+Standard Class
+$2,296.99
+
+Item Quantity Rate Amount
+
+Hewlett Wireless Fax, Laser 4 $912.46 $3,649.82
+Copiers, Technology, TEC-CO-4593
+
+Subtotal: $3,649.82
+Discount (40%): $1,459.93
+Shipping: $107.10
+Total: $2,296.99
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-KL1664592-40911

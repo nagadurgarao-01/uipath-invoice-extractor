@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 13130
+
+Bill To:
+Todd Sumrall
+Ship To:
+Farnborough,
+England, United
+Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Feb 29 2012
+Standard Class
+$4,093.75
+
+Item Quantity Rate Amount
+
+Safco Classic Bookcase, Traditional 3 $1,314.45 $3,943.35
+Bookcases, Furniture, FUR-BO-5763
+
+Subtotal:
+Shipping:
+Total:
+$3,943.35
+$150.40
+$4,093.75
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-TS21370139-40968

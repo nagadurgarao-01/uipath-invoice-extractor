@@ -1,0 +1,22 @@
+SuperStore INVOICE
+# 41353
+
+Date: Jan 20 2013
+Bill To: Ship To: Ship Mode: First Class
+Greg Matthias Tunis, Tunis, Tunisia
+Balance Due: $430.77
+
+Item Quantity Rate Amount
+
+Sharp Wireless Fax, Color 1 $357.36 $357.36
+Copiers, Technology, TEC-CO-6009
+
+Subtotal: $357.36
+Shipping: $73.41
+Total: $430.77
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : TS-2013-GM4680133-41294

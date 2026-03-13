@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 50253
+
+Date: Jul 19 2012
+Bill To: Ship To: Ship Mode: Second Class
+Ivan Gibson Alexandria, Al
+Iskandariyah, Egypt Balance Due: $2,267.19
+
+Item Quantity Rate Amount
+
+Motorola Speaker Phone, Cordless 4 $530.52 $2,122.08
+Phones, Technology, TEC-PH-5270
+
+Subtotal:
+Shipping:
+Total:
+$2,122.08
+$145.11
+$2,267.19
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : EG-2012-IG508538-41109

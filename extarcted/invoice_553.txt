@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 58
+
+Date: May 16 2012
+Bill To: Ship To: Ship Mode: Second Class
+Jill Matthias Tulancingo, Hidalgo,
+Mexico Balance Due: $11,070.16
+
+Item Quantity Rate Amount
+
+Nokia Smart Phone, Full Size 5 $2,124.50 $10,622.50
+Phones, Technology, TEC-PH-5355
+
+Subtotal:
+Shipping:
+Total:
+$10,622.50
+$447.66
+$11,070.16
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-JM1558082-41045

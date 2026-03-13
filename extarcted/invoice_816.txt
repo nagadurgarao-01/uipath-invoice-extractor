@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 220
+
+Date: Dec 27 2012
+Bill To: Ship To: Ship Mode: Second Class
+Rick Reed Santo Domingo,
+Santo Domingo, Balance Due: $7,490.62
+Dominican Republic
+
+Item Quantity Rate Amount
+
+Samsung Smart Phone, VoIP 5 $1,696.64 $8,483.20
+Phones, Technology, TEC-PH-5841
+
+Subtotal: $8,483.20
+Discount (20%): $1,696.64
+Shipping: $704.06
+Total: $7,490.62
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-RR1952536-41270

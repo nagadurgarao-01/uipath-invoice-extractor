@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 24932
+
+Bill To:
+Raymond Buch
+Ship To:
+Cairns, Queensland,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Nov 14 2012
+Standard Class
+$16,042.14
+
+Item Quantity Rate Amount
+
+Ikea Library with Doors, Traditional 11 $2,398.37 $26,382.11
+Bookcases, Furniture, FUR-BO-4863
+
+Subtotal: $26,382.11
+Discount (40%): $10,552.84
+Shipping: $212.87
+Total: $16,042.14
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-RB193607-41227

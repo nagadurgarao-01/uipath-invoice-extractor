@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 27564
+
+Bill To:
+Joy Smith
+Ship To:
+Jakarta, Jakarta,
+Indonesia
+Date:
+Ship Mode:
+Balance Due:
+Jun 24 2012
+Standard Class
+$6,202.26
+
+Item Quantity Rate Amount
+
+Lesro Conference Table, Rectangular 5 $2,266.15 $11,330.74
+Tables, Furniture, FUR-TA-5059
+
+Subtotal: $11,330.74
+Discount (47%): $5,325.45
+Shipping: $196.97
+Total: $6,202.26
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JS1603059-41084

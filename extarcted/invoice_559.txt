@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 11765
+
+Date: Nov 25 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Jim Radford Menden, North
+Rhine-Westphalia, Balance Due: $7,605.37
+Germany
+
+Item Quantity Rate Amount
+
+Hoover Stove, White 4 $2,039.80 $8,159.18
+Appliances, Office Supplies, OFF-AP-4745
+
+Subtotal: $8,159.18
+Discount (10%): $815.92
+Shipping: $262.11
+Total: $7,605.37
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-JR1567048-41238

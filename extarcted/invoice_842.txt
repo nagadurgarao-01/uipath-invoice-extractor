@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 14643
+
+Date: Apr 25 2012
+Bill To: Ship To: Ship Mode: Same Day
+Roy Collins Paris, Ile-de-France,
+France Balance Due: $6,491.78
+
+Item Quantity Rate Amount
+
+Nokia Headset, with Caller ID 11 $683.58 $7,519.36
+Phones, Technology, TEC-PH-5342
+
+Subtotal: $7,519.36
+Discount (15%): $1,127.90
+Shipping: $100.32
+Total: $6,491.78
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-RC1982545-41024

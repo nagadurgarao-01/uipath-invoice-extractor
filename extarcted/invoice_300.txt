@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 21624
+
+Bill To:
+Cari Sayre
+Ship To:
+Luoyang, Fujian,
+China
+Date:
+Ship Mode:
+Balance Due:
+Aug 18 2012
+Standard Class
+$7,539.25
+
+Item Quantity Rate Amount
+
+SAFCO Executive Leather Armchair, Black 4 $1,836.00 $7,344.00
+Chairs, Furniture, FUR-CH-5774
+
+Subtotal:
+Shipping:
+Total:
+$7,344.00
+$195.25
+$7,539.25
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-CS1184527-41139

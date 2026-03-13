@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 31022
+
+Date: May 30 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Erin Smith Ballarat, Victoria,
+Australia Balance Due: $3,094.46
+
+Item Quantity Rate Amount
+
+Breville Refrigerator, Black 4 $1,245.02 $4,980.10
+Appliances, Office Supplies, OFF-AP-3574
+
+Subtotal: $4,980.10
+Discount (40%): $1,992.04
+Shipping: $106.40
+Total: $3,094.46
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-ES140807-41059

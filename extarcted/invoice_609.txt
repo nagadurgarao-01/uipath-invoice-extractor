@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 19542
+
+Bill To:
+Kristina Nunn
+Ship To:
+Madrid, Madrid,
+Spain
+Date:
+Ship Mode:
+Balance Due:
+Oct 11 2012
+Same Day
+$1,059.10
+
+Item Quantity Rate Amount
+
+Smead Trays, Industrial 5 $220.32 $1,101.60
+Storage, Office Supplies, OFF-ST-6066
+
+Subtotal: $1,101.60
+Discount (10%): $110.16
+Shipping: $67.66
+Total: $1,059.10
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-KN16705120-41193

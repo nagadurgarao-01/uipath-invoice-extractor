@@ -1,0 +1,29 @@
+SuperStore INVOICE
+# 48564
+
+Bill To:
+Dennis Bolton
+Ship To:
+Kitwe, Copperbelt,
+Zambia
+Date:
+Ship Mode:
+Balance Due:
+Sep 07 2012
+Second Class
+$731.65
+
+Item Quantity Rate Amount
+
+Hon Swivel Stool, Black 2 $322.44 $644.88
+Chairs, Furniture, FUR-CH-4702
+
+Subtotal: $644.88
+Shipping: $86.77
+Total: $731.65
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ZA-2012-DB3360146-41159

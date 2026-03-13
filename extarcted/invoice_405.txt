@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 15239
+
+Date: Dec 25 2012
+Bill To: Ship To: Ship Mode: Same Day
+Dennis Kane The Hague, South
+Holland, Netherlands Balance Due: $4,268.83
+
+Item Quantity Rate Amount
+
+Novimex Executive Leather Armchair, Red 6 $1,380.60 $8,283.60
+Chairs, Furniture, FUR-CH-5380
+
+Subtotal: $8,283.60
+Discount (50%): $4,141.80
+Shipping: $127.03
+Total: $4,268.83
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-DK1337591-41268

@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 19902
+
+Date: Sep 20 2012
+Bill To: Ship To: Ship Mode: Second Class
+Tamara Willingham La Baule-Escoublac,
+Pays de la Loire, Balance Due: $3,591.43
+France
+
+Item Quantity Rate Amount
+
+Safco Classic Bookcase, Metal 3 $1,181.55 $3,544.64
+Bookcases, Furniture, FUR-BO-5760
+
+Subtotal: $3,544.64
+Discount (10%): $354.46
+Shipping: $401.25
+Total: $3,591.43
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-TW2102545-41172

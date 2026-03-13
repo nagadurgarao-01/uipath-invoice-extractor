@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 27921
+
+Bill To:
+Neoma Murray
+Ship To:
+Parbhani,
+Maharashtra, India
+Date:
+Ship Mode:
+Balance Due:
+Jul 11 2012
+Standard Class
+$2,234.16
+
+Item Quantity Rate Amount
+
+Hon Wood Table, Rectangular 2 $1,057.80 $2,115.60
+Tables, Furniture, FUR-TA-4712
+
+Subtotal:
+Shipping:
+Total:
+$2,115.60
+$118.56
+$2,234.16
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-NM1852058-41101

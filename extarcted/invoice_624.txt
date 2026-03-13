@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 6752
+
+Bill To:
+Lena Radford
+Ship To:
+San Salvador, San
+Salvador, El Salvador
+Date:
+Ship Mode:
+Balance Due:
+Mar 24 2012
+Standard Class
+$9,857.26
+
+Item Quantity Rate Amount
+
+HP Fax Machine, Laser 7 $1,396.92 $9,778.44
+Copiers, Technology, TEC-CO-4776
+
+Subtotal: $9,778.44
+Discount (0.2%): $19.56
+Shipping: $98.38
+Total: $9,857.26
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-LR1691539-40992

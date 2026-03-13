@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 4078
+
+Bill To:
+Pauline Webber
+Ship To:
+Orizaba, Veracruz,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+Sep 22 2012
+Standard Class
+$4,510.98
+
+Item Quantity Rate Amount
+
+Dania Classic Bookcase, Metal 5 $1,093.92 $5,469.60
+Bookcases, Furniture, FUR-BO-3889
+
+Subtotal: $5,469.60
+Discount (20%): $1,093.92
+Shipping: $135.30
+Total: $4,510.98
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-PW1903082-41174

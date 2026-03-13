@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 24395
+
+Bill To:
+Sarah Bern
+Ship To:
+Gold Coast,
+Queensland,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Dec 28 2012
+Second Class
+$727.89
+
+Item Quantity Rate Amount
+
+Safco Floating Shelf Set, Metal 2 $353.16 $706.32
+Bookcases, Furniture, FUR-BO-5777
+
+Subtotal: $706.32
+Discount (10%): $70.63
+Shipping: $92.20
+Total: $727.89
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-SB201707-41271

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 47569
+
+Date: Sep 20 2012
+Bill To: Ship To: Ship Mode: First Class
+Jamie Kunitz Porto-Novo, Ouémé,
+Benin Balance Due: $1,336.38
+
+Item Quantity Rate Amount
+
+KitchenAid Microwave, Red 2 $620.64 $1,241.28
+Appliances, Office Supplies, OFF-AP-4957
+
+Subtotal:
+Shipping:
+Total:
+$1,241.28
+$95.10
+$1,336.38
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : BN-2012-JK520515-41172

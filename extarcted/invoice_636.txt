@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 14130
+
+Bill To:
+Liz Thompson
+Ship To:
+Nanterre, Ile-de-
+France, France
+Date:
+Ship Mode:
+Balance Due:
+Mar 07 2013
+Standard Class
+$6,890.46
+
+Item Quantity Rate Amount
+
+Safco 3-Shelf Cabinet, Mobile 7 $1,079.57 $7,556.98
+Bookcases, Furniture, FUR-BO-5746
+
+Subtotal: $7,556.98
+Discount (10%): $755.70
+Shipping: $89.18
+Total: $6,890.46
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-LT1711045-41340

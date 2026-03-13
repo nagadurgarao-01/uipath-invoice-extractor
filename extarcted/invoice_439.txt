@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 48223
+
+Date: Jan 10 2012
+Bill To: Ship To: Ship Mode: Same Day
+Elpida Rittenbach Budapest, Budapest,
+Hungary Balance Due: $2,468.55
+
+Item Quantity Rate Amount
+
+Canon Ink, Laser 4 $588.60 $2,354.40
+Copiers, Technology, TEC-CO-3697
+
+Subtotal:
+Shipping:
+Total:
+$2,354.40
+$114.15
+$2,468.55
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : HU-2012-ER385557-40918

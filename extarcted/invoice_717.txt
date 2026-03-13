@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 41346
+
+Date: Aug 16 2012
+Bill To: Ship To: Ship Mode: First Class
+Muhammed Yedwab Istanbul, Istanbul,
+Turkey Balance Due: $1,043.23
+
+Item Quantity Rate Amount
+
+Dania Library with Doors, Metal 4 $578.98 $2,315.90
+Bookcases, Furniture, FUR-BO-3901
+
+Subtotal: $2,315.90
+Discount (60%): $1,389.54
+Shipping: $116.87
+Total: $1,043.23
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : TU-2012-MY8295134-41137

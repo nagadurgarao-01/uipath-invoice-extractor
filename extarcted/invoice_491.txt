@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 24450
+
+Bill To:
+Greg Matthias
+Ship To:
+Sydney, New South
+Wales, Australia
+Date:
+Ship Mode:
+Balance Due:
+Mar 05 2013
+Standard Class
+$435.99
+
+Item Quantity Rate Amount
+
+Hon Executive Leather Armchair, Adjustable 1 $409.24 $409.24
+Chairs, Furniture, FUR-CH-4654
+
+Subtotal: $409.24
+Discount (10%): $40.92
+Shipping: $67.67
+Total: $435.99
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-GM146807-41338

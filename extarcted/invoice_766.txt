@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 16411
+
+Bill To:
+Paul MacIntyre
+Ship To:
+Wolverhampton,
+England, United
+Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Nov 03 2012
+Standard Class
+$6,306.19
+
+Item Quantity Rate Amount
+
+Bush Floating Shelf Set, Pine 6 $1,035.72 $6,214.32
+Bookcases, Furniture, FUR-BO-3636
+
+Subtotal:
+Shipping:
+Total:
+$6,214.32
+$91.87
+$6,306.19
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-PM18940139-41216

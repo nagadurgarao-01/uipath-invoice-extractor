@@ -1,0 +1,26 @@
+SuperStore INVOICE
+# 4960
+
+Date: Nov 21 2012
+Bill To: Ship To: Ship Mode: First Class
+Shui Tom Chinandega,
+Chinandega, Balance Due: $32,354.53
+Nicaragua
+
+Item Quantity Rate Amount
+
+Hamilton Beach Microwave, Black 13 $2,443.48 $31,765.24
+Appliances, Office Supplies, OFF-AP-4497
+
+Subtotal:
+Shipping:
+Total:
+$31,765.24
+$589.29
+$32,354.53
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-ST2053093-41234

@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 21912
+
+Bill To:
+Michael Chen
+Ship To:
+Jakarta, Jakarta,
+Indonesia
+Date:
+Ship Mode:
+Balance Due:
+Jul 26 2012
+Standard Class
+$2,383.33
+
+Item Quantity Rate Amount
+
+Sharp Fax Machine, Digital 3 $823.86 $2,471.58
+Copiers, Technology, TEC-CO-5998
+
+Subtotal: $2,471.58
+Discount (7%): $173.01
+Shipping: $84.76
+Total: $2,383.33
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-MC1784559-41116

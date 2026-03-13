@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 6183
+
+Bill To:
+Bruce Stewart
+Ship To:
+Cuenca, Azuay,
+Ecuador
+Date:
+Ship Mode:
+Balance Due:
+Sep 12 2012
+Standard Class
+$2,139.03
+
+Item Quantity Rate Amount
+
+Nokia Speaker Phone, VoIP 5 $410.80 $2,054.00
+Phones, Technology, TEC-PH-5359
+
+Subtotal:
+Shipping:
+Total:
+$2,054.00
+$85.03
+$2,139.03
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-BS1175537-41164

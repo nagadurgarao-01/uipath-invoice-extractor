@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 30936
+
+Bill To:
+Nicole Hansen
+Ship To:
+Wellington,
+Wellington, New
+Zealand
+Date:
+Ship Mode:
+Balance Due:
+Oct 05 2012
+Standard Class
+$7,322.06
+
+Item Quantity Rate Amount
+
+SanDisk Memory Card, USB 8 $900.96 $7,207.68
+Accessories, Technology, TEC-AC-5875
+
+Subtotal:
+Shipping:
+Total:
+$7,207.68
+$114.38
+$7,322.06
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-NH1861092-41187

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 24095
+
+Date: Aug 08 2012
+Bill To: Ship To: Ship Mode: Second Class
+Katharine Harms Bijie, Guizhou, China
+Balance Due: $3,940.20
+
+Item Quantity Rate Amount
+
+Sharp Copy Machine, Laser 4 $956.16 $3,824.64
+Copiers, Technology, TEC-CO-5992
+
+Subtotal:
+Shipping:
+Total:
+$3,824.64
+$115.56
+$3,940.20
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-KH1633027-41129

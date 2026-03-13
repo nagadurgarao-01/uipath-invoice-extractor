@@ -1,0 +1,29 @@
+SuperStore INVOICE
+# 15780
+
+Bill To:
+Matt Hagelstein
+Ship To:
+Cork, Cork, Ireland
+Date:
+Ship Mode:
+Balance Due:
+May 31 2012
+Standard Class
+$2,714.94
+
+Item Quantity Rate Amount
+
+Ikea Classic Bookcase, Traditional 5 $1,029.38 $5,146.88
+Bookcases, Furniture, FUR-BO-4851
+
+Subtotal: $5,146.88
+Discount (50%): $2,573.44
+Shipping: $141.50
+Total: $2,714.94
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-MH1762062-41060

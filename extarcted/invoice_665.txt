@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 30900
+
+Bill To:
+Max Jones
+Ship To:
+Newcastle, New
+South Wales,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Dec 04 2012
+Standard Class
+$8,164.75
+
+Item Quantity Rate Amount
+
+Epson Phone, Wireless 10 $809.70 $8,097.00
+Machines, Technology, TEC-MA-4204
+
+Subtotal:
+Shipping:
+Total:
+$8,097.00
+$67.75
+$8,164.75
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-MJ177407-41247

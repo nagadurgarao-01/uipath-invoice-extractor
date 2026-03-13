@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 4344
+
+Bill To:
+Dana Kaydos
+Ship To:
+Monterrey, Nuevo
+León, Mexico
+Date:
+Ship Mode:
+Balance Due:
+Jun 06 2012
+Standard Class
+$3,495.83
+
+Item Quantity Rate Amount
+
+Brother Fax Machine, Digital 4 $846.78 $3,387.13
+Copiers, Technology, TEC-CO-3596
+
+Subtotal: $3,387.13
+Discount (0.2%): $6.77
+Shipping: $115.47
+Total: $3,495.83
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-DK1289582-41066

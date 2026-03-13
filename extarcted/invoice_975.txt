@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 25881
+
+Bill To:
+Tony Molinari
+Ship To:
+Surabaya, Jawa
+Timur, Indonesia
+Date:
+Ship Mode:
+Balance Due:
+Nov 17 2012
+First Class
+$4,368.45
+
+Item Quantity Rate Amount
+
+Novimex Swivel Stool, Black 7 $827.97 $5,795.81
+Chairs, Furniture, FUR-CH-5412
+
+Subtotal: $5,795.81
+Discount (27%): $1,564.87
+Shipping: $137.51
+Total: $4,368.45
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-TM2149059-41230

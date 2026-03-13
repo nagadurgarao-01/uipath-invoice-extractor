@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 23952
+
+Bill To:
+Lena Radford
+Ship To:
+Ajmer, Rajasthan,
+India
+Date:
+Ship Mode:
+Balance Due:
+Jan 06 2013
+Standard Class
+$4,303.47
+
+Item Quantity Rate Amount
+
+Lesro Wood Table, with Bottom Storage 3 $1,402.29 $4,206.87
+Tables, Furniture, FUR-TA-5074
+
+Subtotal:
+Shipping:
+Total:
+$4,206.87
+$96.60
+$4,303.47
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-LR1691558-41280

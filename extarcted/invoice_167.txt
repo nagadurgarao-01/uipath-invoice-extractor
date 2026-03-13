@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 767
+
+Bill To:
+Annie Zypern
+Ship To:
+León, León,
+Nicaragua
+Date:
+Ship Mode:
+Balance Due:
+Dec 28 2012
+Second Class
+$19,649.94
+
+Item Quantity Rate Amount
+
+Novimex Executive Leather Armchair, Adjustable 8 $2,429.44 $19,435.52
+Chairs, Furniture, FUR-CH-5378
+
+Subtotal:
+Shipping:
+Total:
+$19,435.52
+$214.42
+$19,649.94
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-AZ1075093-41271

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 11601
+
+Date: Jun 15 2012
+Bill To: Ship To: Ship Mode: First Class
+Jill Fjeld Aprilia, Lazio, Italy
+Balance Due: $1,279.38
+
+Item Quantity Rate Amount
+
+Hamilton Beach Microwave, White 2 $561.30 $1,122.60
+Appliances, Office Supplies, OFF-AP-4500
+
+Subtotal:
+Shipping:
+Total:
+$1,122.60
+$156.78
+$1,279.38
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-JF1556564-41075

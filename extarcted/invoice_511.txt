@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 6659
+
+Bill To:
+Henry MacAllister
+Ship To:
+La Ceiba, Atlántida,
+Honduras
+Date:
+Ship Mode:
+Balance Due:
+Sep 08 2012
+Standard Class
+$1,461.75
+
+Item Quantity Rate Amount
+
+Samsung Smart Phone, Cordless 3 $766.80 $2,300.40
+Phones, Technology, TEC-PH-5839
+
+Subtotal: $2,300.40
+Discount (40%): $920.16
+Shipping: $81.51
+Total: $1,461.75
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-HM1498055-41160

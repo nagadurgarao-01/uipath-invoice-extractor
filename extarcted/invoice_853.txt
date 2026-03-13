@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 48121
+
+Bill To:
+Sally Hughsby
+Ship To:
+Ulan Bator,
+Ulaanbaatar,
+Mongolia
+Date:
+Ship Mode:
+Balance Due:
+Jan 21 2012
+Standard Class
+$7,553.62
+
+Item Quantity Rate Amount
+
+Fellowes Lockers, Single Width 6 $1,244.16 $7,464.96
+Storage, Office Supplies, OFF-ST-4268
+
+Subtotal:
+Shipping:
+Total:
+$7,464.96
+$88.66
+$7,553.62
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MG-2012-SH997584-40929

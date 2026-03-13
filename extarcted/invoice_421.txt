@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 16316
+
+Date: Jan 15 2012
+Bill To: Ship To: Ship Mode: Second Class
+Don Jones Langen, Lower
+Saxony, Germany Balance Due: $1,145.34
+
+Item Quantity Rate Amount
+
+Hewlett Copy Machine, Laser 2 $526.62 $1,053.24
+Copiers, Technology, TEC-CO-4570
+
+Subtotal:
+Shipping:
+Total:
+$1,053.24
+$92.10
+$1,145.34
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-DJ1351048-40923

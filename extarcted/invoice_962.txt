@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 23466
+
+Bill To:
+Todd Sumrall
+Ship To:
+Visakhapatnam,
+Andhra Pradesh,
+India
+Date:
+Ship Mode:
+Balance Due:
+Oct 05 2012
+Standard Class
+$8,579.17
+
+Item Quantity Rate Amount
+
+Breville Refrigerator, Red 4 $2,077.32 $8,309.28
+Appliances, Office Supplies, OFF-AP-3575
+
+Subtotal:
+Shipping:
+Total:
+$8,309.28
+$269.89
+$8,579.17
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-TS2137058-41187

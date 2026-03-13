@@ -1,0 +1,26 @@
+SuperStore INVOICE
+# 18564
+
+Date: Aug 03 2012
+Bill To: Ship To: Ship Mode: Second Class
+Michelle Lonsdale Aix-en-Provence,
+Provence-Alpes-Côte Balance Due: $3,609.36
+d'Azur, France
+
+Item Quantity Rate Amount
+
+Boston Canvas, Fluorescent 8 $439.20 $3,513.60
+Art, Office Supplies, OFF-AR-3527
+
+Subtotal:
+Shipping:
+Total:
+$3,513.60
+$95.76
+$3,609.36
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-ML1804045-41124

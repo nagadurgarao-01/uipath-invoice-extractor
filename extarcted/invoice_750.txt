@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 5890
+
+Bill To:
+Parhena Norris
+Ship To:
+León, Guanajuato,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+Aug 23 2012
+Standard Class
+$3,973.99
+
+Item Quantity Rate Amount
+
+Konica Receipt Printer, Red 7 $557.20 $3,900.40
+Machines, Technology, TEC-MA-5019
+
+Subtotal:
+Shipping:
+Total:
+$3,900.40
+$73.59
+$3,973.99
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-PN1877582-41144

@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 25045
+
+Bill To:
+Bruce Stewart
+Ship To:
+Cairns, Queensland,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Jul 19 2012
+Second Class
+$6,607.39
+
+Item Quantity Rate Amount
+
+Bush Library with Doors, Pine 7 $1,535.81 $10,750.70
+Bookcases, Furniture, FUR-BO-3641
+
+Subtotal: $10,750.70
+Discount (40%): $4,300.28
+Shipping: $156.97
+Total: $6,607.39
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-BS117557-41109

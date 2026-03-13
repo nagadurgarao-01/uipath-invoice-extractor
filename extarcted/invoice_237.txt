@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 39057
+
+Bill To:
+Barry Gonzalez
+Ship To:
+38109, Memphis,
+Tennessee, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Dec 05 2012
+Standard Class
+$72.53
+
+Item Quantity Rate Amount
+
+Xerox 1909 2 $42.21 $84.42
+Paper, Office Supplies, OFF-PA-6460
+
+Subtotal: $84.42
+Discount (20%): $16.88
+Shipping: $4.99
+Total: $72.53
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-BG11035140-41248

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 1601
+
+Bill To:
+Dean Braden
+Ship To:
+São Paulo, São
+Paulo, Brazil
+Date:
+Ship Mode:
+Balance Due:
+Jun 06 2012
+First Class
+$1,637.37
+
+Item Quantity Rate Amount
+
+Office Star Rocking Chair, Set of Two 4 $381.76 $1,527.04
+Chairs, Furniture, FUR-CH-5449
+
+Subtotal:
+Shipping:
+Total:
+$1,527.04
+$110.33
+$1,637.37
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-DB1321018-41066

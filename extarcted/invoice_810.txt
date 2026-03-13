@@ -1,0 +1,22 @@
+SuperStore INVOICE
+# 42502
+
+Date: May 01 2012
+Bill To: Ship To: Ship Mode: First Class
+Richard Bierner Sumy, Sumy, Ukraine
+Balance Due: $694.31
+
+Item Quantity Rate Amount
+
+Cisco Signal Booster, Cordless 2 $309.36 $618.72
+Phones, Technology, TEC-PH-3800
+
+Subtotal: $618.72
+Shipping: $75.59
+Total: $694.31
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : UP-2012-RB9435137-41030

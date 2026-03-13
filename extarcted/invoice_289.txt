@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 9354
+
+Bill To:
+Bruce Stewart
+Ship To:
+Tecomán, Colima,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+Oct 24 2012
+Second Class
+$1,116.56
+
+Item Quantity Rate Amount
+
+Chromcraft Coffee Table, Adjustable Height 3 $430.85 $1,292.54
+Tables, Furniture, FUR-TA-3755
+
+Subtotal: $1,292.54
+Discount (20%): $258.51
+Shipping: $82.53
+Total: $1,116.56
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-BS1175582-41206

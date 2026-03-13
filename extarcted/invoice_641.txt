@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 11244
+
+Date: Nov 30 2012
+Bill To: Ship To: Ship Mode: First Class
+Lori Olson Stockholm,
+Stockholm, Sweden Balance Due: $700.01
+
+Item Quantity Rate Amount
+
+Acco Binding Machine, Recycled 7 $180.08 $1,260.53
+Binders, Office Supplies, OFF-BI-2902
+
+Subtotal: $1,260.53
+Discount (50%): $630.27
+Shipping: $69.75
+Total: $700.01
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-LO17170124-41243

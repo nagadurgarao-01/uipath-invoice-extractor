@@ -1,0 +1,22 @@
+SuperStore INVOICE
+# 42414
+
+Date: Dec 19 2012
+Bill To: Ship To: Ship Mode: Same Day
+Nat Gilpin Monrovia,
+Montserrado, Liberia Balance Due: $603.71
+
+Item Quantity Rate Amount
+
+Eldon File Cart, Single Width 2 $256.74 $513.48
+Storage, Office Supplies, OFF-ST-4057
+
+Subtotal: $513.48
+Shipping: $90.23
+Total: $603.71
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : LI-2012-NG835573-41262

@@ -1,0 +1,26 @@
+SuperStore INVOICE
+# 2637
+
+Date: Jan 11 2012
+Bill To: Ship To: Ship Mode: First Class
+Philip Fox San Pablo de las
+Salinas, México, Balance Due: $13,331.84
+Mexico
+
+Item Quantity Rate Amount
+
+Smead Lockers, Blue 10 $1,322.80 $13,228.00
+Storage, Office Supplies, OFF-ST-6046
+
+Subtotal:
+Shipping:
+Total:
+$13,228.00
+$103.84
+$13,331.84
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-PF1916582-40919

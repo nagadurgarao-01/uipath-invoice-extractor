@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 2034
+
+Bill To:
+Damala Kotsonis
+Ship To:
+Santo Domingo,
+Santo Domingo,
+Dominican Republic
+Date:
+Ship Mode:
+Balance Due:
+Jun 29 2012
+Standard Class
+$10,555.55
+
+Item Quantity Rate Amount
+
+Cuisinart Refrigerator, Red 7 $1,852.03 $12,964.22
+Appliances, Office Supplies, OFF-AP-3869
+
+Subtotal: $12,964.22
+Discount (20%): $2,592.84
+Shipping: $184.17
+Total: $10,555.55
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-DK1283536-41089

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 48599
+
+Date: Feb 29 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Ruben Dartt Vinnytsya, Vinnytsya,
+Ukraine Balance Due: $8,971.23
+
+Item Quantity Rate Amount
+
+Logitech Router, Erganomic 6 $1,470.78 $8,824.68
+Accessories, Technology, TEC-AC-5135
+
+Subtotal:
+Shipping:
+Total:
+$8,824.68
+$146.55
+$8,971.23
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : UP-2012-RD9900137-40968

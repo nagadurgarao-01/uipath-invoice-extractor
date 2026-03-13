@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 48781
+
+Bill To:
+Pete Armstrong
+Ship To:
+Johannesburg,
+Gauteng, South
+Africa
+Date:
+Ship Mode:
+Balance Due:
+Feb 15 2012
+First Class
+$39,406.65
+
+Item Quantity Rate Amount
+
+Smead Lockers, Industrial 14 $2,784.60 $38,984.40
+Storage, Office Supplies, OFF-ST-6047
+
+Subtotal:
+Shipping:
+Total:
+$38,984.40
+$422.25
+$39,406.65
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SF-2012-PA9060117-40954

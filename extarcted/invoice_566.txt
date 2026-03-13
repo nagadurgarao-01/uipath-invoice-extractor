@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 19393
+
+Bill To:
+John Castell
+Ship To:
+Bonn, North Rhine-
+Westphalia, Germany
+Date:
+Ship Mode:
+Balance Due:
+Sep 15 2012
+Standard Class
+$4,375.62
+
+Item Quantity Rate Amount
+
+Konica Card Printer, Red 5 $861.60 $4,308.00
+Machines, Technology, TEC-MA-5003
+
+Subtotal:
+Shipping:
+Total:
+$4,308.00
+$67.62
+$4,375.62
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-JC1577548-41167

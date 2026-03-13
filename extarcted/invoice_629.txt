@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 10408
+
+Date: Dec 02 2012
+Bill To: Ship To: Ship Mode: Same Day
+Lisa Ryan Hamburg, Hamburg,
+Germany Balance Due: $16,383.17
+
+Item Quantity Rate Amount
+
+Motorola Smart Phone, with Caller ID 5 $3,227.70 $16,138.50
+Phones, Technology, TEC-PH-5269
+
+Subtotal:
+Shipping:
+Total:
+$16,138.50
+$244.67
+$16,383.17
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-LR1703548-41245

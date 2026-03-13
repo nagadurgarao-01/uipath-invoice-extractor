@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 15824
+
+Bill To:
+Denise Leinenbach
+Ship To:
+Lowestoft, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Apr 19 2012
+Standard Class
+$3,542.49
+
+Item Quantity Rate Amount
+
+Cisco Speaker Phone, VoIP 5 $692.85 $3,464.25
+Phones, Technology, TEC-PH-3817
+
+Subtotal:
+Shipping:
+Total:
+$3,464.25
+$78.24
+$3,542.49
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-DL13330139-41018

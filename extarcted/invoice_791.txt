@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 30187
+
+Bill To:
+Phillip Breyer
+Ship To:
+Taipei, Taipei City,
+Taiwan
+Date:
+Ship Mode:
+Balance Due:
+Dec 16 2012
+First Class
+$4,527.06
+
+Item Quantity Rate Amount
+
+Lesro Round Table, with Bottom Storage 3 $1,356.03 $4,068.09
+Tables, Furniture, FUR-TA-5065
+
+Subtotal:
+Shipping:
+Total:
+$4,068.09
+$458.97
+$4,527.06
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-PB19210127-41259

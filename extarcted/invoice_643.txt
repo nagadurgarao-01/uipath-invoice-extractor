@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 45794
+
+Date: Dec 26 2012
+Bill To: Ship To: Ship Mode: Second Class
+Magdelene Morse Jizan, Jizan, Saudi
+Arabia Balance Due: $11,300.25
+
+Item Quantity Rate Amount
+
+Cisco Smart Phone, with Caller ID 4 $2,616.96 $10,467.84
+Phones, Technology, TEC-PH-3807
+
+Subtotal:
+Shipping:
+Total:
+$10,467.84
+$832.41
+$11,300.25
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SA-2012-MM7260110-41269

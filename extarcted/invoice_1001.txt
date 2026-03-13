@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 3875
+
+Bill To:
+Xylona Preis
+Ship To:
+Mejicanos, San
+Salvador, El Salvador
+Date:
+Ship Mode:
+Balance Due:
+May 03 2012
+Standard Class
+$22,940.02
+
+Item Quantity Rate Amount
+
+Hon Wood Table, with Bottom Storage 10 $2,833.76 $28,337.60
+Tables, Furniture, FUR-TA-4713
+
+Subtotal: $28,337.60
+Discount (20%): $5,667.52
+Shipping: $269.94
+Total: $22,940.02
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-XP2186539-41032

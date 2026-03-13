@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 26843
+
+Date: Oct 13 2012
+Bill To: Ship To: Ship Mode: Second Class
+Lisa Ryan Agra, Uttar Pradesh,
+India Balance Due: $15,368.68
+
+Item Quantity Rate Amount
+
+Panasonic Inkjet, White 7 $2,173.50 $15,214.50
+Machines, Technology, TEC-MA-5548
+
+Subtotal:
+Shipping:
+Total:
+$15,214.50
+$154.18
+$15,368.68
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-LR1703558-41195

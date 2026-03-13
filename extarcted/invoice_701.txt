@@ -1,0 +1,29 @@
+SuperStore INVOICE
+# 25451
+
+Bill To:
+Mike Pelletier
+Ship To:
+Yuci, Shanxi, China
+Date:
+Ship Mode:
+Balance Due:
+Jun 30 2012
+Second Class
+$8,093.04
+
+Item Quantity Rate Amount
+
+Lesro Round Table, Rectangular 6 $1,888.24 $11,329.42
+Tables, Furniture, FUR-TA-5064
+
+Subtotal: $11,329.42
+Discount (30%): $3,398.83
+Shipping: $162.45
+Total: $8,093.04
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-MP1817527-41090

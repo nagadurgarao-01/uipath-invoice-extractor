@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 50056
+
+Date: Sep 26 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Sean Miller Gagnoa, Fromager,
+Cote d'Ivoire Balance Due: $5,249.15
+
+Item Quantity Rate Amount
+
+Konica Inkjet, Wireless 4 $1,253.76 $5,015.04
+Machines, Technology, TEC-MA-5008
+
+Subtotal:
+Shipping:
+Total:
+$5,015.04
+$234.11
+$5,249.15
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IV-2012-SM1032029-41178

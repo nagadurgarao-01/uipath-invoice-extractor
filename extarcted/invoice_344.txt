@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 11877
+
+Date: Sep 13 2012
+Bill To: Ship To: Ship Mode: Same Day
+Corey-Lock Worcester, England,
+United Kingdom Balance Due: $3,885.15
+
+Item Quantity Rate Amount
+
+Sanford Markers, Water Color 12 $317.16 $3,805.92
+Art, Office Supplies, OFF-AR-5920
+
+Subtotal:
+Shipping:
+Total:
+$3,805.92
+$79.23
+$3,885.15
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-Co12640139-41165

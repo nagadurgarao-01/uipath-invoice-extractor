@@ -1,0 +1,29 @@
+SuperStore INVOICE
+# 25452
+
+Bill To:
+Mike Pelletier
+Ship To:
+Yuci, Shanxi, China
+Date:
+Ship Mode:
+Balance Due:
+Jun 30 2012
+Second Class
+$963.18
+
+Item Quantity Rate Amount
+
+Chromcraft Computer Table, Fully Assembled 2 $622.86 $1,245.72
+Tables, Furniture, FUR-TA-3760
+
+Subtotal: $1,245.72
+Discount (30%): $373.72
+Shipping: $91.18
+Total: $963.18
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-MP1817527-41090

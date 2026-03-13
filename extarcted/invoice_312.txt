@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 7640
+
+Bill To:
+Caroline Jumper
+Ship To:
+Hermosillo, Sonora,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+Jun 16 2012
+Standard Class
+$1,309.64
+
+Item Quantity Rate Amount
+
+Fellowes Lockers, Wire Frame 3 $412.80 $1,238.40
+Storage, Office Supplies, OFF-ST-4269
+
+Subtotal:
+Shipping:
+Total:
+$1,238.40
+$71.24
+$1,309.64
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-CJ1201082-41076

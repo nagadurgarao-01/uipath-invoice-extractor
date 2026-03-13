@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 16066
+
+Bill To:
+Scot Coram
+Ship To:
+Dos Hermanas,
+Andalusía, Spain
+Date:
+Ship Mode:
+Balance Due:
+Jan 22 2013
+Standard Class
+$4,781.98
+
+Item Quantity Rate Amount
+
+Lesro Round Table, Fully Assembled 8 $1,451.14 $11,609.09
+Tables, Furniture, FUR-TA-5063
+
+Subtotal: $11,609.09
+Discount (60%): $6,965.45
+Shipping: $138.34
+Total: $4,781.98
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2013-SC20230120-41296

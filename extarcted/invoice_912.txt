@@ -1,0 +1,26 @@
+SuperStore INVOICE
+# 42735
+
+Date: Jan 27 2013
+Bill To: Ship To: Ship Mode: Second Class
+Steven Cartwright Bangui, Bangui,
+Central African Balance Due: $4,121.94
+Republic
+
+Item Quantity Rate Amount
+
+Memorex Router, Erganomic 4 $976.08 $3,904.32
+Accessories, Technology, TEC-AC-5224
+
+Subtotal:
+Shipping:
+Total:
+$3,904.32
+$217.62
+$4,121.94
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CT-2013-SC1072524-41301

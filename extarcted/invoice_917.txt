@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 20954
+
+Bill To:
+Stuart Calhoun
+Ship To:
+Bhilai, Chhattisgarh,
+India
+Date:
+Ship Mode:
+Balance Due:
+Feb 05 2013
+Standard Class
+$3,916.43
+
+Item Quantity Rate Amount
+
+Dania Classic Bookcase, Pine 3 $1,236.33 $3,708.99
+Bookcases, Furniture, FUR-BO-3891
+
+Subtotal:
+Shipping:
+Total:
+$3,708.99
+$207.44
+$3,916.43
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-SC2080058-41310

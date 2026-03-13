@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 28189
+
+Date: Jun 02 2012
+Bill To: Ship To: Ship Mode: First Class
+Stewart Carmichael Sydney, New South
+Wales, Australia Balance Due: $1,836.64
+
+Item Quantity Rate Amount
+
+Belkin Keyboard, Programmable 5 $384.21 $1,921.05
+Accessories, Technology, TEC-AC-3386
+
+Subtotal: $1,921.05
+Discount (10%): $192.11
+Shipping: $107.70
+Total: $1,836.64
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SC207707-41062

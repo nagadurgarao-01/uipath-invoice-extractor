@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 12169
+
+Bill To:
+Barry Weirich
+Ship To:
+Cologne, North
+Rhine-Westphalia,
+Germany
+Date:
+Ship Mode:
+Balance Due:
+Aug 04 2012
+First Class
+$4,861.46
+
+Item Quantity Rate Amount
+
+Apple Headset, with Caller ID 8 $586.08 $4,688.64
+Phones, Technology, TEC-PH-3135
+
+Subtotal:
+Shipping:
+Total:
+$4,688.64
+$172.82
+$4,861.46
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-BW1106548-41125

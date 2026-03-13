@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 46335
+
+Date: Dec 19 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Emily Grady Annaba, Annaba,
+Algeria Balance Due: $4,608.91
+
+Item Quantity Rate Amount
+
+Cuisinart Microwave, Black 4 $1,111.56 $4,446.24
+Appliances, Office Supplies, OFF-AP-3864
+
+Subtotal:
+Shipping:
+Total:
+$4,446.24
+$162.67
+$4,608.91
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : AG-2012-EG39003-41262

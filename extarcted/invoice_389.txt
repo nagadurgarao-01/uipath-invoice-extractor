@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 27407
+
+Bill To:
+Dean percer
+Ship To:
+Suzhou, Gansu,
+China
+Date:
+Ship Mode:
+Balance Due:
+Nov 10 2012
+Standard Class
+$51,830.76
+
+Item Quantity Rate Amount
+
+Nokia Smart Phone, Cordless 9 $5,725.35 $51,528.15
+Phones, Technology, TEC-PH-5354
+
+Subtotal:
+Shipping:
+Total:
+$51,528.15
+$302.61
+$51,830.76
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-Dp1324027-41223

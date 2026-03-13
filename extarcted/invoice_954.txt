@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 43958
+
+Bill To:
+Tim Taslimi
+Ship To:
+Lublin, Lublin,
+Poland
+Date:
+Ship Mode:
+Balance Due:
+Nov 06 2012
+Standard Class
+$7,196.23
+
+Item Quantity Rate Amount
+
+Sauder Classic Bookcase, Traditional 4 $1,743.96 $6,975.84
+Bookcases, Furniture, FUR-BO-5951
+
+Subtotal:
+Shipping:
+Total:
+$6,975.84
+$220.39
+$7,196.23
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : PL-2012-TT11265103-41219

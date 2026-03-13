@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 581
+
+Date: Sep 27 2012
+Bill To: Ship To: Ship Mode: Second Class
+Dianna Vittorini Mejicanos, San
+Salvador, El Salvador Balance Due: $18,950.06
+
+Item Quantity Rate Amount
+
+Sauder Classic Bookcase, Traditional 8 $2,325.28 $18,602.24
+Bookcases, Furniture, FUR-BO-5951
+
+Subtotal:
+Shipping:
+Total:
+$18,602.24
+$347.82
+$18,950.06
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-DV1346539-41179

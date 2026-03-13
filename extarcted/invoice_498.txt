@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 48319
+
+Bill To:
+Hallie Redmond
+Ship To:
+Jeddah, Makkah,
+Saudi Arabia
+Date:
+Ship Mode:
+Balance Due:
+Oct 31 2012
+First Class
+$9,412.51
+
+Item Quantity Rate Amount
+
+Enermax Router, Bluetooth 6 $1,549.98 $9,299.88
+Accessories, Technology, TEC-AC-4185
+
+Subtotal:
+Shipping:
+Total:
+$9,299.88
+$112.63
+$9,412.51
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SA-2012-HR4770110-41213

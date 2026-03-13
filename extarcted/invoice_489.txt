@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 28184
+
+Date: Dec 05 2012
+Bill To: Ship To: Ship Mode: First Class
+Greg Hansen Singapore,
+Singapore, Singapore Balance Due: $3,284.25
+
+Item Quantity Rate Amount
+
+Eldon File Cart, Industrial 5 $639.45 $3,197.25
+Storage, Office Supplies, OFF-ST-4056
+
+Subtotal:
+Shipping:
+Total:
+$3,197.25
+$87.00
+$3,284.25
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-GH14665113-41248

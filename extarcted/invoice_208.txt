@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 32442
+
+Bill To:
+Arthur Prichep
+Ship To:
+90045, Los Angeles,
+California, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Sep 28 2012
+Standard Class
+$67.85
+
+Item Quantity Rate Amount
+
+Fellowes Mobile File Cart, Black 1 $62.18 $62.18
+Storage, Office Supplies, OFF-ST-4271
+
+Subtotal: $62.18
+Shipping: $5.67
+Total: $67.85
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AP10915140-41180

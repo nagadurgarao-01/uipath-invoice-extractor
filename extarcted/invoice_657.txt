@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 16091
+
+Bill To:
+Mathew Reese
+Ship To:
+Reggio nell'Emilia,
+Emilia-Romagna,
+Italy
+Date:
+Ship Mode:
+Balance Due:
+Sep 05 2012
+Standard Class
+$6,109.12
+
+Item Quantity Rate Amount
+
+Logitech Keyboard, Programmable 9 $665.55 $5,989.95
+Accessories, Technology, TEC-AC-5117
+
+Subtotal:
+Shipping:
+Total:
+$5,989.95
+$119.17
+$6,109.12
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-MR1754564-41157

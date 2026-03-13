@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 18978
+
+Date: Apr 13 2012
+Bill To: Ship To: Ship Mode: First Class
+Scot Wooten Duisburg, North
+Rhine-Westphalia, Balance Due: $2,666.25
+Germany
+
+Item Quantity Rate Amount
+
+Eldon File Cart, Single Width 5 $575.64 $2,878.20
+Storage, Office Supplies, OFF-ST-4057
+
+Subtotal: $2,878.20
+Discount (10%): $287.82
+Shipping: $75.87
+Total: $2,666.25
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-SW2024548-41012

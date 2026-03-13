@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 50543
+
+Date: Feb 14 2012
+Bill To: Ship To: Ship Mode: Second Class
+Muhammed Ufa, Bashkortostan,
+MacIntyre Russia Balance Due: $1,981.21
+
+Item Quantity Rate Amount
+
+Eldon Frame, Black 4 $465.00 $1,860.00
+Furnishings, Furniture, FUR-FU-4064
+
+Subtotal:
+Shipping:
+Total:
+$1,860.00
+$121.21
+$1,981.21
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : RS-2012-MM8280108-40953

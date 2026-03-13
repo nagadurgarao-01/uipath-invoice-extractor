@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 50251
+
+Date: Jul 19 2012
+Bill To: Ship To: Ship Mode: Second Class
+Ivan Gibson Alexandria, Al
+Iskandariyah, Egypt Balance Due: $1,266.01
+
+Item Quantity Rate Amount
+
+Harbour Creations Chairmat, Adjustable 4 $297.96 $1,191.84
+Chairs, Furniture, FUR-CH-4522
+
+Subtotal:
+Shipping:
+Total:
+$1,191.84
+$74.17
+$1,266.01
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : EG-2012-IG508538-41109

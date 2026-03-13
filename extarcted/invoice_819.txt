@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 10786
+
+Date: Sep 11 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Rick Wilson Alicante, Valenciana,
+Spain Balance Due: $4,989.92
+
+Item Quantity Rate Amount
+
+Apple Speaker Phone, with Caller ID 7 $776.79 $5,437.53
+Phones, Technology, TEC-PH-3153
+
+Subtotal: $5,437.53
+Discount (10%): $543.75
+Shipping: $96.14
+Total: $4,989.92
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-RW19540120-41163

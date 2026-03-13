@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 1379
+
+Bill To:
+Patrick Gardner
+Ship To:
+Frontera, Tabasco,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+Oct 26 2012
+Standard Class
+$6,024.46
+
+Item Quantity Rate Amount
+
+Sauder Library with Doors, Metal 6 $1,238.69 $7,432.13
+Bookcases, Furniture, FUR-BO-5966
+
+Subtotal: $7,432.13
+Discount (20%): $1,486.43
+Shipping: $78.76
+Total: $6,024.46
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-PG1882082-41208

@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 14655
+
+Date: Feb 13 2013
+Bill To: Ship To: Ship Mode: Second Class
+Natalie DeCherney London, England,
+United Kingdom Balance Due: $5,198.64
+
+Item Quantity Rate Amount
+
+Sauder Library with Doors, Metal 4 $1,393.52 $5,574.10
+Bookcases, Furniture, FUR-BO-5966
+
+Subtotal: $5,574.10
+Discount (10%): $557.41
+Shipping: $181.95
+Total: $5,198.64
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-ND18370139-41318

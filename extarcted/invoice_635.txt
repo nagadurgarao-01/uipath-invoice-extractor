@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 6880
+
+Date: Jul 26 2012
+Bill To: Ship To: Ship Mode: First Class
+Liz Preis Petapa, Guatemala,
+Guatemala Balance Due: $8,882.46
+
+Item Quantity Rate Amount
+
+Bush Library with Doors, Traditional 6 $1,457.28 $8,743.68
+Bookcases, Furniture, FUR-BO-3642
+
+Subtotal:
+Shipping:
+Total:
+$8,743.68
+$138.78
+$8,882.46
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-LP1709551-41116

@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 10716
+
+Date: Feb 02 2012
+Bill To: Ship To: Ship Mode: First Class
+Ken Heidel Dresden, Saxony,
+Germany Balance Due: $2,444.82
+
+Item Quantity Rate Amount
+
+Motorola Signal Booster, Cordless 8 $583.92 $4,671.36
+Phones, Technology, TEC-PH-5263
+
+Subtotal: $4,671.36
+Discount (50%): $2,335.68
+Shipping: $109.14
+Total: $2,444.82
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-KH1663048-40941

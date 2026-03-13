@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 21253
+
+Date: Feb 01 2013
+Bill To: Ship To: Ship Mode: Standard Class
+Seth Vernon Hefei, Anhui, China
+Balance Due: $7,186.83
+
+Item Quantity Rate Amount
+
+Smead Lockers, Wire Frame 6 $1,184.94 $7,109.64
+Storage, Office Supplies, OFF-ST-6049
+
+Subtotal:
+Shipping:
+Total:
+$7,109.64
+$77.19
+$7,186.83
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-SV2036527-41306

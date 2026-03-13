@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 12932
+
+Date: Dec 27 2012
+Bill To: Ship To: Ship Mode: Second Class
+Mick Hernandez Turin, Piedmont, Italy
+Balance Due: $3,849.19
+
+Item Quantity Rate Amount
+
+Bush Classic Bookcase, Metal 3 $1,236.42 $3,709.26
+Bookcases, Furniture, FUR-BO-3624
+
+Subtotal:
+Shipping:
+Total:
+$3,709.26
+$139.93
+$3,849.19
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-MH1811564-41270

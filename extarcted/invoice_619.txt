@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 9185
+
+Date: Jun 03 2012
+Bill To: Ship To: Ship Mode: Same Day
+Laura Armstrong São Gonçalo, Rio de
+Janeiro, Brazil Balance Due: $3,446.16
+
+Item Quantity Rate Amount
+
+Memorex Memory Card, Erganomic 7 $467.04 $3,269.28
+Accessories, Technology, TEC-AC-5204
+
+Subtotal:
+Shipping:
+Total:
+$3,269.28
+$176.88
+$3,446.16
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-LA1678018-41063

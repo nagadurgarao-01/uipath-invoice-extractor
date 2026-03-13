@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 11000
+
+Date: Mar 02 2013
+Bill To: Ship To: Ship Mode: First Class
+Ralph Arnett Puertollano, Castile-
+La Mancha, Spain Balance Due: $23,303.25
+
+Item Quantity Rate Amount
+
+Canon Fax and Copier, Laser 11 $2,104.74 $23,152.14
+Copiers, Technology, TEC-CO-3685
+
+Subtotal:
+Shipping:
+Total:
+$23,152.14
+$151.11
+$23,303.25
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-RA19285120-41335

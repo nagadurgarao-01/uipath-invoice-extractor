@@ -1,0 +1,29 @@
+SuperStore INVOICE
+# 41648
+
+Bill To:
+Tamara Chand
+Ship To:
+Baku, Baki,
+Azerbaijan
+Date:
+Ship Mode:
+Balance Due:
+Jun 07 2012
+Same Day
+$601.95
+
+Item Quantity Rate Amount
+
+Hon Executive Leather Armchair, Adjustable 1 $454.71 $454.71
+Chairs, Furniture, FUR-CH-4654
+
+Subtotal: $454.71
+Shipping: $147.24
+Total: $601.95
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : AJ-2012-TC109809-41067

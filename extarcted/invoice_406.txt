@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 8561
+
+Date: Dec 27 2012
+Bill To: Ship To: Ship Mode: First Class
+Denny Blanton Morelia, Michoacán,
+Mexico Balance Due: $12,553.23
+
+Item Quantity Rate Amount
+
+Hewlett Wireless Fax, Laser 7 $1,770.67 $12,394.70
+Copiers, Technology, TEC-CO-4593
+
+Subtotal: $12,394.70
+Discount (0.2%): $24.79
+Shipping: $183.32
+Total: $12,553.23
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-DB1340582-41270

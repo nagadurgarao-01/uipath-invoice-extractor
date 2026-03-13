@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 27563
+
+Bill To:
+Joy Smith
+Ship To:
+Jakarta, Jakarta,
+Indonesia
+Date:
+Ship Mode:
+Balance Due:
+Jun 24 2012
+Standard Class
+$3,960.79
+
+Item Quantity Rate Amount
+
+Chromcraft Training Table, Rectangular 7 $1,044.22 $7,309.52
+Tables, Furniture, FUR-TA-3775
+
+Subtotal: $7,309.52
+Discount (47%): $3,435.47
+Shipping: $86.74
+Total: $3,960.79
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JS1603059-41084

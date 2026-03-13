@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 13957
+
+Date: Jun 21 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Debra Catini Minden, North Rhine-
+Westphalia, Germany Balance Due: $4,431.53
+
+Item Quantity Rate Amount
+
+Harbour Creations Rocking Chair, Adjustable 6 $807.73 $4,846.39
+Chairs, Furniture, FUR-CH-4544
+
+Subtotal: $4,846.39
+Discount (10%): $484.64
+Shipping: $69.78
+Total: $4,431.53
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-DC1328548-41081

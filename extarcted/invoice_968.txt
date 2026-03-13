@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 24694
+
+Bill To:
+Tom Zandusky
+Ship To:
+Chongqing,
+Chongqing, China
+Date:
+Ship Mode:
+Balance Due:
+Dec 07 2012
+Second Class
+$1,314.72
+
+Item Quantity Rate Amount
+
+Office Star Rocking Chair, Black 3 $415.44 $1,246.32
+Chairs, Furniture, FUR-CH-5447
+
+Subtotal:
+Shipping:
+Total:
+$1,246.32
+$68.40
+$1,314.72
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-TZ2144527-41250

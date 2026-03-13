@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 19847
+
+Bill To:
+Doug Bickford
+Ship To:
+Offenbach, Hesse,
+Germany
+Date:
+Ship Mode:
+Balance Due:
+Sep 09 2012
+Second Class
+$1,494.58
+
+Item Quantity Rate Amount
+
+Boston Canvas, Water Color 5 $284.10 $1,420.50
+Art, Office Supplies, OFF-AR-3528
+
+Subtotal:
+Shipping:
+Total:
+$1,420.50
+$74.08
+$1,494.58
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-DB1361548-41161

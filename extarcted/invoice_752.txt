@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 17603
+
+Date: Dec 07 2012
+Bill To: Ship To: Ship Mode: Second Class
+Patrick Bzostek Duisburg, North
+Rhine-Westphalia, Balance Due: $1,422.78
+Germany
+
+Item Quantity Rate Amount
+
+Dania Classic Bookcase, Mobile 2 $743.90 $1,487.81
+Bookcases, Furniture, FUR-BO-3890
+
+Subtotal: $1,487.81
+Discount (10%): $148.78
+Shipping: $83.75
+Total: $1,422.78
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-PB1880548-41250

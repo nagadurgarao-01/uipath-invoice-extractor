@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 10370
+
+Bill To:
+Sean O'Donnell
+Ship To:
+Vienna, Vienna,
+Austria
+Date:
+Ship Mode:
+Balance Due:
+May 17 2012
+Standard Class
+$6,823.00
+
+Item Quantity Rate Amount
+
+Fellowes File Cart, Industrial 7 $964.53 $6,751.71
+Storage, Office Supplies, OFF-ST-4258
+
+Subtotal:
+Shipping:
+Total:
+$6,751.71
+$71.29
+$6,823.00
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-SO203358-41046

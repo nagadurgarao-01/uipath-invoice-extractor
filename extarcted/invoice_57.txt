@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 31899
+
+Bill To:
+Alan Shonely
+Ship To:
+33614, Tampa,
+Florida, United States
+Date:
+Ship Mode:
+Balance Due:
+Mar 14 2012
+Standard Class
+$126.25
+
+Item Quantity Rate Amount
+
+Hot File 7-Pocket, Floor Stand 1 $142.78 $142.78
+Storage, Office Supplies, OFF-ST-4752
+
+Subtotal: $142.78
+Discount (20%): $28.56
+Shipping: $12.03
+Total: $126.25
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AS10240140-40982

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 41883
+
+Date: Mar 30 2012
+Bill To: Ship To: Ship Mode: Same Day
+Nathan Gelder Chelyabinsk,
+Chelyabinsk, Russia Balance Due: $1,848.53
+
+Item Quantity Rate Amount
+
+Dania Classic Bookcase, Pine 2 $824.22 $1,648.44
+Bookcases, Furniture, FUR-BO-3891
+
+Subtotal:
+Shipping:
+Total:
+$1,648.44
+$200.09
+$1,848.53
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : RS-2012-NG8430108-40998

@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 18991
+
+Date: Aug 16 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Delfina Latchford Arnhem, Gelderland,
+Netherlands Balance Due: $6,751.22
+
+Item Quantity Rate Amount
+
+Dania Classic Bookcase, Pine 8 $1,648.44 $13,187.52
+Bookcases, Furniture, FUR-BO-3891
+
+Subtotal: $13,187.52
+Discount (50%): $6,593.76
+Shipping: $157.46
+Total: $6,751.22
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-DL1331591-41137

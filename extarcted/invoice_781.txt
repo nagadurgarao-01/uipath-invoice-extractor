@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 6371
+
+Bill To:
+Penelope Sewall
+Ship To:
+Mixco, Guatemala,
+Guatemala
+Date:
+Ship Mode:
+Balance Due:
+Dec 15 2012
+Standard Class
+$7,083.90
+
+Item Quantity Rate Amount
+
+Cisco Smart Phone, with Caller ID 4 $1,744.64 $6,978.56
+Phones, Technology, TEC-PH-3807
+
+Subtotal:
+Shipping:
+Total:
+$6,978.56
+$105.34
+$7,083.90
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-PS1904551-41258

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 21582
+
+Date: May 01 2012
+Bill To: Ship To: Ship Mode: First Class
+Jason Klamczynski Suzhou, Anhui,
+China Balance Due: $1,084.33
+
+Item Quantity Rate Amount
+
+SanDisk Memory Card, Bluetooth 3 $337.23 $1,011.69
+Accessories, Technology, TEC-AC-5872
+
+Subtotal:
+Shipping:
+Total:
+$1,011.69
+$72.64
+$1,084.33
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JK1532527-41030

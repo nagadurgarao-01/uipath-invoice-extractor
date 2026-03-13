@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 43317
+
+Bill To:
+Michelle Arnett
+Ship To:
+Luanda, Luanda,
+Angola
+Date:
+Ship Mode:
+Balance Due:
+Jan 20 2012
+Same Day
+$1,739.69
+
+Item Quantity Rate Amount
+
+Bush Classic Bookcase, Traditional 2 $825.36 $1,650.72
+Bookcases, Furniture, FUR-BO-3627
+
+Subtotal:
+Shipping:
+Total:
+$1,650.72
+$88.97
+$1,739.69
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : AO-2012-MA79954-40928

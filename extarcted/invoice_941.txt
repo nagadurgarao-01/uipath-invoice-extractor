@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 13171
+
+Bill To:
+Theone Pippenger
+Ship To:
+Tamworth, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Jan 03 2013
+Standard Class
+$3,448.54
+
+Item Quantity Rate Amount
+
+Tenex File Cart, Single Width 5 $673.05 $3,365.25
+Storage, Office Supplies, OFF-ST-6248
+
+Subtotal:
+Shipping:
+Total:
+$3,365.25
+$83.29
+$3,448.54
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-TP21130139-41277

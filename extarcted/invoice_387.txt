@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 24591
+
+Date: Aug 10 2012
+Bill To: Ship To: Ship Mode: Second Class
+David Smith Tongchuan, Shaanxi,
+China Balance Due: $1,620.20
+
+Item Quantity Rate Amount
+
+Hewlett Wireless Fax, High-Speed 2 $756.78 $1,513.56
+Copiers, Technology, TEC-CO-4592
+
+Subtotal:
+Shipping:
+Total:
+$1,513.56
+$106.64
+$1,620.20
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DS1318027-41131

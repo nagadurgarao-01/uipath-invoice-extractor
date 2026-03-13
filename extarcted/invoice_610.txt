@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 22335
+
+Bill To:
+Kristina Nunn
+Ship To:
+Licheng, Jiangsu,
+China
+Date:
+Ship Mode:
+Balance Due:
+Aug 02 2012
+Standard Class
+$2,211.91
+
+Item Quantity Rate Amount
+
+Sharp Copy Machine, Color 3 $712.80 $2,138.40
+Copiers, Technology, TEC-CO-5990
+
+Subtotal:
+Shipping:
+Total:
+$2,138.40
+$73.51
+$2,211.91
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-KN1670527-41123

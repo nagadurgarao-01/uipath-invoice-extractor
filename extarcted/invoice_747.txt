@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 4173
+
+Date: Sep 29 2012
+Bill To: Ship To: Ship Mode: Second Class
+Pamela Coakley San Pedro de
+Macorís, San Pedro Balance Due: $1,006.43
+de Macorís,
+Dominican Republic
+
+Item Quantity Rate Amount
+
+Hamilton Beach Stove, Black 2 $577.89 $1,155.78
+Appliances, Office Supplies, OFF-AP-4505
+
+Subtotal: $1,155.78
+Discount (20%): $231.16
+Shipping: $81.81
+Total: $1,006.43
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-PC1874536-41181

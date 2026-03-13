@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 5917
+
+Date: Nov 27 2012
+Bill To: Ship To: Ship Mode: First Class
+Sung Chung Monclova, Coahuila,
+Mexico Balance Due: $1,821.71
+
+Item Quantity Rate Amount
+
+Panasonic Printer, Durable 3 $533.22 $1,599.66
+Machines, Technology, TEC-MA-5571
+
+Subtotal:
+Shipping:
+Total:
+$1,599.66
+$222.05
+$1,821.71
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-SC2084582-41240

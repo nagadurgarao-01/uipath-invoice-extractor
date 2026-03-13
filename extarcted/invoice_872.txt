@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 12798
+
+Bill To:
+Sarah Foster
+Ship To:
+London, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+May 03 2012
+Standard Class
+$6,522.28
+
+Item Quantity Rate Amount
+
+Okidata Inkjet, Wireless 5 $1,413.45 $7,067.25
+Machines, Technology, TEC-MA-5503
+
+Subtotal: $7,067.25
+Discount (10%): $706.73
+Shipping: $161.76
+Total: $6,522.28
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-SF20200139-41032

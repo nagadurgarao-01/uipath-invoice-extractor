@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 30764
+
+Bill To:
+Bart Watters
+Ship To:
+Christchurch,
+Canterbury, New
+Zealand
+Date:
+Ship Mode:
+Balance Due:
+May 22 2012
+Standard Class
+$2,614.40
+
+Item Quantity Rate Amount
+
+Nokia Smart Phone, Full Size 2 $1,272.12 $2,544.24
+Phones, Technology, TEC-PH-5355
+
+Subtotal:
+Shipping:
+Total:
+$2,544.24
+$70.16
+$2,614.40
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-BW1111092-41051

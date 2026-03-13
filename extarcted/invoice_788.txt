@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 26337
+
+Bill To:
+Phillina Ober
+Ship To:
+Jining, Shandong,
+China
+Date:
+Ship Mode:
+Balance Due:
+Oct 18 2012
+Standard Class
+$12,964.40
+
+Item Quantity Rate Amount
+
+Bevis Coffee Table, Adjustable Height 9 $2,018.33 $18,164.98
+Tables, Furniture, FUR-TA-3413
+
+Subtotal: $18,164.98
+Discount (30%): $5,449.49
+Shipping: $248.91
+Total: $12,964.40
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-PO1919527-41200

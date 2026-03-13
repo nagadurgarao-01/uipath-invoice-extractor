@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 25097
+
+Bill To:
+Dianna Arnett
+Ship To:
+Guwahati, Assam,
+India
+Date:
+Ship Mode:
+Balance Due:
+Dec 21 2012
+Standard Class
+$9,351.97
+
+Item Quantity Rate Amount
+
+Enermax Memory Card, USB 9 $1,031.40 $9,282.60
+Accessories, Technology, TEC-AC-4166
+
+Subtotal:
+Shipping:
+Total:
+$9,282.60
+$69.37
+$9,351.97
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DA1345058-41264

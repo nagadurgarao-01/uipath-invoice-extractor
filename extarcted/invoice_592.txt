@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 4817
+
+Bill To:
+Justin Hirsh
+Ship To:
+Buenos Aires,
+Buenos Aires,
+Argentina
+Date:
+Ship Mode:
+Balance Due:
+Dec 21 2012
+First Class
+$12,809.32
+
+Item Quantity Rate Amount
+
+Apple Smart Phone, with Caller ID 9 $2,300.62 $20,705.54
+Phones, Technology, TEC-PH-3149
+
+Subtotal: $20,705.54
+Discount (40%): $8,282.22
+Shipping: $386.00
+Total: $12,809.32
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-JH161805-41264

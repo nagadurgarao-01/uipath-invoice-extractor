@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 18509
+
+Bill To:
+Jasper Cacioppo
+Ship To:
+Bristol, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Mar 01 2013
+Standard Class
+$3,003.37
+
+Item Quantity Rate Amount
+
+Cisco Audio Dock, Full Size 4 $733.44 $2,933.76
+Phones, Technology, TEC-PH-3785
+
+Subtotal:
+Shipping:
+Total:
+$2,933.76
+$69.61
+$3,003.37
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-JC15340139-41334

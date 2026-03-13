@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 48363
+
+Bill To:
+Chuck Magee
+Ship To:
+Hradec Kralove,
+Hradec Kralove,
+Czech Republic
+Date:
+Ship Mode:
+Balance Due:
+Oct 03 2012
+Standard Class
+$7,138.03
+
+Item Quantity Rate Amount
+
+Rubbermaid Frame, Duo Pack 8 $879.60 $7,036.80
+Furnishings, Furniture, FUR-FU-5728
+
+Subtotal:
+Shipping:
+Total:
+$7,036.80
+$101.23
+$7,138.03
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : EZ-2012-CM244532-41185

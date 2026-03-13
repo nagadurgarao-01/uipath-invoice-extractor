@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 9187
+
+Date: Jun 03 2012
+Bill To: Ship To: Ship Mode: Same Day
+Laura Armstrong São Gonçalo, Rio de
+Janeiro, Brazil Balance Due: $2,371.00
+
+Item Quantity Rate Amount
+
+Hoover Coffee Grinder, Silver 7 $324.52 $2,271.64
+Appliances, Office Supplies, OFF-AP-4724
+
+Subtotal:
+Shipping:
+Total:
+$2,271.64
+$99.36
+$2,371.00
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-LA1678018-41063

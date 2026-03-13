@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 14983
+
+Date: Aug 24 2012
+Bill To: Ship To: Ship Mode: First Class
+Denise Leinenbach The Hague, South
+Holland, Netherlands Balance Due: $684.31
+
+Item Quantity Rate Amount
+
+Canon Copy Machine, Digital 3 $392.67 $1,178.01
+Copiers, Technology, TEC-CO-3679
+
+Subtotal: $1,178.01
+Discount (50%): $589.01
+Shipping: $95.31
+Total: $684.31
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-DL1333091-41145

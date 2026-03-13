@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 23980
+
+Date: Feb 14 2013
+Bill To: Ship To: Ship Mode: First Class
+Nathan Gelder Chennai, Tamil Nadu,
+India Balance Due: $2,301.24
+
+Item Quantity Rate Amount
+
+Nokia Signal Booster, with Caller ID 4 $546.00 $2,184.00
+Phones, Technology, TEC-PH-5353
+
+Subtotal:
+Shipping:
+Total:
+$2,184.00
+$117.24
+$2,301.24
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-NG1843058-41319

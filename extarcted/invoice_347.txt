@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 28192
+
+Bill To:
+Craig Carreira
+Ship To:
+Lismore, New South
+Wales, Australia
+Date:
+Ship Mode:
+Balance Due:
+Oct 21 2012
+Standard Class
+$8,002.36
+
+Item Quantity Rate Amount
+
+Eldon Lockers, Industrial 7 $1,249.86 $8,749.00
+Storage, Office Supplies, OFF-ST-4079
+
+Subtotal: $8,749.00
+Discount (10%): $874.90
+Shipping: $128.26
+Total: $8,002.36
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-CC126707-41203

@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 28215
+
+Bill To:
+Tracy Blumstein
+Ship To:
+Geelong, Victoria,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Jun 23 2012
+Second Class
+$3,365.06
+
+Item Quantity Rate Amount
+
+StarTech Card Printer, White 5 $728.60 $3,642.98
+Machines, Technology, TEC-MA-6138
+
+Subtotal: $3,642.98
+Discount (10%): $364.30
+Shipping: $86.38
+Total: $3,365.06
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-TB215207-41083

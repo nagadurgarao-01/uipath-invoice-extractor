@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 14984
+
+Date: Aug 24 2012
+Bill To: Ship To: Ship Mode: First Class
+Denise Leinenbach The Hague, South
+Holland, Netherlands Balance Due: $2,418.31
+
+Item Quantity Rate Amount
+
+Sanford Sketch Pad, Fluorescent 14 $327.18 $4,580.52
+Art, Office Supplies, OFF-AR-5932
+
+Subtotal: $4,580.52
+Discount (50%): $2,290.26
+Shipping: $128.05
+Total: $2,418.31
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-DL1333091-41145

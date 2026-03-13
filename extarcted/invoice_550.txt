@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 19354
+
+Bill To:
+Jill Fjeld
+Ship To:
+Munich, Bavaria,
+Germany
+Date:
+Ship Mode:
+Balance Due:
+Feb 01 2013
+Standard Class
+$12,611.53
+
+Item Quantity Rate Amount
+
+SanDisk Router, Erganomic 7 $1,779.12 $12,453.84
+Accessories, Technology, TEC-AC-5895
+
+Subtotal:
+Shipping:
+Total:
+$12,453.84
+$157.69
+$12,611.53
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-JF1556548-41306

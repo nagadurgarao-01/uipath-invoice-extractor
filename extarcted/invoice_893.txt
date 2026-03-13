@@ -1,0 +1,22 @@
+SuperStore INVOICE
+# 30140
+
+Date: Nov 15 2012
+Bill To: Ship To: Ship Mode: Same Day
+Shahid Shariari Amravati,
+Maharashtra, India Balance Due: $748.36
+
+Item Quantity Rate Amount
+
+Safco 3-Shelf Cabinet, Traditional 2 $337.68 $675.36
+Bookcases, Furniture, FUR-BO-5748
+
+Subtotal: $675.36
+Shipping: $73.00
+Total: $748.36
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SS2041058-41228

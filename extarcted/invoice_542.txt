@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 28784
+
+Bill To:
+Jeremy Ellison
+Ship To:
+Kawagoe, Saitama,
+Japan
+Date:
+Ship Mode:
+Balance Due:
+Feb 15 2012
+Standard Class
+$7,157.45
+
+Item Quantity Rate Amount
+
+Sauder Classic Bookcase, Traditional 4 $1,743.96 $6,975.84
+Bookcases, Furniture, FUR-BO-5951
+
+Subtotal:
+Shipping:
+Total:
+$6,975.84
+$181.61
+$7,157.45
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JE1547566-40954

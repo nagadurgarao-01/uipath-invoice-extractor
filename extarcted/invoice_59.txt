@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 31901
+
+Bill To:
+Alan Shonely
+Ship To:
+33614, Tampa,
+Florida, United States
+Date:
+Ship Mode:
+Balance Due:
+Mar 14 2012
+Standard Class
+$8.07
+
+Item Quantity Rate Amount
+
+Insertable Tab Post Binder Dividers 3 $7.22 $21.65
+Binders, Office Supplies, OFF-BI-4885
+
+Subtotal: $21.65
+Discount (70%): $15.16
+Shipping: $1.58
+Total: $8.07
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AS10240140-40982

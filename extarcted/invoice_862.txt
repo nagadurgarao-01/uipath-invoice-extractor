@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 48589
+
+Bill To:
+Sanjit Jacobs
+Ship To:
+Cairo, Al Qahirah,
+Egypt
+Date:
+Ship Mode:
+Balance Due:
+Jan 10 2012
+Second Class
+$2,016.09
+
+Item Quantity Rate Amount
+
+Chromcraft Wood Table, Fully Assembled 2 $967.98 $1,935.96
+Tables, Furniture, FUR-TA-3778
+
+Subtotal:
+Shipping:
+Total:
+$1,935.96
+$80.13
+$2,016.09
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : EG-2012-SJ1012538-40918

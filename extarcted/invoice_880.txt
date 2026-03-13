@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 25891
+
+Bill To:
+Sean Braxton
+Ship To:
+Ho Chi Minh City, Ho
+Chí Minh City,
+Vietnam
+Date:
+Ship Mode:
+Balance Due:
+Jun 27 2012
+Standard Class
+$6,118.37
+
+Item Quantity Rate Amount
+
+Hamilton Beach Stove, Black 4 $1,798.68 $7,194.71
+Appliances, Office Supplies, OFF-AP-4505
+
+Subtotal: $7,194.71
+Discount (17%): $1,223.10
+Shipping: $146.76
+Total: $6,118.37
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SB20290144-41087

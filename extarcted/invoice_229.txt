@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 33135
+
+Bill To:
+Barbara Fisher
+Ship To:
+28205, Charlotte,
+North Carolina,
+United States
+Date:
+Ship Mode:
+Balance Due:
+Jul 31 2012
+Standard Class
+$145.52
+
+Item Quantity Rate Amount
+
+9-3/4 Diameter Round Wall Clock 4 $44.13 $176.51
+Furnishings, Furniture, FUR-FU-2877
+
+Subtotal: $176.51
+Discount (20%): $35.30
+Shipping: $4.31
+Total: $145.52
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-BF10975140-41121

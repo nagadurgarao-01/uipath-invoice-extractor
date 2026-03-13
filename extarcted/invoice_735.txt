@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 20626
+
+Date: Jan 08 2012
+Bill To: Ship To: Ship Mode: Second Class
+Nicole Fjeld Kunming, Yunnan,
+China Balance Due: $15,490.02
+
+Item Quantity Rate Amount
+
+Panasonic Inkjet, White 7 $2,173.50 $15,214.50
+Machines, Technology, TEC-MA-5548
+
+Subtotal:
+Shipping:
+Total:
+$15,214.50
+$275.52
+$15,490.02
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-NF1859527-40916

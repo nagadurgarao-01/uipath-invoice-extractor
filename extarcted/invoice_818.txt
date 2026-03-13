@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 22483
+
+Date: Sep 10 2012
+Bill To: Ship To: Ship Mode: Second Class
+Rick Reed Shanghai, Shanghai,
+China Balance Due: $1,515.39
+
+Item Quantity Rate Amount
+
+Hamilton Beach Toaster, Red 5 $287.55 $1,437.75
+Appliances, Office Supplies, OFF-AP-4510
+
+Subtotal:
+Shipping:
+Total:
+$1,437.75
+$77.64
+$1,515.39
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-RR1952527-41162

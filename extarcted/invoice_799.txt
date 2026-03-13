@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 23360
+
+Bill To:
+Ralph Ritter
+Ship To:
+Gold Coast,
+Queensland,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Jun 21 2012
+Standard Class
+$9,524.18
+
+Item Quantity Rate Amount
+
+Brother Fax Machine, Digital 6 $1,718.17 $10,309.03
+Copiers, Technology, TEC-CO-3596
+
+Subtotal: $10,309.03
+Discount (10%): $1,030.90
+Shipping: $246.05
+Total: $9,524.18
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-RR193157-41081

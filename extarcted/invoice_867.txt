@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 23277
+
+Bill To:
+Sarah Bern
+Ship To:
+Huaibei, Anhui,
+China
+Date:
+Ship Mode:
+Balance Due:
+Oct 26 2012
+Second Class
+$12,115.13
+
+Item Quantity Rate Amount
+
+HP Copy Machine, Color 7 $1,693.23 $11,852.61
+Copiers, Technology, TEC-CO-4765
+
+Subtotal:
+Shipping:
+Total:
+$11,852.61
+$262.52
+$12,115.13
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SB2017027-41208

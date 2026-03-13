@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 38346
+
+Bill To:
+Barry Franz
+Ship To:
+80013, Aurora,
+Colorado, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Sep 24 2012
+Standard Class
+$25.21
+
+Item Quantity Rate Amount
+
+Dixon Ticonderoga Core-Lock Colored Pencils 2 $14.58 $29.15
+Art, Office Supplies, OFF-AR-3971
+
+Subtotal: $29.15
+Discount (20%): $5.83
+Shipping: $1.89
+Total: $25.21
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-BF11005140-41176

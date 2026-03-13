@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 6073
+
+Bill To:
+Corey Roper
+Ship To:
+São Paulo, São
+Paulo, Brazil
+Date:
+Ship Mode:
+Balance Due:
+May 23 2012
+Standard Class
+$1,794.06
+
+Item Quantity Rate Amount
+
+Apple Smart Phone, Full Size 2 $850.00 $1,700.00
+Phones, Technology, TEC-PH-3148
+
+Subtotal:
+Shipping:
+Total:
+$1,700.00
+$94.06
+$1,794.06
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-CR1262518-41052

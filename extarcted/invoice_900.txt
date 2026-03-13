@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 9960
+
+Date: Jul 27 2012
+Bill To: Ship To: Ship Mode: Second Class
+Shui Tom Soyapango, San
+Salvador, El Salvador Balance Due: $5,420.24
+
+Item Quantity Rate Amount
+
+Hon Computer Table, Fully Assembled 5 $1,312.64 $6,563.20
+Tables, Furniture, FUR-TA-4643
+
+Subtotal: $6,563.20
+Discount (20%): $1,312.64
+Shipping: $169.68
+Total: $5,420.24
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-ST2053039-41117

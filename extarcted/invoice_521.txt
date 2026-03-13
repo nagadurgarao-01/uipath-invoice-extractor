@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 14556
+
+Bill To:
+Jack O'Briant
+Ship To:
+Gera, Thuringia,
+Germany
+Date:
+Ship Mode:
+Balance Due:
+Sep 14 2012
+Standard Class
+$6,549.49
+
+Item Quantity Rate Amount
+
+Enermax Router, USB 5 $1,292.70 $6,463.50
+Accessories, Technology, TEC-AC-4188
+
+Subtotal:
+Shipping:
+Total:
+$6,463.50
+$85.99
+$6,549.49
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-JO1514548-41166

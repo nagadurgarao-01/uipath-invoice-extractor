@@ -1,0 +1,34 @@
+SuperStore INVOICE
+# 12100
+
+Bill To:
+Tonja Turnell
+Ship To:
+Nancy, Alsace-
+Champagne-
+Ardenne-Lorraine,
+France
+Date:
+Ship Mode:
+Balance Due:
+Apr 15 2012
+Standard Class
+$6,298.03
+
+Item Quantity Rate Amount
+
+Memorex Router, USB 5 $1,232.10 $6,160.50
+Accessories, Technology, TEC-AC-5226
+
+Subtotal:
+Shipping:
+Total:
+$6,160.50
+$137.53
+$6,298.03
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-TT2146045-41014

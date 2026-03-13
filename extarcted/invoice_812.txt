@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 13603
+
+Bill To:
+Richard Eichhorn
+Ship To:
+Ulm, Baden-
+Württemberg,
+Germany
+Date:
+Ship Mode:
+Balance Due:
+Nov 22 2012
+Standard Class
+$3,970.15
+
+Item Quantity Rate Amount
+
+Cisco Signal Booster, Cordless 5 $773.40 $3,867.00
+Phones, Technology, TEC-PH-3800
+
+Subtotal:
+Shipping:
+Total:
+$3,867.00
+$103.15
+$3,970.15
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-RE1945048-41235

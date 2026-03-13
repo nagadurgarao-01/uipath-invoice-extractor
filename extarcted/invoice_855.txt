@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 24443
+
+Date: Nov 08 2012
+Bill To: Ship To: Ship Mode: Second Class
+Sam Zeldin Nanchong, Sichuan,
+China Balance Due: $29,377.07
+
+Item Quantity Rate Amount
+
+Sharp Wireless Fax, Digital 9 $3,200.04 $28,800.36
+Copiers, Technology, TEC-CO-6010
+
+Subtotal:
+Shipping:
+Total:
+$28,800.36
+$576.71
+$29,377.07
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SZ2003527-41221

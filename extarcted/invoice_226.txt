@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 39562
+
+Bill To:
+Astrea Jones
+Ship To:
+10035, New York City,
+New York, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Dec 29 2012
+Standard Class
+$199.77
+
+Item Quantity Rate Amount
+
+Cardinal HOLDit! Binder Insert Strips,Extra Strips 7 $35.45 $248.14
+Binders, Office Supplies, OFF-BI-3732
+
+Subtotal: $248.14
+Discount (20%): $49.63
+Shipping: $1.26
+Total: $199.77
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AJ10960140-41272

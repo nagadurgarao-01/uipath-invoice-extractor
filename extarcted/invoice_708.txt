@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 49573
+
+Bill To:
+Mitch Webber
+Ship To:
+Salavat,
+Bashkortostan,
+Russia
+Date:
+Ship Mode:
+Balance Due:
+Aug 02 2012
+Second Class
+$605.11
+
+Item Quantity Rate Amount
+
+Hoover Refrigerator, Black 1 $525.69 $525.69
+Appliances, Office Supplies, OFF-AP-4735
+
+Subtotal: $525.69
+Shipping: $79.42
+Total: $605.11
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : RS-2012-MW8220108-41123

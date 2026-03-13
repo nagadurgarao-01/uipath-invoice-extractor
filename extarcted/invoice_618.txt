@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 27096
+
+Bill To:
+Laura Armstrong
+Ship To:
+Varanasi, Uttar
+Pradesh, India
+Date:
+Ship Mode:
+Balance Due:
+Dec 04 2012
+Second Class
+$7,403.39
+
+Item Quantity Rate Amount
+
+Enermax Memory Card, USB 8 $916.80 $7,334.40
+Accessories, Technology, TEC-AC-4166
+
+Subtotal:
+Shipping:
+Total:
+$7,334.40
+$68.99
+$7,403.39
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-LA1678058-41247

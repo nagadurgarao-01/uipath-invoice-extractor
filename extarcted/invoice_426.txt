@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 29263
+
+Date: Sep 07 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Dorris liebe Bangkok, Bangkok,
+Thailand Balance Due: $9,990.42
+
+Item Quantity Rate Amount
+
+KitchenAid Stove, Black 5 $2,363.76 $11,818.79
+Appliances, Office Supplies, OFF-AP-4964
+
+Subtotal: $11,818.79
+Discount (17%): $2,009.19
+Shipping: $180.82
+Total: $9,990.42
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-Dl13600130-41159

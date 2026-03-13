@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 7215
+
+Date: Dec 04 2012
+Bill To: Ship To: Ship Mode: Second Class
+Jim Sink Managua, Managua,
+Nicaragua Balance Due: $7,580.78
+
+Item Quantity Rate Amount
+
+Cisco Speaker Phone, with Caller ID 9 $830.88 $7,477.92
+Phones, Technology, TEC-PH-3818
+
+Subtotal:
+Shipping:
+Total:
+$7,477.92
+$102.86
+$7,580.78
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-JS1568593-41247

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 42196
+
+Bill To:
+Chuck Sachs
+Ship To:
+Wad Madani, Gezira,
+Sudan
+Date:
+Ship Mode:
+Balance Due:
+Jul 31 2012
+Standard Class
+$1,914.82
+
+Item Quantity Rate Amount
+
+SAFCO Executive Leather Armchair, Red 2 $922.86 $1,845.72
+Chairs, Furniture, FUR-CH-5775
+
+Subtotal:
+Shipping:
+Total:
+$1,845.72
+$69.10
+$1,914.82
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SU-2012-CS2460122-41121

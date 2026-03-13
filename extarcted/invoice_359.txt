@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 50470
+
+Date: Dec 21 2012
+Bill To: Ship To: Ship Mode: First Class
+Damala Kotsonis Saida, Saida, Algeria
+Balance Due: $9,638.47
+
+Item Quantity Rate Amount
+
+Panasonic Printer, White 6 $1,589.40 $9,536.40
+Machines, Technology, TEC-MA-5573
+
+Subtotal:
+Shipping:
+Total:
+$9,536.40
+$102.07
+$9,638.47
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : AG-2012-DK28353-41264

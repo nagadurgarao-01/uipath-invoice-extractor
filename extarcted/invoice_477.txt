@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 27932
+
+Bill To:
+Fred Wasserman
+Ship To:
+Dhaka, Dhaka,
+Bangladesh
+Date:
+Ship Mode:
+Balance Due:
+Oct 14 2012
+Standard Class
+$2,956.97
+
+Item Quantity Rate Amount
+
+Hewlett Fax Machine, Digital 3 $958.68 $2,876.04
+Copiers, Technology, TEC-CO-4576
+
+Subtotal:
+Shipping:
+Total:
+$2,876.04
+$80.93
+$2,956.97
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-FW1439511-41196

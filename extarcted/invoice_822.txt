@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 50731
+
+Bill To:
+Ritsa Hightower
+Ship To:
+Riyadh, Ar Riyad,
+Saudi Arabia
+Date:
+Ship Mode:
+Balance Due:
+Aug 03 2012
+Standard Class
+$4,480.38
+
+Item Quantity Rate Amount
+
+Ikea Corner Shelving, Metal 6 $735.12 $4,410.72
+Bookcases, Furniture, FUR-BO-4852
+
+Subtotal:
+Shipping:
+Total:
+$4,410.72
+$69.66
+$4,480.38
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SA-2012-RH9555110-41124

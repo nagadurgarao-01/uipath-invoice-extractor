@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 13571
+
+Date: Apr 05 2012
+Bill To: Ship To: Ship Mode: First Class
+Pauline Chand Barcelona, Catalonia,
+Spain Balance Due: $11,316.19
+
+Item Quantity Rate Amount
+
+Rogers Lockers, Blue 8 $1,523.66 $12,189.31
+Storage, Office Supplies, OFF-ST-5700
+
+Subtotal: $12,189.31
+Discount (10%): $1,218.93
+Shipping: $345.81
+Total: $11,316.19
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-PC19000120-41004

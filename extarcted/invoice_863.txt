@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 25995
+
+Bill To:
+Saphhira Shifley
+Ship To:
+Guangzhou,
+Guangdong, China
+Date:
+Ship Mode:
+Balance Due:
+Jun 21 2012
+Standard Class
+$1,338.36
+
+Item Quantity Rate Amount
+
+Hoover Microwave, Silver 2 $618.78 $1,237.56
+Appliances, Office Supplies, OFF-AP-4732
+
+Subtotal:
+Shipping:
+Total:
+$1,237.56
+$100.80
+$1,338.36
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SS2014027-41081

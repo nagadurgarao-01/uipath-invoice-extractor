@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 4785
+
+Date: Mar 21 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Julia West Nuevo Laredo,
+Tamaulipas, Mexico Balance Due: $10,774.42
+
+Item Quantity Rate Amount
+
+Nokia Smart Phone, Full Size 5 $2,124.50 $10,622.50
+Phones, Technology, TEC-PH-5355
+
+Subtotal:
+Shipping:
+Total:
+$10,622.50
+$151.92
+$10,774.42
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-JW1607582-40989

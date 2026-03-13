@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 13043
+
+Bill To:
+Logan Haushalter
+Ship To:
+Amadora, Lisboa,
+Portugal
+Date:
+Ship Mode:
+Balance Due:
+Dec 12 2012
+Standard Class
+$1,403.34
+
+Item Quantity Rate Amount
+
+KitchenAid Stove, Red 3 $855.23 $2,565.68
+Appliances, Office Supplies, OFF-AP-4965
+
+Subtotal: $2,565.68
+Discount (50%): $1,282.84
+Shipping: $120.50
+Total: $1,403.34
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-LH17155104-41255

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 19839
+
+Bill To:
+Michelle Moray
+Ship To:
+Herford, North Rhine-
+Westphalia, Germany
+Date:
+Ship Mode:
+Balance Due:
+Dec 16 2012
+Standard Class
+$5,937.48
+
+Item Quantity Rate Amount
+
+Nokia Smart Phone, Full Size 3 $1,908.18 $5,724.54
+Phones, Technology, TEC-PH-5355
+
+Subtotal:
+Shipping:
+Total:
+$5,724.54
+$212.94
+$5,937.48
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-MM1805548-41259

@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 26879
+
+Date: May 18 2012
+Bill To: Ship To: Ship Mode: Same Day
+Liz Pelletier Melbourne, Victoria,
+Australia Balance Due: $6,089.86
+
+Item Quantity Rate Amount
+
+Safco Stackable Bookrack, Traditional 7 $935.17 $6,546.20
+Bookcases, Furniture, FUR-BO-5799
+
+Subtotal: $6,546.20
+Discount (10%): $654.62
+Shipping: $198.28
+Total: $6,089.86
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-LP170807-41047

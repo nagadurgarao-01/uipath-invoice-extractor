@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 18233
+
+Date: Aug 26 2012
+Bill To: Ship To: Ship Mode: Second Class
+Doug O'Connell Brindisi, Apulia, Italy
+Balance Due: $2,303.93
+
+Item Quantity Rate Amount
+
+Logitech Router, Bluetooth 3 $741.96 $2,225.88
+Accessories, Technology, TEC-AC-5134
+
+Subtotal:
+Shipping:
+Total:
+$2,225.88
+$78.05
+$2,303.93
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-DO1364564-41147

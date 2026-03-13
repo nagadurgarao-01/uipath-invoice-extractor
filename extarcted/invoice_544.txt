@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 9878
+
+Bill To:
+Jeremy Pistek
+Ship To:
+Villa Canales,
+Guatemala,
+Guatemala
+Date:
+Ship Mode:
+Balance Due:
+Nov 14 2012
+Standard Class
+$1,312.01
+
+Item Quantity Rate Amount
+
+SAFCO Executive Leather Armchair, Set of Two 2 $618.24 $1,236.48
+Chairs, Furniture, FUR-CH-5776
+
+Subtotal:
+Shipping:
+Total:
+$1,236.48
+$75.53
+$1,312.01
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-JP1552051-41227

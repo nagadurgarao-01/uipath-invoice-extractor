@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 27261
+
+Bill To:
+David Philippe
+Ship To:
+Thane, Maharashtra,
+India
+Date:
+Ship Mode:
+Balance Due:
+Sep 21 2012
+Second Class
+$6,012.08
+
+Item Quantity Rate Amount
+
+Samsung Smart Phone, Cordless 3 $1,917.00 $5,751.00
+Phones, Technology, TEC-PH-5839
+
+Subtotal:
+Shipping:
+Total:
+$5,751.00
+$261.08
+$6,012.08
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DP1316558-41173

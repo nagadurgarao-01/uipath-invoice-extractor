@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 29257
+
+Date: Sep 24 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Peter Fuller Sydney, New South
+Wales, Australia Balance Due: $2,829.78
+
+Item Quantity Rate Amount
+
+Canon Wireless Fax, High-Speed 3 $1,017.52 $3,052.57
+Copiers, Technology, TEC-CO-3709
+
+Subtotal: $3,052.57
+Discount (10%): $305.26
+Shipping: $82.47
+Total: $2,829.78
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-PF191207-41176

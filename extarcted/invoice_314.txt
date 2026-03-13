@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 27988
+
+Bill To:
+Cathy Hwang
+Ship To:
+Jining, Shandong,
+China
+Date:
+Ship Mode:
+Balance Due:
+Apr 11 2012
+Standard Class
+$5,938.42
+
+Item Quantity Rate Amount
+
+Ikea Library with Doors, Metal 4 $1,451.40 $5,805.60
+Bookcases, Furniture, FUR-BO-4860
+
+Subtotal:
+Shipping:
+Total:
+$5,805.60
+$132.82
+$5,938.42
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-CH1207027-41010

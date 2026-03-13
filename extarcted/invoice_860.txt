@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 1649
+
+Bill To:
+Sandra Glassco
+Ship To:
+San Salvador, San
+Salvador, El Salvador
+Date:
+Ship Mode:
+Balance Due:
+May 13 2012
+Standard Class
+$6,743.49
+
+Item Quantity Rate Amount
+
+Tenex Lockers, Blue 7 $952.70 $6,668.90
+Storage, Office Supplies, OFF-ST-6261
+
+Subtotal:
+Shipping:
+Total:
+$6,668.90
+$74.59
+$6,743.49
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-SG2008039-41042

@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 8768
+
+Date: Aug 29 2012
+Bill To: Ship To: Ship Mode: Second Class
+Jesus Ocampo Tijuana, Baja
+California, Mexico Balance Due: $881.63
+
+Item Quantity Rate Amount
+
+Chromcraft Round Table, Adjustable Height 2 $500.58 $1,001.15
+Tables, Furniture, FUR-TA-3769
+
+Subtotal: $1,001.15
+Discount (20%): $200.23
+Shipping: $80.71
+Total: $881.63
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-JO1555082-41150

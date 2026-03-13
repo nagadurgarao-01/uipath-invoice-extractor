@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 26887
+
+Date: Feb 23 2012
+Bill To: Ship To: Ship Mode: First Class
+Mitch Gastineau Thane, Maharashtra,
+India Balance Due: $10,576.31
+
+Item Quantity Rate Amount
+
+Ikea Classic Bookcase, Pine 5 $2,065.50 $10,327.50
+Bookcases, Furniture, FUR-BO-4850
+
+Subtotal:
+Shipping:
+Total:
+$10,327.50
+$248.81
+$10,576.31
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-MG1820558-40962

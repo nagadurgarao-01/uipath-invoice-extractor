@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 14389
+
+Date: Jul 13 2012
+Bill To: Ship To: Ship Mode: First Class
+Melanie Seite London, England,
+United Kingdom Balance Due: $3,767.80
+
+Item Quantity Rate Amount
+
+Okidata Printer, Red 4 $956.34 $3,825.36
+Machines, Technology, TEC-MA-5511
+
+Subtotal: $3,825.36
+Discount (10%): $382.54
+Shipping: $324.98
+Total: $3,767.80
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-MS17830139-41103

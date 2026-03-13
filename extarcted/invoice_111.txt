@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 31904
+
+Bill To:
+Andrew Roberts
+Ship To:
+19134, Philadelphia,
+Pennsylvania, United
+States
+Date:
+Ship Mode:
+Balance Due:
+May 22 2012
+Standard Class
+$3.17
+
+Item Quantity Rate Amount
+
+Angle-D Ring Binders 2 $3.28 $6.56
+Binders, Office Supplies, OFF-BI-3119
+
+Subtotal: $6.56
+Discount (70%): $4.59
+Shipping: $1.20
+Total: $3.17
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-AR10510140-41051

@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 22701
+
+Bill To:
+Christopher Martinez
+Ship To:
+Manila, National
+Capital, Philippines
+Date:
+Ship Mode:
+Balance Due:
+Feb 15 2012
+Standard Class
+$6,347.29
+
+Item Quantity Rate Amount
+
+Nokia Signal Booster, with Caller ID 9 $921.38 $8,292.38
+Phones, Technology, TEC-PH-5353
+
+Subtotal: $8,292.38
+Discount (25%): $2,073.10
+Shipping: $128.01
+Total: $6,347.29
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-CM12385102-40954

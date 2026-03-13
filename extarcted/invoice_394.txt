@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 18660
+
+Date: Nov 17 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Debra Catini Lille, Nord-Pas-de-
+Calais-Picardie, Balance Due: $25,904.10
+France
+
+Item Quantity Rate Amount
+
+Safco Library with Doors, Mobile 9 $3,177.71 $28,599.40
+Bookcases, Furniture, FUR-BO-5786
+
+Subtotal: $28,599.40
+Discount (10%): $2,859.94
+Shipping: $164.64
+Total: $25,904.10
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-DC1328545-41230

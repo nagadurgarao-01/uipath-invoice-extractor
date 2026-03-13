@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 48020
+
+Bill To:
+Patrick Gardner
+Ship To:
+Chipata, Eastern,
+Zambia
+Date:
+Ship Mode:
+Balance Due:
+Jan 19 2012
+First Class
+$5,994.27
+
+Item Quantity Rate Amount
+
+Binney & Smith Pencil Sharpener, Water Color 14 $417.90 $5,850.60
+Art, Office Supplies, OFF-AR-3494
+
+Subtotal:
+Shipping:
+Total:
+$5,850.60
+$143.67
+$5,994.27
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ZA-2012-PG8820146-40927

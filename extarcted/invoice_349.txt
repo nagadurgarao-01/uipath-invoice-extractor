@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 20974
+
+Date: Nov 13 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Craig Leslie Kulti, West Bengal,
+India Balance Due: $31,815.56
+
+Item Quantity Rate Amount
+
+Motorola Smart Phone, Full Size 7 $4,498.83 $31,491.81
+Phones, Technology, TEC-PH-5268
+
+Subtotal:
+Shipping:
+Total:
+$31,491.81
+$323.75
+$31,815.56
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-CL1270058-41226

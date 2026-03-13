@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 6006
+
+Bill To:
+Jennifer Halladay
+Ship To:
+Poza Rica de
+Hidalgo, Veracruz,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+Jan 05 2012
+Standard Class
+$24,421.60
+
+Item Quantity Rate Amount
+
+Hoover Stove, Black 8 $3,028.80 $24,230.40
+Appliances, Office Supplies, OFF-AP-4742
+
+Subtotal:
+Shipping:
+Total:
+$24,230.40
+$191.20
+$24,421.60
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-JH1543082-40913

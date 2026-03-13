@@ -1,0 +1,29 @@
+SuperStore INVOICE
+# 44270
+
+Bill To:
+Carl Weiss
+Ship To:
+Beirut, Beirut,
+Lebanon
+Date:
+Ship Mode:
+Balance Due:
+Aug 08 2012
+Standard Class
+$539.60
+
+Item Quantity Rate Amount
+
+Hon Executive Leather Armchair, Black 1 $457.14 $457.14
+Chairs, Furniture, FUR-CH-4655
+
+Subtotal: $457.14
+Shipping: $82.46
+Total: $539.60
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : LE-2012-CW190571-41129

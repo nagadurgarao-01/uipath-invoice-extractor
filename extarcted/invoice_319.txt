@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 15521
+
+Bill To:
+Chris Selesnick
+Ship To:
+Troisdorf, North
+Rhine-Westphalia,
+Germany
+Date:
+Ship Mode:
+Balance Due:
+Mar 29 2012
+Standard Class
+$3,377.10
+
+Item Quantity Rate Amount
+
+Novimex Swivel Stool, Black 5 $729.14 $3,645.68
+Chairs, Furniture, FUR-CH-5412
+
+Subtotal: $3,645.68
+Discount (10%): $364.57
+Shipping: $95.99
+Total: $3,377.10
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-CS1225048-40997

@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 19933
+
+Date: Dec 07 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Sarah Bern Vincennes, Ile-de-
+France, France Balance Due: $5,975.58
+
+Item Quantity Rate Amount
+
+Apple Audio Dock, with Caller ID 7 $993.00 $6,950.97
+Phones, Technology, TEC-PH-3130
+
+Subtotal: $6,950.97
+Discount (15%): $1,042.65
+Shipping: $67.26
+Total: $5,975.58
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-SB2017045-41250

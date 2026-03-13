@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 30440
+
+Bill To:
+Eric Murdock
+Ship To:
+Lower Hutt,
+Wellington, New
+Zealand
+Date:
+Ship Mode:
+Balance Due:
+Jan 15 2013
+Second Class
+$2,984.09
+
+Item Quantity Rate Amount
+
+Cisco Audio Dock, VoIP 4 $728.64 $2,914.56
+Phones, Technology, TEC-PH-3786
+
+Subtotal:
+Shipping:
+Total:
+$2,914.56
+$69.53
+$2,984.09
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-EM1396092-41289

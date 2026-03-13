@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 41905
+
+Date: Oct 06 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Rob Lucas Riyadh, Ar Riyad,
+Saudi Arabia Balance Due: $2,659.30
+
+Item Quantity Rate Amount
+
+Samsung Smart Phone, with Caller ID 2 $1,272.30 $2,544.60
+Phones, Technology, TEC-PH-5842
+
+Subtotal:
+Shipping:
+Total:
+$2,544.60
+$114.70
+$2,659.30
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SA-2012-RL9615110-41188

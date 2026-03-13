@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 13186
+
+Bill To:
+Cynthia Voltz
+Ship To:
+Ludwigshafen am
+Rhein, Rhineland-
+Palatinate, Germany
+Date:
+Ship Mode:
+Balance Due:
+Jun 21 2012
+Standard Class
+$3,053.99
+
+Item Quantity Rate Amount
+
+Harbour Creations Chairmat, Adjustable 7 $469.29 $3,285.01
+Chairs, Furniture, FUR-CH-4522
+
+Subtotal: $3,285.01
+Discount (10%): $328.50
+Shipping: $97.48
+Total: $3,053.99
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-CV1280548-41081

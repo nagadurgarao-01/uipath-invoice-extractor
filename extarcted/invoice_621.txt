@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 13570
+
+Bill To:
+Lauren Leatherbury
+Ship To:
+Glasgow, Scotland,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Jun 27 2012
+Standard Class
+$1,346.01
+
+Item Quantity Rate Amount
+
+Okidata Inkjet, Wireless 2 $628.44 $1,256.88
+Machines, Technology, TEC-MA-5503
+
+Subtotal:
+Shipping:
+Total:
+$1,256.88
+$89.13
+$1,346.01
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-LL16840139-41087

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 23791
+
+Date: Jun 14 2012
+Bill To: Ship To: Ship Mode: First Class
+Greg Hansen Cangzhou, Hebei,
+China Balance Due: $10,728.77
+
+Item Quantity Rate Amount
+
+Novimex Swivel Stool, Black 8 $1,296.24 $10,369.92
+Chairs, Furniture, FUR-CH-5412
+
+Subtotal:
+Shipping:
+Total:
+$10,369.92
+$358.85
+$10,728.77
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-GH1466527-41074

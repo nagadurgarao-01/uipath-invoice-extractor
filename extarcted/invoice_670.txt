@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 22530
+
+Date: Jul 31 2012
+Bill To: Ship To: Ship Mode: First Class
+Meg Tillman Shanghai, Shanghai,
+China Balance Due: $7,130.40
+
+Item Quantity Rate Amount
+
+Brother Fax and Copier, Color 6 $1,157.58 $6,945.48
+Copiers, Technology, TEC-CO-3591
+
+Subtotal:
+Shipping:
+Total:
+$6,945.48
+$184.92
+$7,130.40
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-MT1781527-41121

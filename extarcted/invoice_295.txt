@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 41361
+
+Bill To:
+Bryan Spruell
+Ship To:
+Cape Town, Western
+Cape, South Africa
+Date:
+Ship Mode:
+Balance Due:
+Jul 06 2012
+Standard Class
+$7,585.79
+
+Item Quantity Rate Amount
+
+SAFCO Executive Leather Armchair, Adjustable 4 $1,855.68 $7,422.72
+Chairs, Furniture, FUR-CH-5773
+
+Subtotal:
+Shipping:
+Total:
+$7,422.72
+$163.07
+$7,585.79
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SF-2012-BS1800117-41096

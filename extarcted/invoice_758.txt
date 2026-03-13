@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 11611
+
+Date: Nov 04 2012
+Bill To: Ship To: Ship Mode: Second Class
+Patrick O'Donnell Nice, Provence-
+Alpes-Côte d'Azur, Balance Due: $30,779.91
+France
+
+Item Quantity Rate Amount
+
+Cisco Smart Phone, with Caller ID 8 $4,448.83 $35,590.66
+Phones, Technology, TEC-PH-3807
+
+Subtotal: $35,590.66
+Discount (15%): $5,338.60
+Shipping: $527.85
+Total: $30,779.91
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-PO1886545-41217

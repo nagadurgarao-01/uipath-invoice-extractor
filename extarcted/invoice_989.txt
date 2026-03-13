@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 21435
+
+Bill To:
+Trudy Glocke
+Ship To:
+Kuantan, Pahang,
+Malaysia
+Date:
+Ship Mode:
+Balance Due:
+Jan 25 2013
+Same Day
+$7,325.56
+
+Item Quantity Rate Amount
+
+Ikea 3-Shelf Cabinet, Mobile 7 $1,014.72 $7,103.04
+Bookcases, Furniture, FUR-BO-4845
+
+Subtotal:
+Shipping:
+Total:
+$7,103.04
+$222.52
+$7,325.56
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-TG2164078-41299

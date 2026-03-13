@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 13360
+
+Bill To:
+Eric Murdock
+Ship To:
+Dublin, Dublin,
+Ireland
+Date:
+Ship Mode:
+Balance Due:
+Dec 22 2012
+Second Class
+$3,293.59
+
+Item Quantity Rate Amount
+
+SanDisk Router, Bluetooth 7 $897.23 $6,280.58
+Accessories, Technology, TEC-AC-5894
+
+Subtotal: $6,280.58
+Discount (50%): $3,140.29
+Shipping: $153.30
+Total: $3,293.59
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-EM1396062-41265

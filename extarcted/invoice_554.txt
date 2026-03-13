@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 29624
+
+Bill To:
+Jill Stevenson
+Ship To:
+Medan, Sumatera
+Utara, Indonesia
+Date:
+Ship Mode:
+Balance Due:
+Jan 01 2013
+Standard Class
+$7,345.38
+
+Item Quantity Rate Amount
+
+Rogers Lockers, Single Width 7 $1,229.69 $8,607.81
+Storage, Office Supplies, OFF-ST-5702
+
+Subtotal: $8,607.81
+Discount (17%): $1,463.33
+Shipping: $200.90
+Total: $7,345.38
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2013-JS1559559-41275

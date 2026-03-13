@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 45753
+
+Bill To:
+Paul Stevenson
+Ship To:
+Sibiu, Sibiu, Romania
+Date:
+Ship Mode:
+Balance Due:
+Nov 27 2012
+Standard Class
+$7,123.77
+
+Item Quantity Rate Amount
+
+Tenex Frame, Duo Pack 8 $880.32 $7,042.56
+Furnishings, Furniture, FUR-FU-6254
+
+Subtotal:
+Shipping:
+Total:
+$7,042.56
+$81.21
+$7,123.77
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : RO-2012-PS8970107-41240

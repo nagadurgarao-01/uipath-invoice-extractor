@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 910
+
+Bill To:
+Art Ferguson
+Ship To:
+Santa Clara, Villa
+Clara, Cuba
+Date:
+Ship Mode:
+Balance Due:
+Oct 26 2012
+Standard Class
+$3,987.80
+
+Item Quantity Rate Amount
+
+Nokia Smart Phone, Full Size 3 $1,274.70 $3,824.10
+Phones, Technology, TEC-PH-5355
+
+Subtotal:
+Shipping:
+Total:
+$3,824.10
+$163.70
+$3,987.80
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-AF1087031-41208

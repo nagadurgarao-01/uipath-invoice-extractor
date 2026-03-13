@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 15665
+
+Date: May 09 2012
+Bill To: Ship To: Ship Mode: Second Class
+Michelle Lonsdale Stockholm,
+Stockholm, Sweden Balance Due: $1,900.30
+
+Item Quantity Rate Amount
+
+Tenex Lockers, Wire Frame 6 $609.66 $3,657.96
+Storage, Office Supplies, OFF-ST-6264
+
+Subtotal: $3,657.96
+Discount (50%): $1,828.98
+Shipping: $71.32
+Total: $1,900.30
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-ML18040124-41038

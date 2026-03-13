@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 1260
+
+Bill To:
+Sheri Gordon
+Ship To:
+Managua, Managua,
+Nicaragua
+Date:
+Ship Mode:
+Balance Due:
+Nov 15 2012
+First Class
+$1,944.26
+
+Item Quantity Rate Amount
+
+Hoover Microwave, Black 3 $616.14 $1,848.42
+Appliances, Office Supplies, OFF-AP-4730
+
+Subtotal:
+Shipping:
+Total:
+$1,848.42
+$95.84
+$1,944.26
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-SG2047093-41228

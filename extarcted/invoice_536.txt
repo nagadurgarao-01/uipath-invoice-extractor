@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 45592
+
+Date: Dec 27 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Jay Kimmel Sohag, Suhaj, Egypt
+Balance Due: $2,128.62
+
+Item Quantity Rate Amount
+
+Smead File Cart, Single Width 4 $513.72 $2,054.88
+Storage, Office Supplies, OFF-ST-6033
+
+Subtotal:
+Shipping:
+Total:
+$2,054.88
+$73.74
+$2,128.62
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : EG-2012-JK537038-41270

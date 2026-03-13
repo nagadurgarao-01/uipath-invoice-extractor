@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 28262
+
+Bill To:
+Alan Hwang
+Ship To:
+Baotou, Inner
+Mongolia, China
+Date:
+Ship Mode:
+Balance Due:
+Dec 05 2012
+First Class
+$4,298.84
+
+Item Quantity Rate Amount
+
+Canon Copy Machine, Laser 4 $1,048.56 $4,194.24
+Copiers, Technology, TEC-CO-3681
+
+Subtotal:
+Shipping:
+Total:
+$4,194.24
+$104.60
+$4,298.84
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-AH1021027-41248

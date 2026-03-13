@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 30193
+
+Bill To:
+Phillip Breyer
+Ship To:
+Taipei, Taipei City,
+Taiwan
+Date:
+Ship Mode:
+Balance Due:
+Dec 16 2012
+First Class
+$4,614.67
+
+Item Quantity Rate Amount
+
+Office Star Swivel Stool, Adjustable 5 $882.15 $4,410.75
+Chairs, Furniture, FUR-CH-5454
+
+Subtotal:
+Shipping:
+Total:
+$4,410.75
+$203.92
+$4,614.67
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-PB19210127-41259

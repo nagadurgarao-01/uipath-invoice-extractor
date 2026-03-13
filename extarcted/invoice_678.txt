@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 20876
+
+Bill To:
+Michael Grace
+Ship To:
+Wagga Wagga, New
+South Wales,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Sep 23 2012
+Second Class
+$12,156.90
+
+Item Quantity Rate Amount
+
+Ikea Classic Bookcase, Metal 6 $2,220.53 $13,323.20
+Bookcases, Furniture, FUR-BO-4848
+
+Subtotal: $13,323.20
+Discount (10%): $1,332.32
+Shipping: $166.02
+Total: $12,156.90
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-MG178757-41175

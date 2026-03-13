@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 25420
+
+Bill To:
+Maris LaWare
+Ship To:
+Guilin, Guangxi,
+China
+Date:
+Ship Mode:
+Balance Due:
+Dec 12 2012
+Standard Class
+$5,066.63
+
+Item Quantity Rate Amount
+
+Cuisinart Stove, White 3 $1,609.29 $4,827.87
+Appliances, Office Supplies, OFF-AP-3875
+
+Subtotal:
+Shipping:
+Total:
+$4,827.87
+$238.76
+$5,066.63
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-ML1741027-41255

@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 10411
+
+Date: Dec 02 2012
+Bill To: Ship To: Ship Mode: Same Day
+Lisa Ryan Hamburg, Hamburg,
+Germany Balance Due: $2,812.57
+
+Item Quantity Rate Amount
+
+Bush Library with Doors, Mobile 3 $990.47 $2,971.40
+Bookcases, Furniture, FUR-BO-3640
+
+Subtotal: $2,971.40
+Discount (10%): $297.14
+Shipping: $138.31
+Total: $2,812.57
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-LR1703548-41245

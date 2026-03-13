@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 29681
+
+Date: Nov 24 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Craig Reiter Singapore,
+Singapore, Singapore Balance Due: $3,837.99
+
+Item Quantity Rate Amount
+
+Brother Ink, Color 5 $743.70 $3,718.50
+Copiers, Technology, TEC-CO-3599
+
+Subtotal:
+Shipping:
+Total:
+$3,718.50
+$119.49
+$3,837.99
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-CR12730113-41237

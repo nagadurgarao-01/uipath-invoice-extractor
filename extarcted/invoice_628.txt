@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 5694
+
+Date: Nov 24 2012
+Bill To: Ship To: Ship Mode: First Class
+Lisa DeCherney Río Bravo,
+Tamaulipas, Mexico Balance Due: $1,687.14
+
+Item Quantity Rate Amount
+
+Bush Classic Bookcase, Metal 3 $659.42 $1,978.27
+Bookcases, Furniture, FUR-BO-3624
+
+Subtotal: $1,978.27
+Discount (20%): $395.65
+Shipping: $104.52
+Total: $1,687.14
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-LD1700582-41237

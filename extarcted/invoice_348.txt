@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 17327
+
+Date: Jan 15 2012
+Bill To: Ship To: Ship Mode: First Class
+Craig Leslie Maubeuge, Nord-Pas-
+de-Calais-Picardie, Balance Due: $1,262.70
+France
+
+Item Quantity Rate Amount
+
+Dania Library with Doors, Traditional 2 $652.32 $1,304.64
+Bookcases, Furniture, FUR-BO-3904
+
+Subtotal: $1,304.64
+Discount (10%): $130.46
+Shipping: $88.52
+Total: $1,262.70
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-CL1270045-40923

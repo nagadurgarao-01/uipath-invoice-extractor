@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 19153
+
+Bill To:
+Michelle Ellison
+Ship To:
+Coslada, Madrid,
+Spain
+Date:
+Ship Mode:
+Balance Due:
+Feb 10 2012
+Standard Class
+$1,710.99
+
+Item Quantity Rate Amount
+
+Dania Classic Bookcase, Traditional 2 $821.52 $1,643.04
+Bookcases, Furniture, FUR-BO-3892
+
+Subtotal:
+Shipping:
+Total:
+$1,643.04
+$67.95
+$1,710.99
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-ME18010120-40949

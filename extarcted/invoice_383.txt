@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 11221
+
+Date: May 26 2012
+Bill To: Ship To: Ship Mode: First Class
+David Philippe Pulheim, North
+Rhine-Westphalia, Balance Due: $2,643.16
+Germany
+
+Item Quantity Rate Amount
+
+Safco Floating Shelf Set, Pine 4 $713.12 $2,852.50
+Bookcases, Furniture, FUR-BO-5779
+
+Subtotal: $2,852.50
+Discount (10%): $285.25
+Shipping: $75.91
+Total: $2,643.16
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-DP1316548-41055

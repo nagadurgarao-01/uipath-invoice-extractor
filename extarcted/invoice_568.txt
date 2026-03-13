@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 15811
+
+Date: Feb 01 2013
+Bill To: Ship To: Ship Mode: First Class
+John Huston Hamburg, Hamburg,
+Germany Balance Due: $7,009.21
+
+Item Quantity Rate Amount
+
+Samsung Signal Booster, Full Size 7 $965.16 $6,756.12
+Phones, Technology, TEC-PH-5836
+
+Subtotal:
+Shipping:
+Total:
+$6,756.12
+$253.09
+$7,009.21
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-JH1582048-41306

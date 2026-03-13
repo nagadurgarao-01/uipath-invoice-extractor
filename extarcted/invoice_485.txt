@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 27755
+
+Bill To:
+Grant Thornton
+Ship To:
+Surabaya, Jawa
+Timur, Indonesia
+Date:
+Ship Mode:
+Balance Due:
+Apr 21 2012
+Standard Class
+$3,168.61
+
+Item Quantity Rate Amount
+
+Hamilton Beach Refrigerator, Black 3 $1,243.90 $3,731.71
+Appliances, Office Supplies, OFF-AP-4501
+
+Subtotal: $3,731.71
+Discount (17%): $634.39
+Shipping: $71.29
+Total: $3,168.61
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-GT1463559-41020

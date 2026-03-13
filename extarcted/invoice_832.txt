@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 26893
+
+Bill To:
+Roland Schwarz
+Ship To:
+Baguio City,
+Cordillera,
+Philippines
+Date:
+Ship Mode:
+Balance Due:
+Jan 09 2013
+Second Class
+$5,187.13
+
+Item Quantity Rate Amount
+
+Cuisinart Microwave, Black 5 $1,181.03 $5,905.16
+Appliances, Office Supplies, OFF-AP-3864
+
+Subtotal: $5,905.16
+Discount (15%): $885.77
+Shipping: $167.74
+Total: $5,187.13
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2013-RS19765102-41283

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 6916
+
+Date: Oct 06 2012
+Bill To: Ship To: Ship Mode: Same Day
+John Murray Morelia, Michoacán,
+Mexico Balance Due: $3,247.57
+
+Item Quantity Rate Amount
+
+Eldon File Cart, Industrial 6 $511.56 $3,069.36
+Storage, Office Supplies, OFF-ST-4056
+
+Subtotal:
+Shipping:
+Total:
+$3,069.36
+$178.21
+$3,247.57
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-JM1586582-41188

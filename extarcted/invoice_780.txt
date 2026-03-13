@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 22108
+
+Date: Apr 15 2012
+Bill To: Ship To: Ship Mode: First Class
+Penelope Sewall Jieyang, Guangdong,
+China Balance Due: $6,324.90
+
+Item Quantity Rate Amount
+
+Novimex Swivel Stool, Adjustable 6 $1,001.70 $6,010.20
+Chairs, Furniture, FUR-CH-5411
+
+Subtotal:
+Shipping:
+Total:
+$6,010.20
+$314.70
+$6,324.90
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-PS1904527-41014

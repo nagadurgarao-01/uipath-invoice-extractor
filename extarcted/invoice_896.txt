@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 9012
+
+Bill To:
+Shirley Daniels
+Ship To:
+Mexico City, Distrito
+Federal, Mexico
+Date:
+Ship Mode:
+Balance Due:
+Apr 06 2012
+Standard Class
+$1,844.28
+
+Item Quantity Rate Amount
+
+Hon Executive Leather Armchair, Black 3 $731.42 $2,194.27
+Chairs, Furniture, FUR-CH-4655
+
+Subtotal: $2,194.27
+Discount (20%): $438.85
+Shipping: $88.86
+Total: $1,844.28
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-SD2048582-41005

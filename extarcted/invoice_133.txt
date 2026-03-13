@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 42692
+
+Bill To:
+Ann Chong
+Ship To:
+Nairobi, Nairobi,
+Kenya
+Date:
+Ship Mode:
+Balance Due:
+Sep 30 2012
+Standard Class
+$4,159.60
+
+Item Quantity Rate Amount
+
+SanDisk Router, Erganomic 4 $1,016.64 $4,066.56
+Accessories, Technology, TEC-AC-5895
+
+Subtotal:
+Shipping:
+Total:
+$4,066.56
+$93.04
+$4,159.60
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : KE-2012-AC61569-41182

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 7386
+
+Bill To:
+Darrin Sayre
+Ship To:
+Managua, Managua,
+Nicaragua
+Date:
+Ship Mode:
+Balance Due:
+Oct 13 2012
+Standard Class
+$15,351.31
+
+Item Quantity Rate Amount
+
+Nokia Smart Phone, Full Size 6 $2,544.24 $15,265.44
+Phones, Technology, TEC-PH-5355
+
+Subtotal:
+Shipping:
+Total:
+$15,265.44
+$85.87
+$15,351.31
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-DS1303093-41195

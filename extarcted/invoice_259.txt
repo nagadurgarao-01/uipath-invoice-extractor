@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 11631
+
+Bill To:
+Bill Donatelli
+Ship To:
+Pontoise, Ile-de-
+France, France
+Date:
+Ship Mode:
+Balance Due:
+May 01 2012
+Standard Class
+$6,352.52
+
+Item Quantity Rate Amount
+
+Hoover Microwave, Red 5 $1,388.88 $6,944.40
+Appliances, Office Supplies, OFF-AP-4731
+
+Subtotal: $6,944.40
+Discount (10%): $694.44
+Shipping: $102.56
+Total: $6,352.52
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-BD1132045-41030

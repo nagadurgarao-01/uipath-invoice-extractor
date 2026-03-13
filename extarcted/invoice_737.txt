@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 30935
+
+Bill To:
+Nicole Hansen
+Ship To:
+Wellington,
+Wellington, New
+Zealand
+Date:
+Ship Mode:
+Balance Due:
+Oct 05 2012
+Standard Class
+$1,150.85
+
+Item Quantity Rate Amount
+
+Chromcraft Coffee Table, Adjustable Height 2 $538.56 $1,077.12
+Tables, Furniture, FUR-TA-3755
+
+Subtotal:
+Shipping:
+Total:
+$1,077.12
+$73.73
+$1,150.85
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-NH1861092-41187

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 26455
+
+Date: Mar 24 2012
+Bill To: Ship To: Ship Mode: First Class
+Greg Guthrie Shanghai, Shanghai,
+China Balance Due: $1,354.77
+
+Item Quantity Rate Amount
+
+Nokia Signal Booster, Full Size 3 $413.37 $1,240.11
+Phones, Technology, TEC-PH-5351
+
+Subtotal:
+Shipping:
+Total:
+$1,240.11
+$114.66
+$1,354.77
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-GG1465027-40992

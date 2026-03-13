@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 13598
+
+Bill To:
+James Lanier
+Ship To:
+Carlisle, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Jan 12 2013
+First Class
+$5,000.28
+
+Item Quantity Rate Amount
+
+StarTech Inkjet, Wireless 4 $1,207.08 $4,828.32
+Machines, Technology, TEC-MA-6142
+
+Subtotal:
+Shipping:
+Total:
+$4,828.32
+$171.96
+$5,000.28
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-JL15175139-41286

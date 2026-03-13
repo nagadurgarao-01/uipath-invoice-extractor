@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 9063
+
+Bill To:
+Patrick O'Brill
+Ship To:
+Mixco, Guatemala,
+Guatemala
+Date:
+Ship Mode:
+Balance Due:
+Mar 05 2013
+Standard Class
+$1,282.03
+
+Item Quantity Rate Amount
+
+Novimex Executive Leather Armchair, Adjustable 2 $607.36 $1,214.72
+Chairs, Furniture, FUR-CH-5378
+
+Subtotal:
+Shipping:
+Total:
+$1,214.72
+$67.31
+$1,282.03
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2013-PO1885051-41338

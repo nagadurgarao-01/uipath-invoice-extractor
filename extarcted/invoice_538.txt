@@ -1,0 +1,22 @@
+SuperStore INVOICE
+# 41697
+
+Date: Jun 08 2012
+Bill To: Ship To: Ship Mode: First Class
+Jennifer Ferguson Vryburg, North-West,
+South Africa Balance Due: $371.59
+
+Item Quantity Rate Amount
+
+StarTech Inkjet, Durable 1 $300.18 $300.18
+Machines, Technology, TEC-MA-6140
+
+Subtotal: $300.18
+Shipping: $71.41
+Total: $371.59
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SF-2012-JF5415117-41068

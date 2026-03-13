@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 29258
+
+Date: Sep 07 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Dorris liebe Bangkok, Bangkok,
+Thailand Balance Due: $4,071.66
+
+Item Quantity Rate Amount
+
+Samsung Smart Phone, Cordless 3 $1,591.11 $4,773.33
+Phones, Technology, TEC-PH-5839
+
+Subtotal: $4,773.33
+Discount (17%): $811.47
+Shipping: $109.80
+Total: $4,071.66
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-Dl13600130-41159

@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 29407
+
+Bill To:
+Janet Molinari
+Ship To:
+Rawalpindi, Punjab,
+Pakistan
+Date:
+Ship Mode:
+Balance Due:
+Apr 20 2012
+Second Class
+$1,938.61
+
+Item Quantity Rate Amount
+
+Harbour Creations Swivel Stool, Adjustable 4 $584.35 $2,337.41
+Chairs, Furniture, FUR-CH-4561
+
+Subtotal: $2,337.41
+Discount (20%): $467.48
+Shipping: $68.68
+Total: $1,938.61
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-JM1526597-41019

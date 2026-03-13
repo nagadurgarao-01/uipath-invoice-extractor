@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 32756
+
+Bill To:
+Andrew Allen
+Ship To:
+6457, Middletown,
+Connecticut, United
+States
+Date:
+Ship Mode:
+Balance Due:
+May 03 2012
+Same Day
+$61.15
+
+Item Quantity Rate Amount
+
+DAX Wood Document Frame 2 $27.46 $54.92
+Furnishings, Furniture, FUR-FU-3924
+
+Subtotal: $54.92
+Shipping: $6.23
+Total: $61.15
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AA10480140-41032

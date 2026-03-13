@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 33136
+
+Bill To:
+Barbara Fisher
+Ship To:
+28205, Charlotte,
+North Carolina,
+United States
+Date:
+Ship Mode:
+Balance Due:
+Jul 31 2012
+Standard Class
+$55.96
+
+Item Quantity Rate Amount
+
+Honeywell Quietcare HEPA Air Cleaner 1 $62.92 $62.92
+Appliances, Office Supplies, OFF-AP-4718
+
+Subtotal: $62.92
+Discount (20%): $12.58
+Shipping: $5.62
+Total: $55.96
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-BF10975140-41121

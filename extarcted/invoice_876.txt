@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 29688
+
+Date: Jun 21 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Scot Coram Avadi, Tamil Nadu,
+India Balance Due: $2,662.21
+
+Item Quantity Rate Amount
+
+Motorola Smart Phone, Cordless 2 $1,285.56 $2,571.12
+Phones, Technology, TEC-PH-5267
+
+Subtotal:
+Shipping:
+Total:
+$2,571.12
+$91.09
+$2,662.21
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SC2023058-41081

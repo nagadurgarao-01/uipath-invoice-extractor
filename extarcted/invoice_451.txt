@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 50041
+
+Bill To:
+Erica Bern
+Ship To:
+Dakar, Dakar,
+Senegal
+Date:
+Ship Mode:
+Balance Due:
+Jul 17 2012
+Standard Class
+$13,421.28
+
+Item Quantity Rate Amount
+
+Fellowes Lockers, Blue 8 $1,658.64 $13,269.12
+Storage, Office Supplies, OFF-ST-4266
+
+Subtotal:
+Shipping:
+Total:
+$13,269.12
+$152.16
+$13,421.28
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SG-2012-EB3975111-41107

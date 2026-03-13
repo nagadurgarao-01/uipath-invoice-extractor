@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 32162
+
+Bill To:
+Anthony Jacobs
+Ship To:
+22153, Springfield,
+Virginia, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Jan 11 2012
+Standard Class
+$4.11
+
+Item Quantity Rate Amount
+
+Avery 482 1 $2.89 $2.89
+Labels, Office Supplies, OFF-LA-3201
+
+Subtotal: $2.89
+Shipping: $1.22
+Total: $4.11
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AJ10780140-40919

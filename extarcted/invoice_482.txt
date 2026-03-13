@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 50372
+
+Bill To:
+George Zrebassa
+Ship To:
+Blagoveshchensk,
+Amur, Russia
+Date:
+Ship Mode:
+Balance Due:
+Jun 28 2012
+Standard Class
+$26,707.28
+
+Item Quantity Rate Amount
+
+Bush Classic Bookcase, Pine 8 $3,312.24 $26,497.92
+Bookcases, Furniture, FUR-BO-3626
+
+Subtotal:
+Shipping:
+Total:
+$26,497.92
+$209.36
+$26,707.28
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : RS-2012-GZ4545108-41088

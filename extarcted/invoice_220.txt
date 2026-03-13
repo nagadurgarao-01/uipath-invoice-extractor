@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 31852
+
+Bill To:
+Ashley Jarboe
+Ship To:
+28403, Wilmington,
+North Carolina,
+United States
+Date:
+Ship Mode:
+Balance Due:
+Mar 02 2012
+Second Class
+$64.31
+
+Item Quantity Rate Amount
+
+Zebra Zazzle Fluorescent Highlighters 4 $19.46 $77.82
+Art, Office Supplies, OFF-AR-6632
+
+Subtotal: $77.82
+Discount (20%): $15.56
+Shipping: $2.05
+Total: $64.31
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AJ10945140-40970

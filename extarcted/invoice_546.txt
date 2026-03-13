@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 42205
+
+Bill To:
+Jesus Ocampo
+Ship To:
+Arbil, Arbil, Iraq
+Date:
+Ship Mode:
+Balance Due:
+Jan 22 2013
+Standard Class
+$6,162.79
+
+Item Quantity Rate Amount
+
+Hewlett Wireless Fax, Digital 4 $1,519.32 $6,077.28
+Copiers, Technology, TEC-CO-4591
+
+Subtotal:
+Shipping:
+Total:
+$6,077.28
+$85.51
+$6,162.79
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IZ-2013-JO555061-41296

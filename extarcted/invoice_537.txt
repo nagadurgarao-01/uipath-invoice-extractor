@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 6474
+
+Date: Feb 05 2013
+Bill To: Ship To: Ship Mode: First Class
+Jay Kimmel Caracas, Distrito
+Capital, Venezuela Balance Due: $983.36
+
+Item Quantity Rate Amount
+
+Breville Toaster, Silver 7 $216.89 $1,518.22
+Appliances, Office Supplies, OFF-AP-3584
+
+Subtotal: $1,518.22
+Discount (40%): $607.29
+Shipping: $72.43
+Total: $983.36
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2013-JK15370143-41310

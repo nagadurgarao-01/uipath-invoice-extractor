@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 22216
+
+Date: Jul 29 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Heather Jas Samarinda,
+Kalimantan Timur, Balance Due: $938.18
+Indonesia
+
+Item Quantity Rate Amount
+
+KitchenAid Microwave, White 2 $512.04 $1,024.09
+Appliances, Office Supplies, OFF-AP-4959
+
+Subtotal: $1,024.09
+Discount (17%): $174.10
+Shipping: $88.19
+Total: $938.18
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-HJ1487559-41119

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 18706
+
+Date: Feb 07 2013
+Bill To: Ship To: Ship Mode: Same Day
+John Murray Givors, Auvergne-
+Rhône-Alpes, France Balance Due: $1,999.08
+
+Item Quantity Rate Amount
+
+Eldon Frame, Black 4 $465.00 $1,860.00
+Furnishings, Furniture, FUR-FU-4064
+
+Subtotal:
+Shipping:
+Total:
+$1,860.00
+$139.08
+$1,999.08
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-JM1586545-41312

@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 24429
+
+Bill To:
+Maria Zettner
+Ship To:
+Gold Coast,
+Queensland,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Mar 07 2013
+First Class
+$1,770.61
+
+Item Quantity Rate Amount
+
+Hon Rocking Chair, Black 4 $461.48 $1,845.94
+Chairs, Furniture, FUR-CH-4682
+
+Subtotal: $1,845.94
+Discount (10%): $184.59
+Shipping: $109.26
+Total: $1,770.61
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-MZ173357-41340

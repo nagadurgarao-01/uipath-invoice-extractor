@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 30190
+
+Bill To:
+Phillip Breyer
+Ship To:
+Taipei, Taipei City,
+Taiwan
+Date:
+Ship Mode:
+Balance Due:
+Dec 16 2012
+First Class
+$11,614.77
+
+Item Quantity Rate Amount
+
+Safco Classic Bookcase, Pine 5 $2,197.50 $10,987.50
+Bookcases, Furniture, FUR-BO-5762
+
+Subtotal:
+Shipping:
+Total:
+$10,987.50
+$627.27
+$11,614.77
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-PB19210127-41259

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 25630
+
+Date: Nov 15 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Paul Lucas Xinyi, Guangdong,
+China Balance Due: $10,533.99
+
+Item Quantity Rate Amount
+
+Bush Classic Bookcase, Traditional 5 $2,063.40 $10,317.00
+Bookcases, Furniture, FUR-BO-3627
+
+Subtotal:
+Shipping:
+Total:
+$10,317.00
+$216.99
+$10,533.99
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-PL1892527-41228

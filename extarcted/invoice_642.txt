@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 16506
+
+Date: Dec 25 2012
+Bill To: Ship To: Ship Mode: Second Class
+Lycoris Saunders Madrid, Madrid,
+Spain Balance Due: $2,648.55
+
+Item Quantity Rate Amount
+
+Smead Lockers, Single Width 4 $714.42 $2,857.68
+Storage, Office Supplies, OFF-ST-6048
+
+Subtotal: $2,857.68
+Discount (10%): $285.77
+Shipping: $76.64
+Total: $2,648.55
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-LS17230120-41268

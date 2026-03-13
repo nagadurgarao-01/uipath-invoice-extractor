@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 39302
+
+Bill To:
+Anna Andreadi
+Ship To:
+1852, Lowell,
+Massachusetts,
+United States
+Date:
+Ship Mode:
+Balance Due:
+Nov 30 2012
+First Class
+$20.91
+
+Item Quantity Rate Amount
+
+Ultra Door Push Plate 2 $9.82 $19.64
+Furnishings, Furniture, FUR-FU-6331
+
+Subtotal: $19.64
+Shipping: $1.27
+Total: $20.91
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AA10645140-41243

@@ -1,0 +1,22 @@
+SuperStore INVOICE
+# 48225
+
+Date: Jan 10 2012
+Bill To: Ship To: Ship Mode: Same Day
+Elpida Rittenbach Budapest, Budapest,
+Hungary Balance Due: $497.98
+
+Item Quantity Rate Amount
+
+Ikea Library with Doors, Traditional 1 $363.39 $363.39
+Bookcases, Furniture, FUR-BO-4863
+
+Subtotal: $363.39
+Shipping: $134.59
+Total: $497.98
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : HU-2012-ER385557-40918

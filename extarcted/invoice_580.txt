@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 4585
+
+Date: Oct 26 2012
+Bill To: Ship To: Ship Mode: First Class
+Joy Bell- León, León,
+Nicaragua Balance Due: $4,192.18
+
+Item Quantity Rate Amount
+
+Samsung Smart Phone, Cordless 3 $1,278.00 $3,834.00
+Phones, Technology, TEC-PH-5839
+
+Subtotal:
+Shipping:
+Total:
+$3,834.00
+$358.18
+$4,192.18
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-JB1600093-41208

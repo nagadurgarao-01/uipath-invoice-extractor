@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 27369
+
+Bill To:
+Michael Nguyen
+Ship To:
+Hefei, Anhui, China
+Date:
+Ship Mode:
+Balance Due:
+Aug 31 2012
+Standard Class
+$10,197.71
+
+Item Quantity Rate Amount
+
+Tenex Lockers, Blue 7 $1,429.05 $10,003.35
+Storage, Office Supplies, OFF-ST-6261
+
+Subtotal:
+Shipping:
+Total:
+$10,003.35
+$194.36
+$10,197.71
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-MN1793527-41152

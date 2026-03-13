@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 29718
+
+Date: Aug 02 2012
+Bill To: Ship To: Ship Mode: Second Class
+Don Miller Muzaffarpur, Bihar,
+India Balance Due: $4,499.68
+
+Item Quantity Rate Amount
+
+Samsung Audio Dock, Full Size 5 $840.60 $4,203.00
+Phones, Technology, TEC-PH-5813
+
+Subtotal:
+Shipping:
+Total:
+$4,203.00
+$296.68
+$4,499.68
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DM1352558-41123

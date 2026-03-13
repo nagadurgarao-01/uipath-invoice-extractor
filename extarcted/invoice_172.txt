@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 37593
+
+Bill To:
+Anthony Jacobs
+Ship To:
+1915, Beverly,
+Massachusetts,
+United States
+Date:
+Ship Mode:
+Balance Due:
+Dec 27 2012
+Standard Class
+$3,574.15
+
+Item Quantity Rate Amount
+
+Fellowes Strictly Business Drawer File, Letter/Legal Size 5 $704.25 $3,521.25
+Storage, Office Supplies, OFF-ST-4289
+
+Subtotal:
+Shipping:
+Total:
+$3,521.25
+$52.90
+$3,574.15
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AJ10780140-41270

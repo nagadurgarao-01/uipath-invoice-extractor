@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 9480
+
+Bill To:
+Tom Prescott
+Ship To:
+Sancti Spíritus,
+Sancti Spíritus, Cuba
+Date:
+Ship Mode:
+Balance Due:
+Feb 09 2012
+Second Class
+$1,344.80
+
+Item Quantity Rate Amount
+
+SAFCO Executive Leather Armchair, Adjustable 2 $618.56 $1,237.12
+Chairs, Furniture, FUR-CH-5773
+
+Subtotal:
+Shipping:
+Total:
+$1,237.12
+$107.68
+$1,344.80
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-TP2141531-40948

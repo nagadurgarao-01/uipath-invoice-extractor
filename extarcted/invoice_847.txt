@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 1971
+
+Date: Jan 04 2012
+Bill To: Ship To: Ship Mode: Second Class
+Russell Applegate Francisco Beltrão,
+Parana, Brazil Balance Due: $9,999.77
+
+Item Quantity Rate Amount
+
+Dania Classic Bookcase, Pine 6 $1,648.44 $9,890.64
+Bookcases, Furniture, FUR-BO-3891
+
+Subtotal:
+Shipping:
+Total:
+$9,890.64
+$109.13
+$9,999.77
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-RA1991518-40912

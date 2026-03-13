@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 25868
+
+Date: May 23 2012
+Bill To: Ship To: Ship Mode: Second Class
+Rose O'Brian Gaoyou, Jiangsu,
+China Balance Due: $26,206.32
+
+Item Quantity Rate Amount
+
+Hoover Refrigerator, White 7 $3,670.80 $25,695.60
+Appliances, Office Supplies, OFF-AP-4738
+
+Subtotal:
+Shipping:
+Total:
+$25,695.60
+$510.72
+$26,206.32
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-RO1978027-41052

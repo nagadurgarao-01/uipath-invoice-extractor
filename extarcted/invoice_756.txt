@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 20149
+
+Bill To:
+Patrick O'Brill
+Ship To:
+Le Petit-Quevilly,
+Normandy, France
+Date:
+Ship Mode:
+Balance Due:
+Apr 26 2012
+Standard Class
+$6,358.34
+
+Item Quantity Rate Amount
+
+Harbour Creations Executive Leather Armchair, Red 4 $1,713.10 $6,852.38
+Chairs, Furniture, FUR-CH-4532
+
+Subtotal: $6,852.38
+Discount (10%): $685.24
+Shipping: $191.20
+Total: $6,358.34
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-PO1885045-41025

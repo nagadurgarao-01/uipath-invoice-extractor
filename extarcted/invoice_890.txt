@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 21252
+
+Date: Feb 01 2013
+Bill To: Ship To: Ship Mode: Standard Class
+Seth Vernon Hefei, Anhui, China
+Balance Due: $10,072.85
+
+Item Quantity Rate Amount
+
+Samsung Speaker Phone, with Caller ID 9 $1,109.16 $9,982.44
+Phones, Technology, TEC-PH-5846
+
+Subtotal:
+Shipping:
+Total:
+$9,982.44
+$90.41
+$10,072.85
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-SV2036527-41306

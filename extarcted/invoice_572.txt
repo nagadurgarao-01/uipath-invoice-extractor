@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 5954
+
+Date: Jun 05 2012
+Bill To: Ship To: Ship Mode: First Class
+John Lee Manzanillo, Granma,
+Cuba Balance Due: $1,312.23
+
+Item Quantity Rate Amount
+
+Smead Lockers, Wire Frame 3 $394.98 $1,184.94
+Storage, Office Supplies, OFF-ST-6049
+
+Subtotal:
+Shipping:
+Total:
+$1,184.94
+$127.29
+$1,312.23
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-JL1583531-41065

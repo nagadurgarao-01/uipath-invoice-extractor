@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 10365
+
+Bill To:
+Sue Ann Reed
+Ship To:
+Newcastle upon
+Tyne, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Mar 30 2012
+Standard Class
+$16,103.52
+
+Item Quantity Rate Amount
+
+Sauder Classic Bookcase, Pine 6 $2,624.04 $15,744.24
+Bookcases, Furniture, FUR-BO-5950
+
+Subtotal:
+Shipping:
+Total:
+$15,744.24
+$359.28
+$16,103.52
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-SA20830139-40998

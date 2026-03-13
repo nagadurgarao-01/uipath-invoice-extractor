@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 8439
+
+Date: Jun 16 2012
+Bill To: Ship To: Ship Mode: Second Class
+Sean O'Donnell Monterrey, Nuevo
+León, Mexico Balance Due: $2,123.84
+
+Item Quantity Rate Amount
+
+Hon Round Table, Adjustable Height 3 $828.96 $2,486.88
+Tables, Furniture, FUR-TA-4689
+
+Subtotal: $2,486.88
+Discount (20%): $497.38
+Shipping: $134.34
+Total: $2,123.84
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-SO2033582-41076

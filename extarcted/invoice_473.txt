@@ -1,0 +1,26 @@
+SuperStore INVOICE
+# 18517
+
+Date: Feb 17 2013
+Bill To: Ship To: Ship Mode: Standard Class
+Frank Olsen Nice, Provence-
+Alpes-Côte d'Azur, Balance Due: $5,888.94
+France
+
+Item Quantity Rate Amount
+
+Belkin Numeric Keypad, Bluetooth 10 $579.60 $5,796.00
+Accessories, Technology, TEC-AC-3396
+
+Subtotal:
+Shipping:
+Total:
+$5,796.00
+$92.94
+$5,888.94
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-FO1430545-41322

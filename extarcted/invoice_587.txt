@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 2371
+
+Bill To:
+Juliana Krohn
+Ship To:
+Irapuato, Guanajuato,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+Dec 26 2012
+Standard Class
+$7,747.31
+
+Item Quantity Rate Amount
+
+Bevis Computer Table, Fully Assembled 6 $1,587.17 $9,523.01
+Tables, Furniture, FUR-TA-3418
+
+Subtotal: $9,523.01
+Discount (20%): $1,904.60
+Shipping: $128.90
+Total: $7,747.31
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-JK1609082-41269

@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 29142
+
+Bill To:
+Erica Hackney
+Ship To:
+Manila, National
+Capital, Philippines
+Date:
+Ship Mode:
+Balance Due:
+Sep 04 2012
+Standard Class
+$2,247.14
+
+Item Quantity Rate Amount
+
+Ikea 3-Shelf Cabinet, Traditional 6 $555.52 $3,333.10
+Bookcases, Furniture, FUR-BO-4847
+
+Subtotal: $3,333.10
+Discount (35%): $1,166.59
+Shipping: $80.63
+Total: $2,247.14
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-EH13990102-41156

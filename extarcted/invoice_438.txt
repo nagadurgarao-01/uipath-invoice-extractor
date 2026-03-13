@@ -1,0 +1,22 @@
+SuperStore INVOICE
+# 48222
+
+Date: Jan 10 2012
+Bill To: Ship To: Ship Mode: Same Day
+Elpida Rittenbach Budapest, Budapest,
+Hungary Balance Due: $922.07
+
+Item Quantity Rate Amount
+
+SanDisk Message Books, Recycled 6 $142.38 $854.28
+Paper, Office Supplies, OFF-PA-5879
+
+Subtotal: $854.28
+Shipping: $67.79
+Total: $922.07
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : HU-2012-ER385557-40918

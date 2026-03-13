@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 6646
+
+Bill To:
+Mark Cousins
+Ship To:
+Lima, Lima (city),
+Peru
+Date:
+Ship Mode:
+Balance Due:
+Mar 20 2012
+First Class
+$878.89
+
+Item Quantity Rate Amount
+
+SAFCO Rocking Chair, Red 5 $269.82 $1,349.10
+Chairs, Furniture, FUR-CH-5795
+
+Subtotal: $1,349.10
+Discount (40%): $539.64
+Shipping: $69.43
+Total: $878.89
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-MC17425101-40988

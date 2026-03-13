@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 30199
+
+Date: Oct 27 2012
+Bill To: Ship To: Ship Mode: Same Day
+Raymond Messe Naihati, West Bengal,
+India Balance Due: $12,078.27
+
+Item Quantity Rate Amount
+
+Novimex Executive Leather Armchair, Red 5 $2,301.00 $11,505.00
+Chairs, Furniture, FUR-CH-5380
+
+Subtotal:
+Shipping:
+Total:
+$11,505.00
+$573.27
+$12,078.27
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-RM1937558-41209

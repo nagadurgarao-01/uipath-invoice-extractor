@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 25871
+
+Date: May 23 2012
+Bill To: Ship To: Ship Mode: Second Class
+Rose O'Brian Gaoyou, Jiangsu,
+China Balance Due: $4,138.01
+
+Item Quantity Rate Amount
+
+Bevis Round Table, Rectangular 4 $1,444.13 $5,776.51
+Tables, Furniture, FUR-TA-3431
+
+Subtotal: $5,776.51
+Discount (30%): $1,732.95
+Shipping: $94.45
+Total: $4,138.01
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-RO1978027-41052

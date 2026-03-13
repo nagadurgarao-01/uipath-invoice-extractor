@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 20666
+
+Bill To:
+Frank Merwin
+Ship To:
+Melbourne, Victoria,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Sep 22 2012
+Same Day
+$1,128.08
+
+Item Quantity Rate Amount
+
+StarTech Inkjet, Wireless 2 $543.19 $1,086.37
+Machines, Technology, TEC-MA-6142
+
+Subtotal: $1,086.37
+Discount (10%): $108.64
+Shipping: $150.35
+Total: $1,128.08
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-FM142907-41174

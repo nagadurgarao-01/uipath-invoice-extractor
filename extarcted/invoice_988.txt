@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 26186
+
+Bill To:
+Trudy Brown
+Ship To:
+Yangon, Yangon,
+Myanmar (Burma)
+Date:
+Ship Mode:
+Balance Due:
+Sep 25 2012
+Standard Class
+$448.71
+
+Item Quantity Rate Amount
+
+KitchenAid Refrigerator, Black 1 $437.72 $437.72
+Appliances, Office Supplies, OFF-AP-4960
+
+Subtotal: $437.72
+Discount (17%): $74.41
+Shipping: $85.40
+Total: $448.71
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-TB2162588-41177

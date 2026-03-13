@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 23981
+
+Date: Feb 14 2013
+Bill To: Ship To: Ship Mode: First Class
+Nathan Gelder Chennai, Tamil Nadu,
+India Balance Due: $1,071.25
+
+Item Quantity Rate Amount
+
+SAFCO Chairmat, Set of Two 4 $248.28 $993.12
+Chairs, Furniture, FUR-CH-5759
+
+Subtotal:
+Shipping:
+Total:
+$993.12
+$78.13
+$1,071.25
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-NG1843058-41319

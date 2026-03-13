@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 10404
+
+Date: Oct 16 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Greg Tran Barcelona, Catalonia,
+Spain Balance Due: $7,678.17
+
+Item Quantity Rate Amount
+
+Hon Executive Leather Armchair, Adjustable 5 $1,838.52 $9,192.60
+Chairs, Furniture, FUR-CH-4654
+
+Subtotal: $9,192.60
+Discount (20%): $1,838.52
+Shipping: $324.09
+Total: $7,678.17
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-GT14710120-41198

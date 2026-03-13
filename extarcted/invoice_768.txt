@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 12012
+
+Date: Feb 08 2013
+Bill To: Ship To: Ship Mode: Standard Class
+Paul Prost Castres, Languedoc-
+Roussillon-Midi- Balance Due: $1,799.91
+Pyrénées, France
+
+Item Quantity Rate Amount
+
+Canon Copy Machine, Digital 3 $667.54 $2,002.62
+Copiers, Technology, TEC-CO-3679
+
+Subtotal: $2,002.62
+Discount (15%): $300.39
+Shipping: $97.68
+Total: $1,799.91
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-PP1895545-41313

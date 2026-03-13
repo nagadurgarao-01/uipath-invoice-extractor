@@ -1,0 +1,22 @@
+SuperStore INVOICE
+# 18306
+
+Date: Mar 20 2012
+Bill To: Ship To: Ship Mode: Second Class
+Darrin Martin Cagliari, Sardinia,
+Italy Balance Due: $645.27
+
+Item Quantity Rate Amount
+
+Dania 3-Shelf Cabinet, Mobile 2 $287.94 $575.88
+Bookcases, Furniture, FUR-BO-3886
+
+Subtotal: $575.88
+Shipping: $69.39
+Total: $645.27
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-DM1301564-40988

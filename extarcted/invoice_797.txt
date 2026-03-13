@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 11001
+
+Date: Mar 02 2013
+Bill To: Ship To: Ship Mode: First Class
+Ralph Arnett Puertollano, Castile-
+La Mancha, Spain Balance Due: $2,268.74
+
+Item Quantity Rate Amount
+
+StarTech Inkjet, Wireless 3 $815.10 $2,445.31
+Machines, Technology, TEC-MA-6142
+
+Subtotal: $2,445.31
+Discount (10%): $244.53
+Shipping: $67.96
+Total: $2,268.74
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-RA19285120-41335

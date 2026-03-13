@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 50661
+
+Bill To:
+Hallie Redmond
+Ship To:
+Kinshasa, Kinshasa,
+Democratic Republic
+of the Congo
+Date:
+Ship Mode:
+Balance Due:
+Sep 11 2012
+Standard Class
+$5,106.51
+
+Item Quantity Rate Amount
+
+Okidata Inkjet, Durable 4 $1,250.04 $5,000.16
+Machines, Technology, TEC-MA-5501
+
+Subtotal:
+Shipping:
+Total:
+$5,000.16
+$106.35
+$5,106.51
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CG-2012-HR477033-41163

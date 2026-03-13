@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 22472
+
+Bill To:
+Duane Huffman
+Ship To:
+Gorakhpur, Uttar
+Pradesh, India
+Date:
+Ship Mode:
+Balance Due:
+Nov 20 2012
+Standard Class
+$6,011.16
+
+Item Quantity Rate Amount
+
+Cisco Smart Phone, Full Size 3 $1,954.17 $5,862.51
+Phones, Technology, TEC-PH-3806
+
+Subtotal:
+Shipping:
+Total:
+$5,862.51
+$148.65
+$6,011.16
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DH1367558-41233

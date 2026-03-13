@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 23545
+
+Bill To:
+Steve Chapman
+Ship To:
+Jakarta, Jakarta,
+Indonesia
+Date:
+Ship Mode:
+Balance Due:
+Dec 05 2012
+Standard Class
+$6,361.29
+
+Item Quantity Rate Amount
+
+Hoover Stove, Black 4 $1,885.43 $7,541.71
+Appliances, Office Supplies, OFF-AP-4742
+
+Subtotal: $7,541.71
+Discount (17%): $1,282.09
+Shipping: $101.67
+Total: $6,361.29
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SC2069559-41248

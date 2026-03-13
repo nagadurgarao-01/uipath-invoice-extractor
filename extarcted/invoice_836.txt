@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 28018
+
+Date: Jan 22 2013
+Bill To: Ship To: Ship Mode: Second Class
+Rose O'Brian Kollam, Kerala, India
+Balance Due: $2,815.42
+
+Item Quantity Rate Amount
+
+Panasonic Card Printer, Red 4 $683.88 $2,735.52
+Machines, Technology, TEC-MA-5543
+
+Subtotal:
+Shipping:
+Total:
+$2,735.52
+$79.90
+$2,815.42
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-RO1978058-41296

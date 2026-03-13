@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 32438
+
+Bill To:
+Arthur Prichep
+Ship To:
+90045, Los Angeles,
+California, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Sep 28 2012
+Standard Class
+$423.89
+
+Item Quantity Rate Amount
+
+Luxo Professional Combination Clamp-On Lamps 2 $204.60 $409.20
+Furnishings, Furniture, FUR-FU-5160
+
+Subtotal: $409.20
+Shipping: $14.69
+Total: $423.89
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AP10915140-41180

@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 39757
+
+Bill To:
+Annie Thurman
+Ship To:
+6010, Bristol,
+Connecticut, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Aug 29 2012
+Standard Class
+$128.51
+
+Item Quantity Rate Amount
+
+Wilson Jones Standard D-Ring Binders 5 $25.30 $126.50
+Binders, Office Supplies, OFF-BI-6410
+
+Subtotal: $126.50
+Shipping: $2.01
+Total: $128.51
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AT10735140-41150

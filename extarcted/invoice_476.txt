@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 23089
+
+Bill To:
+Fred McMath
+Ship To:
+Xinshi, Hubei, China
+Date:
+Ship Mode:
+Balance Due:
+Feb 25 2012
+Standard Class
+$13,916.40
+
+Item Quantity Rate Amount
+
+Samsung Audio Dock, Cordless 9 $1,527.12 $13,744.08
+Phones, Technology, TEC-PH-5812
+
+Subtotal:
+Shipping:
+Total:
+$13,744.08
+$172.32
+$13,916.40
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-FM1438027-40964

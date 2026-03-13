@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 42964
+
+Date: Mar 02 2012
+Bill To: Ship To: Ship Mode: Second Class
+Scot Coram Elbasan, Elbasan,
+Albania Balance Due: $16,492.73
+
+Item Quantity Rate Amount
+
+StarTech Card Printer, White 10 $1,619.10 $16,191.00
+Machines, Technology, TEC-MA-6138
+
+Subtotal:
+Shipping:
+Total:
+$16,191.00
+$301.73
+$16,492.73
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : AL-2012-SC102302-40970

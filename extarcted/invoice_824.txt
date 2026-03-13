@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 15190
+
+Date: Nov 02 2012
+Bill To: Ship To: Ship Mode: Second Class
+Rob Dowd Murcia, Murcia, Spain
+Balance Due: $4,977.84
+
+Item Quantity Rate Amount
+
+Breville Microwave, Red 4 $1,206.84 $4,827.36
+Appliances, Office Supplies, OFF-AP-3571
+
+Subtotal:
+Shipping:
+Total:
+$4,827.36
+$150.48
+$4,977.84
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-RD19585120-41215

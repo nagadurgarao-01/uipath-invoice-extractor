@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 8861
+
+Date: Dec 06 2012
+Bill To: Ship To: Ship Mode: Second Class
+Michael Dominguez Panama City,
+Panama, Panama Balance Due: $2,294.64
+
+Item Quantity Rate Amount
+
+Dania Library with Doors, Metal 5 $723.72 $3,618.60
+Bookcases, Furniture, FUR-BO-3901
+
+Subtotal: $3,618.60
+Discount (40%): $1,447.44
+Shipping: $123.48
+Total: $2,294.64
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-MD1786098-41249

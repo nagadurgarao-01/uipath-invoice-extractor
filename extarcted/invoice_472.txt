@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 14079
+
+Date: Aug 20 2012
+Bill To: Ship To: Ship Mode: Same Day
+Frank Olsen Noisy-le-Grand, Ile-
+de-France, France Balance Due: $4,231.39
+
+Item Quantity Rate Amount
+
+Smead Lockers, Industrial 5 $895.05 $4,475.25
+Storage, Office Supplies, OFF-ST-6047
+
+Subtotal: $4,475.25
+Discount (10%): $447.53
+Shipping: $203.67
+Total: $4,231.39
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-FO1430545-41141

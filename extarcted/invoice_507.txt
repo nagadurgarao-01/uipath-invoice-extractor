@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 11633
+
+Bill To:
+Heather Kirkland
+Ship To:
+Drancy, Ile-de-
+France, France
+Date:
+Ship Mode:
+Balance Due:
+Nov 03 2012
+Second Class
+$5,825.40
+
+Item Quantity Rate Amount
+
+Konica Receipt Printer, White 8 $820.49 $6,563.90
+Machines, Technology, TEC-MA-5020
+
+Subtotal: $6,563.90
+Discount (15%): $984.59
+Shipping: $246.09
+Total: $5,825.40
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-HK1489045-41216

@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 7612
+
+Bill To:
+Karl Braun
+Ship To:
+Villa Nueva,
+Guatemala,
+Guatemala
+Date:
+Ship Mode:
+Balance Due:
+Oct 02 2012
+First Class
+$6,315.35
+
+Item Quantity Rate Amount
+
+Canon Copy Machine, High-Speed 6 $1,039.28 $6,235.66
+Copiers, Technology, TEC-CO-3680
+
+Subtotal: $6,235.66
+Discount (0.2%): $12.47
+Shipping: $92.16
+Total: $6,315.35
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-KB1631551-41184

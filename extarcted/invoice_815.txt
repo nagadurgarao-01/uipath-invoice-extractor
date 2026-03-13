@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 219
+
+Date: Dec 27 2012
+Bill To: Ship To: Ship Mode: Second Class
+Rick Reed Santo Domingo,
+Santo Domingo, Balance Due: $3,547.86
+Dominican Republic
+
+Item Quantity Rate Amount
+
+Apple Speaker Phone, Cordless 8 $538.24 $4,305.92
+Phones, Technology, TEC-PH-3150
+
+Subtotal: $4,305.92
+Discount (20%): $861.18
+Shipping: $103.12
+Total: $3,547.86
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-RR1952536-41270

@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 26904
+
+Date: May 26 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Rick Wilson Sydney, New South
+Wales, Australia Balance Due: $8,014.03
+
+Item Quantity Rate Amount
+
+Samsung Office Telephone, Cordless 12 $735.16 $8,821.87
+Phones, Technology, TEC-PH-5829
+
+Subtotal: $8,821.87
+Discount (10%): $882.19
+Shipping: $74.35
+Total: $8,014.03
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-RW195407-41055

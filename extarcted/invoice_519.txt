@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 18295
+
+Date: Aug 25 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Jack Lebron Villeurbanne,
+Auvergne-Rhône- Balance Due: $13,513.16
+Alpes, France
+
+Item Quantity Rate Amount
+
+Novimex Executive Leather Armchair, Black 6 $2,472.93 $14,837.58
+Chairs, Furniture, FUR-CH-5379
+
+Subtotal: $14,837.58
+Discount (10%): $1,483.76
+Shipping: $159.34
+Total: $13,513.16
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-JL1513045-41146

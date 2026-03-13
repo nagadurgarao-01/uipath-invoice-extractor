@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 17062
+
+Bill To:
+Benjamin Venier
+Ship To:
+London, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Jun 01 2012
+Standard Class
+$7,538.23
+
+Item Quantity Rate Amount
+
+KitchenAid Stove, Red 4 $2,052.54 $8,210.16
+Appliances, Office Supplies, OFF-AP-4965
+
+Subtotal: $8,210.16
+Discount (10%): $821.02
+Shipping: $149.09
+Total: $7,538.23
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-BV11245139-41061

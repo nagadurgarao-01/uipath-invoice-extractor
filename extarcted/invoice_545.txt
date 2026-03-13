@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 21672
+
+Bill To:
+Jessica Myrick
+Ship To:
+Saga, Saga, Japan
+Date:
+Ship Mode:
+Balance Due:
+Jun 09 2012
+Standard Class
+$5,464.37
+
+Item Quantity Rate Amount
+
+Okidata Phone, Red 8 $672.00 $5,376.00
+Machines, Technology, TEC-MA-5507
+
+Subtotal:
+Shipping:
+Total:
+$5,376.00
+$88.37
+$5,464.37
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JM1553566-41069

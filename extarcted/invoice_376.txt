@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 28264
+
+Date: Apr 18 2012
+Bill To: Ship To: Ship Mode: First Class
+Dave Brooks Sydney, New South
+Wales, Australia Balance Due: $7,201.29
+
+Item Quantity Rate Amount
+
+Deflect-O Frame, Erganomic 9 $880.15 $7,921.31
+Furnishings, Furniture, FUR-FU-3943
+
+Subtotal: $7,921.31
+Discount (10%): $792.13
+Shipping: $72.11
+Total: $7,201.29
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DB130607-41017

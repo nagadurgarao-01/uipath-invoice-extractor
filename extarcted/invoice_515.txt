@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 41965
+
+Bill To:
+Ionia McGrath
+Ship To:
+Loubomo, Niari,
+Republic of the
+Congo
+Date:
+Ship Mode:
+Balance Due:
+Nov 11 2012
+Standard Class
+$6,887.27
+
+Item Quantity Rate Amount
+
+Bush Classic Bookcase, Mobile 4 $1,660.80 $6,643.20
+Bookcases, Furniture, FUR-BO-3625
+
+Subtotal:
+Shipping:
+Total:
+$6,643.20
+$244.07
+$6,887.27
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CF-2012-IM5055106-41224

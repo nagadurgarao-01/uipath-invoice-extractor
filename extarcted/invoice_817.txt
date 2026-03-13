@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 22482
+
+Date: Sep 10 2012
+Bill To: Ship To: Ship Mode: Second Class
+Rick Reed Shanghai, Shanghai,
+China Balance Due: $1,425.19
+
+Item Quantity Rate Amount
+
+Hewlett Ink, Laser 3 $446.04 $1,338.12
+Copiers, Technology, TEC-CO-4582
+
+Subtotal:
+Shipping:
+Total:
+$1,338.12
+$87.07
+$1,425.19
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-RR1952527-41162

@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 15577
+
+Bill To:
+Xylona Preis
+Ship To:
+Copenhagen,
+Hovedstaden,
+Denmark
+Date:
+Ship Mode:
+Balance Due:
+Dec 04 2012
+Standard Class
+$1,717.28
+
+Item Quantity Rate Amount
+
+StarTech Printer, Durable 5 $640.73 $3,203.63
+Machines, Technology, TEC-MA-6147
+
+Subtotal: $3,203.63
+Discount (50%): $1,601.82
+Shipping: $115.47
+Total: $1,717.28
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-XP2186534-41247

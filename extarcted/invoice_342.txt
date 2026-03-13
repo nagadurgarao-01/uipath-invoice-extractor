@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 23213
+
+Date: Jul 29 2012
+Bill To: Ship To: Ship Mode: Second Class
+Corey Roper Seoul, Seoul, South
+Korea Balance Due: $1,945.35
+
+Item Quantity Rate Amount
+
+Fellowes Lockers, Wire Frame 6 $619.20 $3,715.20
+Storage, Office Supplies, OFF-ST-4269
+
+Subtotal: $3,715.20
+Discount (50%): $1,857.60
+Shipping: $87.75
+Total: $1,945.35
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-CR12625118-41119

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 46524
+
+Date: Dec 23 2012
+Bill To: Ship To: Ship Mode: Second Class
+Jennifer Ferguson Casablanca, Grand
+Casablanca, Morocco Balance Due: $17,531.14
+
+Item Quantity Rate Amount
+
+Barricks Computer Table, with Bottom Storage 6 $2,880.18 $17,281.08
+Tables, Furniture, FUR-TA-3342
+
+Subtotal:
+Shipping:
+Total:
+$17,281.08
+$250.06
+$17,531.14
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MO-2012-JF541586-41266

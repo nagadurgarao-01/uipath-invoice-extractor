@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 46321
+
+Bill To:
+Roger Demir
+Ship To:
+Aswan, Aswan, Egypt
+Date:
+Ship Mode:
+Balance Due:
+Jan 13 2012
+Standard Class
+$3,251.32
+
+Item Quantity Rate Amount
+
+Smead Lockers, Blue 4 $793.68 $3,174.72
+Storage, Office Supplies, OFF-ST-6046
+
+Subtotal:
+Shipping:
+Total:
+$3,174.72
+$76.60
+$3,251.32
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : EG-2012-RD972038-40921

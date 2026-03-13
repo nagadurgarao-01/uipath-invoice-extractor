@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 8440
+
+Date: Jun 16 2012
+Bill To: Ship To: Ship Mode: Second Class
+Sean O'Donnell Monterrey, Nuevo
+León, Mexico Balance Due: $925.49
+
+Item Quantity Rate Amount
+
+Canon Fax Machine, High-Speed 2 $421.28 $842.55
+Copiers, Technology, TEC-CO-3688
+
+Subtotal: $842.55
+Discount (0.2%): $1.69
+Shipping: $84.63
+Total: $925.49
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-SO2033582-41076

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 18864
+
+Bill To:
+Troy Blackwell
+Ship To:
+Vienna, Vienna,
+Austria
+Date:
+Ship Mode:
+Balance Due:
+Nov 21 2012
+Standard Class
+$1,356.49
+
+Item Quantity Rate Amount
+
+Rogers File Cart, Single Width 3 $426.24 $1,278.72
+Storage, Office Supplies, OFF-ST-5693
+
+Subtotal:
+Shipping:
+Total:
+$1,278.72
+$77.77
+$1,356.49
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-TB215958-41234

@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 23815
+
+Bill To:
+Paul MacIntyre
+Ship To:
+Tasikmalaya, Jawa
+Barat, Indonesia
+Date:
+Ship Mode:
+Balance Due:
+Jan 10 2013
+Standard Class
+$34,317.56
+
+Item Quantity Rate Amount
+
+Safco Library with Doors, Pine 10 $3,637.60 $36,376.02
+Bookcases, Furniture, FUR-BO-5787
+
+Subtotal: $36,376.02
+Discount (7%): $2,546.32
+Shipping: $487.86
+Total: $34,317.56
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-PM1894059-41284

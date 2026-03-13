@@ -1,0 +1,22 @@
+SuperStore INVOICE
+# 23832
+
+Date: Nov 21 2012
+Bill To: Ship To: Ship Mode: Same Day
+Joni Wasserman Kollam, Kerala, India
+Balance Due: $752.18
+
+Item Quantity Rate Amount
+
+Sauder 3-Shelf Cabinet, Metal 2 $332.28 $664.56
+Bookcases, Furniture, FUR-BO-5940
+
+Subtotal: $664.56
+Shipping: $87.62
+Total: $752.18
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JW1595558-41234

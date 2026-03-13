@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 2489
+
+Bill To:
+Cyma Kinney
+Ship To:
+Guasave, Sinaloa,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+Sep 13 2012
+Same Day
+$5,089.84
+
+Item Quantity Rate Amount
+
+HP Fax Machine, High-Speed 5 $991.81 $4,959.06
+Copiers, Technology, TEC-CO-4775
+
+Subtotal: $4,959.06
+Discount (0.2%): $9.92
+Shipping: $140.70
+Total: $5,089.84
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-CK1276082-41165

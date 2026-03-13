@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 24115
+
+Date: Nov 03 2012
+Bill To: Ship To: Ship Mode: Second Class
+Joy Daniels Manila, National
+Capital, Philippines Balance Due: $2,517.08
+
+Item Quantity Rate Amount
+
+Lesro Wood Table, Rectangular 5 $1,046.25 $5,231.25
+Tables, Furniture, FUR-TA-5073
+
+Subtotal: $5,231.25
+Discount (55%): $2,877.19
+Shipping: $163.02
+Total: $2,517.08
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-JD16015102-41216

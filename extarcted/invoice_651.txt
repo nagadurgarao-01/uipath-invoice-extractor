@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 2080
+
+Bill To:
+Maribeth Dona
+Ship To:
+Medellín, Antioquia,
+Colombia
+Date:
+Ship Mode:
+Balance Due:
+Nov 09 2012
+Second Class
+$28,949.11
+
+Item Quantity Rate Amount
+
+KitchenAid Refrigerator, Silver 9 $3,172.14 $28,549.26
+Appliances, Office Supplies, OFF-AP-4962
+
+Subtotal:
+Shipping:
+Total:
+$28,549.26
+$399.85
+$28,949.11
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-MD1735028-41222

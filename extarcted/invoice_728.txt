@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 24566
+
+Bill To:
+Nathan Gelder
+Ship To:
+Shanghai, Shanghai,
+China
+Date:
+Ship Mode:
+Balance Due:
+Dec 08 2012
+Standard Class
+$10,784.39
+
+Item Quantity Rate Amount
+
+Sharp Fax Machine, Laser 6 $1,773.90 $10,643.40
+Copiers, Technology, TEC-CO-6000
+
+Subtotal:
+Shipping:
+Total:
+$10,643.40
+$140.99
+$10,784.39
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-NG1843027-41251

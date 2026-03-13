@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 43420
+
+Date: Aug 29 2012
+Bill To: Ship To: Ship Mode: Second Class
+Dan Lawera Kassala, Kassala,
+Sudan Balance Due: $3,258.00
+
+Item Quantity Rate Amount
+
+Eaton Cards & Envelopes, 8.5 x 11 8 $394.56 $3,156.48
+Paper, Office Supplies, OFF-PA-3986
+
+Subtotal:
+Shipping:
+Total:
+$3,156.48
+$101.52
+$3,258.00
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SU-2012-DL2865122-41150

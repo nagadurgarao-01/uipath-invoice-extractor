@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 13187
+
+Bill To:
+Cynthia Voltz
+Ship To:
+Ludwigshafen am
+Rhein, Rhineland-
+Palatinate, Germany
+Date:
+Ship Mode:
+Balance Due:
+Jun 21 2012
+Standard Class
+$1,995.60
+
+Item Quantity Rate Amount
+
+Sauder Corner Shelving, Pine 4 $535.14 $2,140.56
+Bookcases, Furniture, FUR-BO-5954
+
+Subtotal: $2,140.56
+Discount (10%): $214.06
+Shipping: $69.10
+Total: $1,995.60
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-CV1280548-41081

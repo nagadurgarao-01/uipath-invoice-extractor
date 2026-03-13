@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 28863
+
+Bill To:
+Michelle Ellison
+Ship To:
+Yantai, Shandong,
+China
+Date:
+Ship Mode:
+Balance Due:
+Feb 17 2013
+Standard Class
+$1,938.06
+
+Item Quantity Rate Amount
+
+Office Star Executive Leather Armchair, Adjustable 2 $930.00 $1,860.00
+Chairs, Furniture, FUR-CH-5441
+
+Subtotal:
+Shipping:
+Total:
+$1,860.00
+$78.06
+$1,938.06
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-ME1801027-41322

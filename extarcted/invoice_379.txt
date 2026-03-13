@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 21286
+
+Bill To:
+Dave Poirier
+Ship To:
+Gold Coast,
+Queensland,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Nov 02 2012
+Second Class
+$12,060.98
+
+Item Quantity Rate Amount
+
+Breville Stove, Red 5 $2,526.93 $12,634.65
+Appliances, Office Supplies, OFF-AP-3579
+
+Subtotal: $12,634.65
+Discount (10%): $1,263.47
+Shipping: $689.80
+Total: $12,060.98
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DP131057-41215

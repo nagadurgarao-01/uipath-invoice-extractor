@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 15492
+
+Bill To:
+Maria Etezadi
+Ship To:
+Pulheim, North
+Rhine-Westphalia,
+Germany
+Date:
+Ship Mode:
+Balance Due:
+Nov 09 2012
+Standard Class
+$2,783.58
+
+Item Quantity Rate Amount
+
+Tenex File Cart, Single Width 5 $603.72 $3,018.60
+Storage, Office Supplies, OFF-ST-6248
+
+Subtotal: $3,018.60
+Discount (10%): $301.86
+Shipping: $66.84
+Total: $2,783.58
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-ME1732048-41222

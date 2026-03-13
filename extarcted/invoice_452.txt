@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 27069
+
+Bill To:
+Erica Hackney
+Ship To:
+Pune, Maharashtra,
+India
+Date:
+Ship Mode:
+Balance Due:
+Oct 05 2012
+Standard Class
+$2,759.90
+
+Item Quantity Rate Amount
+
+Apple Audio Dock, VoIP 4 $667.92 $2,671.68
+Phones, Technology, TEC-PH-3129
+
+Subtotal:
+Shipping:
+Total:
+$2,671.68
+$88.22
+$2,759.90
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-EH1399058-41187

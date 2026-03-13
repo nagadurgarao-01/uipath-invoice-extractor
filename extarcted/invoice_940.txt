@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 21104
+
+Date: Jan 13 2013
+Bill To: Ship To: Ship Mode: Second Class
+Thea Hendricks Kuching, Sarawak,
+Malaysia Balance Due: $2,845.85
+
+Item Quantity Rate Amount
+
+Motorola Audio Dock, VoIP 4 $693.84 $2,775.36
+Phones, Technology, TEC-PH-5248
+
+Subtotal:
+Shipping:
+Total:
+$2,775.36
+$70.49
+$2,845.85
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-TH2110078-41287

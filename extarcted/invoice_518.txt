@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 2365
+
+Date: Oct 14 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Jack Garza Mexico City, Distrito
+Federal, Mexico Balance Due: $7,254.26
+
+Item Quantity Rate Amount
+
+HP Fax Machine, High-Speed 6 $1,190.17 $7,141.05
+Copiers, Technology, TEC-CO-4775
+
+Subtotal: $7,141.05
+Discount (0.2%): $14.28
+Shipping: $127.49
+Total: $7,254.26
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-JG1511582-41196

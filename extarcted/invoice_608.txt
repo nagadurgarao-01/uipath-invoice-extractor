@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 29114
+
+Date: Aug 14 2012
+Bill To: Ship To: Ship Mode: First Class
+Kristen Hastings Perth, Western
+Australia, Australia Balance Due: $1,361.07
+
+Item Quantity Rate Amount
+
+SAFCO Swivel Stool, Red 3 $453.44 $1,360.31
+Chairs, Furniture, FUR-CH-5807
+
+Subtotal: $1,360.31
+Discount (10%): $136.03
+Shipping: $136.79
+Total: $1,361.07
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-KH166907-41135

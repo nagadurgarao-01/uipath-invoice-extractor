@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 38320
+
+Bill To:
+Arthur Prichep
+Ship To:
+80219, Denver,
+Colorado, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Aug 22 2012
+Standard Class
+$152.25
+
+Item Quantity Rate Amount
+
+Xerox 1931 6 $31.10 $186.62
+Paper, Office Supplies, OFF-PA-6485
+
+Subtotal: $186.62
+Discount (20%): $37.32
+Shipping: $2.95
+Total: $152.25
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AP10915140-41143

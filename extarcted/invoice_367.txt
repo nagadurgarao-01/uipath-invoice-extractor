@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 6459
+
+Bill To:
+Darren Koutras
+Ship To:
+Mejicanos, San
+Salvador, El Salvador
+Date:
+Ship Mode:
+Balance Due:
+Mar 06 2013
+Standard Class
+$9,758.79
+
+Item Quantity Rate Amount
+
+KitchenAid Stove, Silver 5 $1,903.00 $9,515.00
+Appliances, Office Supplies, OFF-AP-4966
+
+Subtotal:
+Shipping:
+Total:
+$9,515.00
+$243.79
+$9,758.79
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2013-DK1298539-41339

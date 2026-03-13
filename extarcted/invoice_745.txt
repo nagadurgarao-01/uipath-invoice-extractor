@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 14070
+
+Bill To:
+Odella Nelson
+Ship To:
+Muret, Languedoc-
+Roussillon-Midi-
+Pyrénées, France
+Date:
+Ship Mode:
+Balance Due:
+Feb 16 2012
+Second Class
+$45,492.86
+
+Item Quantity Rate Amount
+
+SAFCO Executive Leather Armchair, Black 11 $4,544.10 $49,985.10
+Chairs, Furniture, FUR-CH-5774
+
+Subtotal: $49,985.10
+Discount (10%): $4,998.51
+Shipping: $506.27
+Total: $45,492.86
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-ON1871545-40955

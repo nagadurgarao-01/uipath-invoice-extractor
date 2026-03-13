@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 1804
+
+Date: Dec 13 2012
+Bill To: Ship To: Ship Mode: Same Day
+Darren Koutras Tijuana, Baja
+California, Mexico Balance Due: $2,851.86
+
+Item Quantity Rate Amount
+
+Sauder Library with Doors, Metal 4 $825.79 $3,303.17
+Bookcases, Furniture, FUR-BO-5966
+
+Subtotal: $3,303.17
+Discount (20%): $660.63
+Shipping: $209.32
+Total: $2,851.86
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-DK1298582-41256

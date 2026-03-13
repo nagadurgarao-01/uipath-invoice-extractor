@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 24600
+
+Bill To:
+Frank Merwin
+Ship To:
+Qingdao, Shandong,
+China
+Date:
+Ship Mode:
+Balance Due:
+Oct 07 2012
+Standard Class
+$9,853.36
+
+Item Quantity Rate Amount
+
+Konica Receipt Printer, White 9 $1,085.94 $9,773.46
+Machines, Technology, TEC-MA-5020
+
+Subtotal:
+Shipping:
+Total:
+$9,773.46
+$79.90
+$9,853.36
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-FM1429027-41189

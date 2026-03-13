@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 45797
+
+Date: Dec 26 2012
+Bill To: Ship To: Ship Mode: Second Class
+Magdelene Morse Jizan, Jizan, Saudi
+Arabia Balance Due: $8,650.83
+
+Item Quantity Rate Amount
+
+Motorola Speaker Phone, Cordless 8 $1,061.04 $8,488.32
+Phones, Technology, TEC-PH-5270
+
+Subtotal:
+Shipping:
+Total:
+$8,488.32
+$162.51
+$8,650.83
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SA-2012-MM7260110-41269

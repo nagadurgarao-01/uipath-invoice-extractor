@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 24509
+
+Date: Mar 20 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Denny Joy Ho Chi Minh City, Ho
+Chí Minh City, Balance Due: $17,419.83
+Vietnam
+
+Item Quantity Rate Amount
+
+KitchenAid Microwave, Black 9 $2,313.83 $20,824.49
+Appliances, Office Supplies, OFF-AP-4956
+
+Subtotal: $20,824.49
+Discount (17%): $3,540.16
+Shipping: $135.50
+Total: $17,419.83
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DJ13420144-40988

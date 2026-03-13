@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 20409
+
+Date: Jan 26 2012
+Bill To: Ship To: Ship Mode: First Class
+Heather Kirkland Depok, Jawa Barat,
+Indonesia Balance Due: $336.71
+
+Item Quantity Rate Amount
+
+Novimex Executive Leather Armchair, Black 1 $334.30 $334.30
+Chairs, Furniture, FUR-CH-5379
+
+Subtotal: $334.30
+Discount (27%): $90.26
+Shipping: $92.67
+Total: $336.71
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-HK1489059-40934

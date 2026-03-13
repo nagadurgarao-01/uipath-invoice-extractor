@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 26375
+
+Bill To:
+Stefania Perrino
+Ship To:
+Chittagong,
+Chittagong,
+Bangladesh
+Date:
+Ship Mode:
+Balance Due:
+Dec 19 2012
+Standard Class
+$11,533.20
+
+Item Quantity Rate Amount
+
+Novimex Executive Leather Armchair, Adjustable 5 $2,277.60 $11,388.00
+Chairs, Furniture, FUR-CH-5378
+
+Subtotal:
+Shipping:
+Total:
+$11,388.00
+$145.20
+$11,533.20
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SP2062011-41262

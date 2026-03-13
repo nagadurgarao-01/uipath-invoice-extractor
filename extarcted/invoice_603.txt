@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 20869
+
+Bill To:
+Ken Brennan
+Ship To:
+Lucknow, Uttar
+Pradesh, India
+Date:
+Ship Mode:
+Balance Due:
+Aug 15 2012
+Standard Class
+$29,817.26
+
+Item Quantity Rate Amount
+
+Bush Library with Doors, Metal 9 $3,274.02 $29,466.18
+Bookcases, Furniture, FUR-BO-3639
+
+Subtotal:
+Shipping:
+Total:
+$29,466.18
+$351.08
+$29,817.26
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-KB1660058-41136

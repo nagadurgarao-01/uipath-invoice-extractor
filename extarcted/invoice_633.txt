@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 2291
+
+Date: Apr 03 2012
+Bill To: Ship To: Ship Mode: Same Day
+Liz Preis Bogotá, Bogota,
+Colombia Balance Due: $3,230.87
+
+Item Quantity Rate Amount
+
+Hon Rocking Chair, Black 6 $512.76 $3,076.56
+Chairs, Furniture, FUR-CH-4682
+
+Subtotal:
+Shipping:
+Total:
+$3,076.56
+$154.31
+$3,230.87
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-LP1709528-41002

@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 17848
+
+Bill To:
+Corinna Mitchell
+Ship To:
+Laval, Pays de la
+Loire, France
+Date:
+Ship Mode:
+Balance Due:
+Nov 05 2012
+First Class
+$6,000.23
+
+Item Quantity Rate Amount
+
+Konica Inkjet, White 5 $1,320.01 $6,600.04
+Machines, Technology, TEC-MA-5007
+
+Subtotal: $6,600.04
+Discount (15%): $990.01
+Shipping: $390.20
+Total: $6,000.23
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-CM1265545-41218

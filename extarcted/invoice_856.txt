@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 29496
+
+Bill To:
+Sample Company A
+Ship To:
+Gold Coast,
+Queensland,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Dec 06 2012
+Standard Class
+$13,239.94
+
+Item Quantity Rate Amount
+
+Nokia Smart Phone, with Caller ID 5 $2,875.10 $14,375.48
+Phones, Technology, TEC-PH-5356
+
+Subtotal: $14,375.48
+Discount (10%): $1,437.55
+Shipping: $302.01
+Total: $13,239.94
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SC200507-41249

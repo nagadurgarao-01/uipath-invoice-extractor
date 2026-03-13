@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 10372
+
+Bill To:
+Sean O'Donnell
+Ship To:
+Vienna, Vienna,
+Austria
+Date:
+Ship Mode:
+Balance Due:
+May 17 2012
+Standard Class
+$6,438.40
+
+Item Quantity Rate Amount
+
+Office Star Swivel Stool, Adjustable 6 $1,058.58 $6,351.48
+Chairs, Furniture, FUR-CH-5454
+
+Subtotal:
+Shipping:
+Total:
+$6,351.48
+$86.92
+$6,438.40
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-SO203358-41046

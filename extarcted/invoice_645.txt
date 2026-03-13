@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 45798
+
+Date: Dec 26 2012
+Bill To: Ship To: Ship Mode: Second Class
+Magdelene Morse Jizan, Jizan, Saudi
+Arabia Balance Due: $5,108.58
+
+Item Quantity Rate Amount
+
+StarTech Inkjet, Wireless 4 $1,207.56 $4,830.24
+Machines, Technology, TEC-MA-6142
+
+Subtotal:
+Shipping:
+Total:
+$4,830.24
+$278.34
+$5,108.58
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SA-2012-MM7260110-41269

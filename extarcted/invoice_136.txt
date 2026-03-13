@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 51179
+
+Bill To:
+Ann Steele
+Ship To:
+Lagos, Lagos,
+Nigeria
+Date:
+Ship Mode:
+Balance Due:
+Jul 06 2012
+Second Class
+$946.86
+
+Item Quantity Rate Amount
+
+Hamilton Beach Stove, Silver 4 $651.71 $2,606.83
+Appliances, Office Supplies, OFF-AP-4507
+
+Subtotal: $2,606.83
+Discount (70%): $1,824.78
+Shipping: $164.81
+Total: $946.86
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : NI-2012-AS63095-41096

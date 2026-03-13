@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 42986
+
+Bill To:
+Meg O'Connel
+Ship To:
+Istanbul, Istanbul,
+Turkey
+Date:
+Ship Mode:
+Balance Due:
+Nov 22 2012
+Second Class
+$317.44
+
+Item Quantity Rate Amount
+
+Safco Library with Doors, Pine 2 $312.91 $625.82
+Bookcases, Furniture, FUR-BO-5787
+
+Subtotal: $625.82
+Discount (60%): $375.49
+Shipping: $67.11
+Total: $317.44
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : TU-2012-MO7800134-41235

@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 17476
+
+Bill To:
+Laura Armstrong
+Ship To:
+Le Havre, Normandy,
+France
+Date:
+Ship Mode:
+Balance Due:
+Dec 20 2012
+Standard Class
+$27,300.91
+
+Item Quantity Rate Amount
+
+Smead Lockers, Blue 13 $2,321.51 $30,179.68
+Storage, Office Supplies, OFF-ST-6046
+
+Subtotal: $30,179.68
+Discount (10%): $3,017.97
+Shipping: $139.20
+Total: $27,300.91
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-LA1678045-41263

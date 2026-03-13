@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 10338
+
+Bill To:
+Christina Anderson
+Ship To:
+Littlehampton,
+England, United
+Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Sep 26 2012
+Standard Class
+$9,616.19
+
+Item Quantity Rate Amount
+
+Brother Wireless Fax, Digital 5 $1,892.25 $9,461.25
+Copiers, Technology, TEC-CO-3609
+
+Subtotal:
+Shipping:
+Total:
+$9,461.25
+$154.94
+$9,616.19
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-CA12265139-41178

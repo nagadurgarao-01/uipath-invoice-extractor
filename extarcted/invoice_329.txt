@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 11911
+
+Bill To:
+Christy Brittain
+Ship To:
+Drancy, Ile-de-
+France, France
+Date:
+Ship Mode:
+Balance Due:
+Jul 03 2012
+Standard Class
+$5,146.03
+
+Item Quantity Rate Amount
+
+Eldon File Cart, Blue 7 $799.85 $5,598.94
+Storage, Office Supplies, OFF-ST-4055
+
+Subtotal: $5,598.94
+Discount (10%): $559.89
+Shipping: $106.98
+Total: $5,146.03
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-CB1241545-41093

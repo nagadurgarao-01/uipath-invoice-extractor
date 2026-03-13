@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 27591
+
+Bill To:
+Deirdre Greer
+Ship To:
+Changshu, Jiangsu,
+China
+Date:
+Ship Mode:
+Balance Due:
+Aug 12 2012
+Second Class
+$2,334.94
+
+Item Quantity Rate Amount
+
+Bevis Computer Table, Fully Assembled 3 $1,038.49 $3,115.48
+Tables, Furniture, FUR-TA-3418
+
+Subtotal: $3,115.48
+Discount (30%): $934.64
+Shipping: $154.10
+Total: $2,334.94
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DG1330027-41133

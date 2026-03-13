@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 46162
+
+Date: Nov 06 2012
+Bill To: Ship To: Ship Mode: Second Class
+Deanra Eno Shumen, Shumen,
+Bulgaria Balance Due: $2,668.23
+
+Item Quantity Rate Amount
+
+Apple Smart Phone, Cordless 2 $1,272.60 $2,545.20
+Phones, Technology, TEC-PH-3147
+
+Subtotal:
+Shipping:
+Total:
+$2,545.20
+$123.03
+$2,668.23
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : BU-2012-DE325519-41219

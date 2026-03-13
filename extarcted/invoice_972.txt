@@ -1,0 +1,26 @@
+SuperStore INVOICE
+# 18457
+
+Date: Mar 09 2012
+Bill To: Ship To: Ship Mode: Same Day
+Tonja Turnell Pforzheim, Baden-
+Württemberg, Balance Due: $1,650.25
+Germany
+
+Item Quantity Rate Amount
+
+Motorola Audio Dock, with Caller ID 3 $520.11 $1,560.33
+Phones, Technology, TEC-PH-5249
+
+Subtotal:
+Shipping:
+Total:
+$1,560.33
+$89.92
+$1,650.25
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-TT2146048-40977

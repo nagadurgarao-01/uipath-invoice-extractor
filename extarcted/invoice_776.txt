@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 49886
+
+Bill To:
+Paul Van Hugh
+Ship To:
+Yaounde, Centre,
+Cameroon
+Date:
+Ship Mode:
+Balance Due:
+Aug 28 2012
+Standard Class
+$19,813.86
+
+Item Quantity Rate Amount
+
+Epson Inkjet, Durable 8 $2,453.04 $19,624.32
+Machines, Technology, TEC-MA-4197
+
+Subtotal:
+Shipping:
+Total:
+$19,624.32
+$189.54
+$19,813.86
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CM-2012-PV898522-41149

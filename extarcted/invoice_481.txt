@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 22091
+
+Date: Mar 05 2013
+Bill To: Ship To: Ship Mode: Second Class
+George Bell Sydney, New South
+Wales, Australia Balance Due: $17,501.85
+
+Item Quantity Rate Amount
+
+Safco Classic Bookcase, Metal 7 $2,756.94 $19,298.60
+Bookcases, Furniture, FUR-BO-5760
+
+Subtotal: $19,298.60
+Discount (10%): $1,929.86
+Shipping: $133.11
+Total: $17,501.85
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-GB145307-41338

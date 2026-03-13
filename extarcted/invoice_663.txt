@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 24811
+
+Date: Nov 06 2012
+Bill To: Ship To: Ship Mode: First Class
+Maureen Gastineau Mumbai,
+Maharashtra, India Balance Due: $842.74
+
+Item Quantity Rate Amount
+
+Motorola Audio Dock, VoIP 4 $346.92 $1,387.68
+Phones, Technology, TEC-PH-5248
+
+Subtotal: $1,387.68
+Discount (50%): $693.84
+Shipping: $148.90
+Total: $842.74
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-MG1768058-41219

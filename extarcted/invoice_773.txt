@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 25321
+
+Date: Feb 28 2012
+Bill To: Ship To: Ship Mode: First Class
+Paul Stevenson Seoul, Seoul, South
+Korea Balance Due: $3,318.58
+
+Item Quantity Rate Amount
+
+Eldon Door Stop, Black 10 $401.28 $4,012.80
+Furnishings, Furniture, FUR-FU-4040
+
+Subtotal: $4,012.80
+Discount (20%): $802.56
+Shipping: $108.34
+Total: $3,318.58
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-PS18970118-40967

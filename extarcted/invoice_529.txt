@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 42056
+
+Bill To:
+Jason Gross
+Ship To:
+Ulan Bator,
+Ulaanbaatar,
+Mongolia
+Date:
+Ship Mode:
+Balance Due:
+Jun 24 2012
+Standard Class
+$1,904.53
+
+Item Quantity Rate Amount
+
+Enermax Memory Card, USB 4 $458.40 $1,833.60
+Accessories, Technology, TEC-AC-4166
+
+Subtotal:
+Shipping:
+Total:
+$1,833.60
+$70.93
+$1,904.53
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MG-2012-JG531084-41084

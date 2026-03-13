@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 30038
+
+Bill To:
+Robert Dilbeck
+Ship To:
+Kawasaki, Kanagawa,
+Japan
+Date:
+Ship Mode:
+Balance Due:
+Dec 15 2012
+Standard Class
+$4,309.97
+
+Item Quantity Rate Amount
+
+Office Star Executive Leather Armchair, Red 3 $1,409.04 $4,227.12
+Chairs, Furniture, FUR-CH-5443
+
+Subtotal:
+Shipping:
+Total:
+$4,227.12
+$82.85
+$4,309.97
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-RD1966066-41258

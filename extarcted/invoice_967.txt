@@ -1,0 +1,28 @@
+SuperStore INVOICE
+# 43613
+
+Bill To:
+Tom Stivers
+Ship To:
+Qom, Qom, Iran
+Date:
+Ship Mode:
+Balance Due:
+Feb 24 2012
+First Class
+$790.26
+
+Item Quantity Rate Amount
+
+Cisco Smart Phone, with Caller ID 1 $654.24 $654.24
+Phones, Technology, TEC-PH-3807
+
+Subtotal: $654.24
+Shipping: $136.02
+Total: $790.26
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IR-2012-TS1143060-40963

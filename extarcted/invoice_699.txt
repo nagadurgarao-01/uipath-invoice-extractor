@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 21077
+
+Date: Oct 31 2012
+Bill To: Ship To: Ship Mode: First Class
+Mike Kennedy Seoul, Seoul, South
+Korea Balance Due: $649.86
+
+Item Quantity Rate Amount
+
+Rogers File Cart, Single Width 4 $283.26 $1,133.04
+Storage, Office Supplies, OFF-ST-5693
+
+Subtotal: $1,133.04
+Discount (50%): $566.52
+Shipping: $83.34
+Total: $649.86
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-MK18160118-41213

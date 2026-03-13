@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 18296
+
+Date: Aug 25 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Jack Lebron Villeurbanne,
+Auvergne-Rhône- Balance Due: $10,118.68
+Alpes, France
+
+Item Quantity Rate Amount
+
+Cuisinart Refrigerator, White 5 $2,223.99 $11,119.95
+Appliances, Office Supplies, OFF-AP-3871
+
+Subtotal: $11,119.95
+Discount (10%): $1,112.00
+Shipping: $110.73
+Total: $10,118.68
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-JL1513045-41146

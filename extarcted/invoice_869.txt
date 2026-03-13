@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 24394
+
+Bill To:
+Sarah Bern
+Ship To:
+Gold Coast,
+Queensland,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Dec 28 2012
+Second Class
+$652.46
+
+Item Quantity Rate Amount
+
+Motorola Smart Phone, Cordless 1 $578.50 $578.50
+Phones, Technology, TEC-PH-5267
+
+Subtotal: $578.50
+Discount (10%): $57.85
+Shipping: $131.81
+Total: $652.46
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-SB201707-41271

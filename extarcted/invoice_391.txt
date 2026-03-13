@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 23088
+
+Date: Feb 01 2013
+Bill To: Ship To: Ship Mode: Standard Class
+Deanra Eno Perth, Western
+Australia, Australia Balance Due: $3,516.18
+
+Item Quantity Rate Amount
+
+Chromcraft Training Table, Rectangular 5 $985.11 $4,925.55
+Tables, Furniture, FUR-TA-3775
+
+Subtotal: $4,925.55
+Discount (30%): $1,477.67
+Shipping: $68.30
+Total: $3,516.18
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2013-DE132557-41306

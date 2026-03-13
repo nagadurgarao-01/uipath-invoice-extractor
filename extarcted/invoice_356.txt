@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 43619
+
+Bill To:
+Cynthia Voltz
+Ship To:
+Istanbul, Istanbul,
+Turkey
+Date:
+Ship Mode:
+Balance Due:
+Sep 07 2012
+Second Class
+$2,982.05
+
+Item Quantity Rate Amount
+
+Harbour Creations Executive Leather Armchair, Adjustable 6 $1,142.64 $6,855.84
+Chairs, Furniture, FUR-CH-4530
+
+Subtotal: $6,855.84
+Discount (60%): $4,113.50
+Shipping: $239.71
+Total: $2,982.05
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : TU-2012-CV2805134-41159

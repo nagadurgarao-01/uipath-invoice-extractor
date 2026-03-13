@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 10052
+
+Date: May 16 2012
+Bill To: Ship To: Ship Mode: Second Class
+Jill Matthias Ponte Nova, Minas
+Gerais, Brazil Balance Due: $1,822.60
+
+Item Quantity Rate Amount
+
+Nokia Smart Phone, Full Size 5 $849.80 $4,249.00
+Phones, Technology, TEC-PH-5355
+
+Subtotal: $4,249.00
+Discount (60%): $2,549.40
+Shipping: $123.00
+Total: $1,822.60
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-JM1558018-41045

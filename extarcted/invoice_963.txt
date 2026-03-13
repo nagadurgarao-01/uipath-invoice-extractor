@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 49660
+
+Bill To:
+Tom Ashbrook
+Ship To:
+Silivri, Istanbul,
+Turkey
+Date:
+Ship Mode:
+Balance Due:
+Feb 21 2013
+Standard Class
+$5,640.75
+
+Item Quantity Rate Amount
+
+Office Star Swivel Stool, Adjustable 14 $988.01 $13,832.11
+Chairs, Furniture, FUR-CH-5454
+
+Subtotal: $13,832.11
+Discount (60%): $8,299.27
+Shipping: $107.91
+Total: $5,640.75
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : TU-2013-TA11385134-41326

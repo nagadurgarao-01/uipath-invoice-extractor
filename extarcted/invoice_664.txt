@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 47346
+
+Bill To:
+Maureen Gnade
+Ship To:
+Mecca, Makkah,
+Saudi Arabia
+Date:
+Ship Mode:
+Balance Due:
+Mar 06 2012
+Standard Class
+$10,256.14
+
+Item Quantity Rate Amount
+
+Logitech Memory Card, Erganomic 10 $1,011.90 $10,119.00
+Accessories, Technology, TEC-AC-5122
+
+Subtotal:
+Shipping:
+Total:
+$10,119.00
+$137.14
+$10,256.14
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SA-2012-MG7695110-40974

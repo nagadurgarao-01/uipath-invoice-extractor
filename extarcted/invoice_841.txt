@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 9595
+
+Date: Feb 17 2013
+Bill To: Ship To: Ship Mode: Standard Class
+Ross Baird Valinhos, São Paulo,
+Brazil Balance Due: $4,873.22
+
+Item Quantity Rate Amount
+
+Smead Lockers, Industrial 6 $795.60 $4,773.60
+Storage, Office Supplies, OFF-ST-6047
+
+Subtotal:
+Shipping:
+Total:
+$4,773.60
+$99.62
+$4,873.22
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2013-RB1979518-41322

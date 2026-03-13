@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 26376
+
+Bill To:
+Stefania Perrino
+Ship To:
+Chittagong,
+Chittagong,
+Bangladesh
+Date:
+Ship Mode:
+Balance Due:
+Dec 19 2012
+Standard Class
+$12,273.59
+
+Item Quantity Rate Amount
+
+Canon Fax and Copier, High-Speed 8 $1,516.32 $12,130.56
+Copiers, Technology, TEC-CO-3684
+
+Subtotal:
+Shipping:
+Total:
+$12,130.56
+$143.03
+$12,273.59
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SP2062011-41262

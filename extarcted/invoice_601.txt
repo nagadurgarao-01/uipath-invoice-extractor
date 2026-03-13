@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 20303
+
+Bill To:
+Kean Nguyen
+Ship To:
+Sydney, New South
+Wales, Australia
+Date:
+Ship Mode:
+Balance Due:
+Jan 03 2012
+Same Day
+$373.81
+
+Item Quantity Rate Amount
+
+Hoover Microwave, White 1 $276.10 $276.10
+Appliances, Office Supplies, OFF-AP-4733
+
+Subtotal: $276.10
+Discount (10%): $27.61
+Shipping: $125.32
+Total: $373.81
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-KN164507-40911

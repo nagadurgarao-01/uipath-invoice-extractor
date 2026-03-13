@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 16013
+
+Bill To:
+Anthony O'Donnell
+Ship To:
+Doncaster, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Dec 25 2012
+Standard Class
+$5,927.89
+
+Item Quantity Rate Amount
+
+Ikea Library with Doors, Metal 4 $1,451.40 $5,805.60
+Bookcases, Furniture, FUR-BO-4860
+
+Subtotal:
+Shipping:
+Total:
+$5,805.60
+$122.29
+$5,927.89
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-AO10810139-41268

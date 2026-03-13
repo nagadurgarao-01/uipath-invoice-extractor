@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 12655
+
+Bill To:
+Astrea Jones
+Ship To:
+Paris, Ile-de-France,
+France
+Date:
+Ship Mode:
+Balance Due:
+Feb 06 2013
+Standard Class
+$4,002.41
+
+Item Quantity Rate Amount
+
+Rubbermaid Frame, Erganomic 6 $651.06 $3,906.36
+Furnishings, Furniture, FUR-FU-5730
+
+Subtotal:
+Shipping:
+Total:
+$3,906.36
+$96.05
+$4,002.41
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-AJ1096045-41311

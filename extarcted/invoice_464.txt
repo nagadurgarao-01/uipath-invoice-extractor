@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 22290
+
+Date: Jun 06 2012
+Bill To: Ship To: Ship Mode: First Class
+Eugene Hildebrand Bilaspur, Uttar
+Pradesh, India Balance Due: $1,245.46
+
+Item Quantity Rate Amount
+
+HP Ink, Laser 3 $386.10 $1,158.30
+Copiers, Technology, TEC-CO-4780
+
+Subtotal:
+Shipping:
+Total:
+$1,158.30
+$87.16
+$1,245.46
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-EH1412558-41066

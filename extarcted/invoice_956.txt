@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 48962
+
+Date: May 02 2012
+Bill To: Ship To: Ship Mode: First Class
+Toby Ritter Dar es Salaam, Dar
+Es Salaam, Tanzania Balance Due: $1,491.18
+
+Item Quantity Rate Amount
+
+Hewlett Fax Machine, Color 2 $642.72 $1,285.44
+Copiers, Technology, TEC-CO-4575
+
+Subtotal:
+Shipping:
+Total:
+$1,285.44
+$205.74
+$1,491.18
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : TZ-2012-TR11325129-41031

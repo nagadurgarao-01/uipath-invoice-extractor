@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 2293
+
+Date: Apr 03 2012
+Bill To: Ship To: Ship Mode: Same Day
+Liz Preis Bogotá, Bogota,
+Colombia Balance Due: $3,635.65
+
+Item Quantity Rate Amount
+
+Canon Ink, Digital 6 $585.99 $3,515.91
+Copiers, Technology, TEC-CO-3695
+
+Subtotal: $3,515.91
+Discount (0.2%): $7.03
+Shipping: $126.77
+Total: $3,635.65
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-LP1709528-41002

@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 18705
+
+Date: Feb 07 2013
+Bill To: Ship To: Ship Mode: Same Day
+John Murray Givors, Auvergne-
+Rhône-Alpes, France Balance Due: $1,342.79
+
+Item Quantity Rate Amount
+
+Cisco Audio Dock, with Caller ID 3 $464.28 $1,392.84
+Phones, Technology, TEC-PH-3787
+
+Subtotal: $1,392.84
+Discount (15%): $208.93
+Shipping: $158.88
+Total: $1,342.79
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-JM1586545-41312

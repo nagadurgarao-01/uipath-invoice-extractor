@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 28019
+
+Date: Jan 22 2013
+Bill To: Ship To: Ship Mode: Second Class
+Rose O'Brian Kollam, Kerala, India
+Balance Due: $13,311.96
+
+Item Quantity Rate Amount
+
+KitchenAid Refrigerator, Black 5 $2,636.85 $13,184.25
+Appliances, Office Supplies, OFF-AP-4960
+
+Subtotal:
+Shipping:
+Total:
+$13,184.25
+$127.71
+$13,311.96
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-RO1978058-41296

@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 31906
+
+Bill To:
+Andrew Roberts
+Ship To:
+19134, Philadelphia,
+Pennsylvania, United
+States
+Date:
+Ship Mode:
+Balance Due:
+May 22 2012
+Standard Class
+$71.11
+
+Item Quantity Rate Amount
+
+Motorola L804 2 $55.19 $110.38
+Phones, Technology, TEC-PH-5257
+
+Subtotal: $110.38
+Discount (40%): $44.15
+Shipping: $4.88
+Total: $71.11
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-AR10510140-41051

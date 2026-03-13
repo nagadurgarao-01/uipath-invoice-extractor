@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 28676
+
+Bill To:
+Ricardo Emerson
+Ship To:
+Albany, Western
+Australia, Australia
+Date:
+Ship Mode:
+Balance Due:
+Dec 21 2012
+Standard Class
+$19,214.37
+
+Item Quantity Rate Amount
+
+Barricks Computer Table, with Bottom Storage 9 $3,024.19 $27,217.70
+Tables, Furniture, FUR-TA-3342
+
+Subtotal: $27,217.70
+Discount (30%): $8,165.31
+Shipping: $161.98
+Total: $19,214.37
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-RE194057-41264

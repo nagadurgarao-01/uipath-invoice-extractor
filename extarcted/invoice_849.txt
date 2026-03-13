@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 3774
+
+Date: Nov 10 2012
+Bill To: Ship To: Ship Mode: Same Day
+Russell D'Ascenzo Chinautla,
+Guatemala, Balance Due: $2,573.17
+Guatemala
+
+Item Quantity Rate Amount
+
+Hewlett Ink, Laser 5 $494.61 $2,473.04
+Copiers, Technology, TEC-CO-4582
+
+Subtotal: $2,473.04
+Discount (0.2%): $4.95
+Shipping: $105.08
+Total: $2,573.17
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-RD1993051-41223

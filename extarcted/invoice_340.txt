@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 23720
+
+Bill To:
+Corey Catlett
+Ship To:
+Ninghai, Shandong,
+China
+Date:
+Ship Mode:
+Balance Due:
+Jul 15 2012
+Standard Class
+$24,372.29
+
+Item Quantity Rate Amount
+
+Bush Stackable Bookrack, Mobile 14 $1,729.14 $24,207.96
+Bookcases, Furniture, FUR-BO-3646
+
+Subtotal:
+Shipping:
+Total:
+$24,207.96
+$164.33
+$24,372.29
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-CC1261027-41105

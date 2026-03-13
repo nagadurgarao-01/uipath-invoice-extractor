@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 21580
+
+Date: May 01 2012
+Bill To: Ship To: Ship Mode: First Class
+Jason Klamczynski Suzhou, Anhui,
+China Balance Due: $2,276.84
+
+Item Quantity Rate Amount
+
+KitchenAid Refrigerator, Silver 2 $1,057.38 $2,114.76
+Appliances, Office Supplies, OFF-AP-4962
+
+Subtotal:
+Shipping:
+Total:
+$2,114.76
+$162.08
+$2,276.84
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JK1532527-41030

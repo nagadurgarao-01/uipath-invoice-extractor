@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 48321
+
+Bill To:
+Hallie Redmond
+Ship To:
+Jeddah, Makkah,
+Saudi Arabia
+Date:
+Ship Mode:
+Balance Due:
+Oct 31 2012
+First Class
+$7,190.77
+
+Item Quantity Rate Amount
+
+Stanley Canvas, Blue 12 $593.64 $7,123.68
+Art, Office Supplies, OFF-AR-6105
+
+Subtotal:
+Shipping:
+Total:
+$7,123.68
+$67.09
+$7,190.77
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SA-2012-HR4770110-41213

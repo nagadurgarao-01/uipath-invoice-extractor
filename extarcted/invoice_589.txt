@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 45011
+
+Bill To:
+Justin Deggeller
+Ship To:
+Riyadh, Ar Riyad,
+Saudi Arabia
+Date:
+Ship Mode:
+Balance Due:
+Jun 22 2012
+Standard Class
+$3,152.71
+
+Item Quantity Rate Amount
+
+Hewlett Fax and Copier, High-Speed 4 $764.28 $3,057.12
+Copiers, Technology, TEC-CO-4573
+
+Subtotal:
+Shipping:
+Total:
+$3,057.12
+$95.59
+$3,152.71
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SA-2012-JD6150110-41082

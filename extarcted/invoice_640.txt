@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 21828
+
+Bill To:
+Logan Haushalter
+Ship To:
+Goyang, Gyeonggi,
+South Korea
+Date:
+Ship Mode:
+Balance Due:
+Aug 02 2012
+Standard Class
+$18,960.90
+
+Item Quantity Rate Amount
+
+Dania Library with Doors, Metal 9 $2,605.39 $23,448.53
+Bookcases, Furniture, FUR-BO-3901
+
+Subtotal: $23,448.53
+Discount (20%): $4,689.71
+Shipping: $202.08
+Total: $18,960.90
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-LH17155118-41123

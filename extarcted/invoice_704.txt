@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 29281
+
+Bill To:
+Mike Vittorini
+Ship To:
+Tongi, Dhaka,
+Bangladesh
+Date:
+Ship Mode:
+Balance Due:
+Mar 02 2012
+Second Class
+$6,674.61
+
+Item Quantity Rate Amount
+
+Harbour Creations Swivel Stool, Adjustable 6 $1,095.66 $6,573.96
+Chairs, Furniture, FUR-CH-4561
+
+Subtotal:
+Shipping:
+Total:
+$6,573.96
+$100.65
+$6,674.61
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-MV1819011-40970

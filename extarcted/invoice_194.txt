@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 20228
+
+Bill To:
+Art Ferguson
+Ship To:
+Ghent, East Flanders,
+Belgium
+Date:
+Ship Mode:
+Balance Due:
+Sep 27 2012
+Standard Class
+$33,846.11
+
+Item Quantity Rate Amount
+
+Hoover Refrigerator, White 8 $4,195.20 $33,561.60
+Appliances, Office Supplies, OFF-AP-4738
+
+Subtotal:
+Shipping:
+Total:
+$33,561.60
+$284.51
+$33,846.11
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-AF1087014-41179

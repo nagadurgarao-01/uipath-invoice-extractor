@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 13599
+
+Bill To:
+Richard Eichhorn
+Ship To:
+Ulm, Baden-
+Württemberg,
+Germany
+Date:
+Ship Mode:
+Balance Due:
+Nov 22 2012
+Standard Class
+$4,154.64
+
+Item Quantity Rate Amount
+
+Konica Phone, Red 7 $583.38 $4,083.66
+Machines, Technology, TEC-MA-5011
+
+Subtotal:
+Shipping:
+Total:
+$4,083.66
+$70.98
+$4,154.64
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-RE1945048-41235

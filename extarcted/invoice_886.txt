@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 17569
+
+Bill To:
+Sean O'Donnell
+Ship To:
+Dudley, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Sep 05 2012
+Standard Class
+$2,316.87
+
+Item Quantity Rate Amount
+
+Breville Stove, White 2 $1,119.36 $2,238.72
+Appliances, Office Supplies, OFF-AP-3581
+
+Subtotal:
+Shipping:
+Total:
+$2,238.72
+$78.15
+$2,316.87
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-SO20335139-41157

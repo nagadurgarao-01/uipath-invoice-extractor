@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 28110
+
+Bill To:
+Emily Phan
+Ship To:
+Jakarta, Jakarta,
+Indonesia
+Date:
+Ship Mode:
+Balance Due:
+May 20 2012
+Second Class
+$16,928.18
+
+Item Quantity Rate Amount
+
+Sauder Library with Doors, Mobile 7 $2,539.88 $17,779.14
+Bookcases, Furniture, FUR-BO-5967
+
+Subtotal: $17,779.14
+Discount (7%): $1,244.54
+Shipping: $393.58
+Total: $16,928.18
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-EP1391559-41049

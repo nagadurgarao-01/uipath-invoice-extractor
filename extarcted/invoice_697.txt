@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 16113
+
+Date: May 31 2012
+Bill To: Ship To: Ship Mode: Second Class
+Mike Caudle Warrington, England,
+United Kingdom Balance Due: $11,357.96
+
+Item Quantity Rate Amount
+
+Enermax Numeric Keypad, Bluetooth 14 $805.56 $11,277.84
+Accessories, Technology, TEC-AC-4178
+
+Subtotal:
+Shipping:
+Total:
+$11,277.84
+$80.12
+$11,357.96
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-MC18130139-41060

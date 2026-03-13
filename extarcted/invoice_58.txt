@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 31900
+
+Bill To:
+Alan Shonely
+Ship To:
+33614, Tampa,
+Florida, United States
+Date:
+Ship Mode:
+Balance Due:
+Mar 14 2012
+Standard Class
+$114.24
+
+Item Quantity Rate Amount
+
+Eldon Expressions Desk Accessory, Wood Photo Frame, 3 $45.70 $137.09
+Mahogany
+Furnishings, Furniture, FUR-FU-4048
+
+Subtotal: $137.09
+Discount (20%): $27.42
+Shipping: $4.57
+Total: $114.24
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AS10240140-40982

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 46338
+
+Bill To:
+Bryan Spruell
+Ship To:
+Luanda, Luanda,
+Angola
+Date:
+Ship Mode:
+Balance Due:
+Oct 09 2012
+Standard Class
+$4,068.61
+
+Item Quantity Rate Amount
+
+Memorex Router, USB 4 $985.68 $3,942.72
+Accessories, Technology, TEC-AC-5226
+
+Subtotal:
+Shipping:
+Total:
+$3,942.72
+$125.89
+$4,068.61
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : AO-2012-BS18004-41191

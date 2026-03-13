@@ -1,0 +1,29 @@
+SuperStore INVOICE
+# 45015
+
+Bill To:
+Justin Deggeller
+Ship To:
+Riyadh, Ar Riyad,
+Saudi Arabia
+Date:
+Ship Mode:
+Balance Due:
+Jun 22 2012
+Standard Class
+$531.32
+
+Item Quantity Rate Amount
+
+Novimex Executive Leather Armchair, Black 1 $457.95 $457.95
+Chairs, Furniture, FUR-CH-5379
+
+Subtotal: $457.95
+Shipping: $73.37
+Total: $531.32
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : SA-2012-JD6150110-41082

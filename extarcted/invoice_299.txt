@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 21621
+
+Bill To:
+Cari Sayre
+Ship To:
+Luoyang, Fujian,
+China
+Date:
+Ship Mode:
+Balance Due:
+Aug 18 2012
+Standard Class
+$9,861.13
+
+Item Quantity Rate Amount
+
+Sauder Library with Doors, Traditional 5 $1,938.15 $9,690.75
+Bookcases, Furniture, FUR-BO-5969
+
+Subtotal:
+Shipping:
+Total:
+$9,690.75
+$170.38
+$9,861.13
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-CS1184527-41139

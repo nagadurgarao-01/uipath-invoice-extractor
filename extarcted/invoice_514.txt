@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 6826
+
+Bill To:
+Hunter Lopez
+Ship To:
+Managua, Managua,
+Nicaragua
+Date:
+Ship Mode:
+Balance Due:
+Jan 21 2012
+Standard Class
+$13,747.17
+
+Item Quantity Rate Amount
+
+Chromcraft Conference Table, Fully Assembled 6 $2,797.25 $16,783.49
+Tables, Furniture, FUR-TA-3764
+
+Subtotal: $16,783.49
+Discount (20%): $3,356.70
+Shipping: $320.38
+Total: $13,747.17
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-HL1504093-40929

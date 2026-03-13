@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 20798
+
+Date: Oct 18 2012
+Bill To: Ship To: Ship Mode: First Class
+Emily Burns Bekasi, Jawa Barat,
+Indonesia Balance Due: $2,960.85
+
+Item Quantity Rate Amount
+
+Ibico Binding Machine, Clear 9 $380.07 $3,420.66
+Binders, Office Supplies, OFF-BI-4815
+
+Subtotal: $3,420.66
+Discount (17%): $581.51
+Shipping: $121.70
+Total: $2,960.85
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-EB1387059-41200

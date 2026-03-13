@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 13998
+
+Date: Jun 20 2012
+Bill To: Ship To: Ship Mode: First Class
+Randy Bradley Dijon, Bourgogne-
+Franche-Comté, Balance Due: $6,507.62
+France
+
+Item Quantity Rate Amount
+
+Harbour Creations Executive Leather Armchair, Adjustable 4 $1,696.25 $6,784.99
+Chairs, Furniture, FUR-CH-4530
+
+Subtotal: $6,784.99
+Discount (10%): $678.50
+Shipping: $401.13
+Total: $6,507.62
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-RB1933045-41080

@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 11645
+
+Bill To:
+Eugene Barchas
+Ship To:
+Leipzig, Saxony,
+Germany
+Date:
+Ship Mode:
+Balance Due:
+Mar 13 2012
+Second Class
+$17,301.93
+
+Item Quantity Rate Amount
+
+Hoover Stove, Red 6 $3,069.74 $18,418.43
+Appliances, Office Supplies, OFF-AP-4743
+
+Subtotal: $18,418.43
+Discount (10%): $1,841.84
+Shipping: $725.34
+Total: $17,301.93
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-EB1411048-40981

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 13242
+
+Bill To:
+Kelly Lampkin
+Ship To:
+Vienna, Vienna,
+Austria
+Date:
+Ship Mode:
+Balance Due:
+Jan 11 2013
+Standard Class
+$6,078.41
+
+Item Quantity Rate Amount
+
+Sharp Copy Machine, Laser 5 $1,195.20 $5,976.00
+Copiers, Technology, TEC-CO-5992
+
+Subtotal:
+Shipping:
+Total:
+$5,976.00
+$102.41
+$6,078.41
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-KL165558-41285

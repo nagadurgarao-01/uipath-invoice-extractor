@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 17190
+
+Date: Dec 13 2012
+Bill To: Ship To: Ship Mode: Second Class
+Ralph Arnett Barcelona, Catalonia,
+Spain Balance Due: $1,099.52
+
+Item Quantity Rate Amount
+
+Sharp Copy Machine, High-Speed 2 $478.80 $957.60
+Copiers, Technology, TEC-CO-5991
+
+Subtotal:
+Shipping:
+Total:
+$957.60
+$141.92
+$1,099.52
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-RA19285120-41256

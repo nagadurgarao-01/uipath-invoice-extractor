@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 23397
+
+Bill To:
+Dionis Lloyd
+Ship To:
+Faridabad, Haryana,
+India
+Date:
+Ship Mode:
+Balance Due:
+Nov 02 2012
+Standard Class
+$4,887.72
+
+Item Quantity Rate Amount
+
+HP Fax Machine, Laser 4 $1,199.76 $4,799.04
+Copiers, Technology, TEC-CO-4776
+
+Subtotal:
+Shipping:
+Total:
+$4,799.04
+$88.68
+$4,887.72
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DL1349558-41215

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 3187
+
+Bill To:
+Brendan Sweed
+Ship To:
+Mejicanos, San
+Salvador, El Salvador
+Date:
+Ship Mode:
+Balance Due:
+Aug 24 2012
+Standard Class
+$6,449.69
+
+Item Quantity Rate Amount
+
+Sauder Stackable Bookrack, Pine 8 $796.48 $6,371.84
+Bookcases, Furniture, FUR-BO-5972
+
+Subtotal:
+Shipping:
+Total:
+$6,371.84
+$77.85
+$6,449.69
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-BS1159039-41145

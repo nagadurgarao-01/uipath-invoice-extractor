@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 30489
+
+Bill To:
+Victoria Wilson
+Ship To:
+Hamilton, Waikato,
+New Zealand
+Date:
+Ship Mode:
+Balance Due:
+Dec 15 2012
+Standard Class
+$4,416.46
+
+Item Quantity Rate Amount
+
+Lesro Training Table, Fully Assembled 4 $1,081.08 $4,324.32
+Tables, Furniture, FUR-TA-5068
+
+Subtotal:
+Shipping:
+Total:
+$4,324.32
+$92.14
+$4,416.46
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-VW2177592-41258

@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 15999
+
+Bill To:
+Andrew Gjertsen
+Ship To:
+La Seyne-sur-Mer,
+Provence-Alpes-Côte
+d'Azur, France
+Date:
+Ship Mode:
+Balance Due:
+Apr 04 2012
+Standard Class
+$12,023.40
+
+Item Quantity Rate Amount
+
+Breville Microwave, White 7 $1,889.06 $13,223.39
+Appliances, Office Supplies, OFF-AP-3573
+
+Subtotal: $13,223.39
+Discount (10%): $1,322.34
+Shipping: $122.35
+Total: $12,023.40
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-AG1049545-41003

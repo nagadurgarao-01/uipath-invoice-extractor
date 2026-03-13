@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 9383
+
+Bill To:
+Gene McClure
+Ship To:
+Managua, Managua,
+Nicaragua
+Date:
+Ship Mode:
+Balance Due:
+Dec 02 2012
+Second Class
+$2,456.26
+
+Item Quantity Rate Amount
+
+Canon Wireless Fax, Digital 3 $755.09 $2,265.26
+Copiers, Technology, TEC-CO-3708
+
+Subtotal: $2,265.26
+Discount (0.2%): $4.53
+Shipping: $195.53
+Total: $2,456.26
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-GM1450093-41245

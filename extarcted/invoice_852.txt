@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 18913
+
+Date: Aug 03 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Ryan Crowe Ashford, England,
+United Kingdom Balance Due: $3,186.50
+
+Item Quantity Rate Amount
+
+Samsung Speaker Phone, with Caller ID 5 $616.20 $3,081.00
+Phones, Technology, TEC-PH-5846
+
+Subtotal:
+Shipping:
+Total:
+$3,081.00
+$105.50
+$3,186.50
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-RC19960139-41124

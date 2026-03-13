@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 6149
+
+Date: May 08 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Don Weiss San Salvador, San
+Salvador, El Salvador Balance Due: $3,813.52
+
+Item Quantity Rate Amount
+
+Enermax Memory Card, USB 7 $534.80 $3,743.60
+Accessories, Technology, TEC-AC-4166
+
+Subtotal:
+Shipping:
+Total:
+$3,743.60
+$69.92
+$3,813.52
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-DW1354039-41037

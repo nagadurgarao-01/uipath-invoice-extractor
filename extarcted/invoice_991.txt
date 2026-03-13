@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 19175
+
+Bill To:
+Valerie Dominguez
+Ship To:
+Northampton,
+England, United
+Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Jan 19 2013
+Standard Class
+$718.64
+
+Item Quantity Rate Amount
+
+Samsung Smart Phone, VoIP 1 $636.24 $636.24
+Phones, Technology, TEC-PH-5841
+
+Subtotal: $636.24
+Shipping: $82.40
+Total: $718.64
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-VD21670139-41293

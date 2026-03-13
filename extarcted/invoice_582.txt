@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 47713
+
+Date: Dec 16 2012
+Bill To: Ship To: Ship Mode: First Class
+Joy Daniels Kaduna, Kaduna,
+Nigeria Balance Due: $942.46
+
+Item Quantity Rate Amount
+
+Hoover Stove, Silver 4 $683.06 $2,732.26
+Appliances, Office Supplies, OFF-AP-4744
+
+Subtotal: $2,732.26
+Discount (70%): $1,912.58
+Shipping: $122.78
+Total: $942.46
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : NI-2012-JD601595-41259

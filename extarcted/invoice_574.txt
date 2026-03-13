@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 18704
+
+Date: Feb 07 2013
+Bill To: Ship To: Ship Mode: Same Day
+John Murray Givors, Auvergne-
+Rhône-Alpes, France Balance Due: $1,660.68
+
+Item Quantity Rate Amount
+
+Fiskars Trimmer, Easy Grip 6 $263.52 $1,581.12
+Supplies, Office Supplies, OFF-SU-4325
+
+Subtotal:
+Shipping:
+Total:
+$1,581.12
+$79.56
+$1,660.68
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2013-JM1586545-41312

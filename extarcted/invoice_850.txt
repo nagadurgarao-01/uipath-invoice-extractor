@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 636
+
+Bill To:
+Russell D'Ascenzo
+Ship To:
+Villa Alemana,
+Valparaíso, Chile
+Date:
+Ship Mode:
+Balance Due:
+Jan 24 2013
+First Class
+$4,950.75
+
+Item Quantity Rate Amount
+
+Smead Lockers, Industrial 6 $795.60 $4,773.60
+Storage, Office Supplies, OFF-ST-6047
+
+Subtotal:
+Shipping:
+Total:
+$4,773.60
+$177.15
+$4,950.75
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2013-RD1993026-41298

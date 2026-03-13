@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 24455
+
+Date: Jun 02 2012
+Bill To: Ship To: Ship Mode: First Class
+Randy Ferguson Jiangyan, Jiangsu,
+China Balance Due: $10,984.31
+
+Item Quantity Rate Amount
+
+Sauder 3-Shelf Cabinet, Mobile 8 $1,353.60 $10,828.80
+Bookcases, Furniture, FUR-BO-5941
+
+Subtotal:
+Shipping:
+Total:
+$10,828.80
+$155.51
+$10,984.31
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-RF1934527-41062

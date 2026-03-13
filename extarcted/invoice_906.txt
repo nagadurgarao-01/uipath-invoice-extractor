@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 22489
+
+Date: Nov 09 2012
+Bill To: Ship To: Ship Mode: First Class
+Steve Carroll Ninghai, Shandong,
+China Balance Due: $1,614.39
+
+Item Quantity Rate Amount
+
+Dania Library with Doors, Traditional 2 $724.80 $1,449.60
+Bookcases, Furniture, FUR-BO-3904
+
+Subtotal:
+Shipping:
+Total:
+$1,449.60
+$164.79
+$1,614.39
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SC2068027-41222

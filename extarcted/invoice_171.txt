@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 37592
+
+Bill To:
+Anthony Jacobs
+Ship To:
+1915, Beverly,
+Massachusetts,
+United States
+Date:
+Ship Mode:
+Balance Due:
+Dec 27 2012
+Standard Class
+$10,554.79
+
+Item Quantity Rate Amount
+
+Hoover Upright Vacuum With Dirt Cup 6 $1,737.18 $10,423.08
+Appliances, Office Supplies, OFF-AP-4750
+
+Subtotal:
+Shipping:
+Total:
+$10,423.08
+$131.71
+$10,554.79
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AJ10780140-41270

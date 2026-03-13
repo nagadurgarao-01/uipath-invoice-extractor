@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 49559
+
+Bill To:
+Cindy Schnelling
+Ship To:
+Ad Diwaniyah, Al
+Qadisiyah, Iraq
+Date:
+Ship Mode:
+Balance Due:
+Jan 21 2013
+Second Class
+$2,316.00
+
+Item Quantity Rate Amount
+
+Hamilton Beach Stove, Silver 2 $1,086.18 $2,172.36
+Appliances, Office Supplies, OFF-AP-4507
+
+Subtotal:
+Shipping:
+Total:
+$2,172.36
+$143.64
+$2,316.00
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IZ-2013-CS249061-41295

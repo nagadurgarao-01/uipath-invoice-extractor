@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 46228
+
+Bill To:
+Paul Gonzalez
+Ship To:
+Yaroslavl', Yaroslavl',
+Russia
+Date:
+Ship Mode:
+Balance Due:
+Mar 30 2012
+Second Class
+$1,311.75
+
+Item Quantity Rate Amount
+
+Hoover Microwave, Black 2 $616.14 $1,232.28
+Appliances, Office Supplies, OFF-AP-4730
+
+Subtotal:
+Shipping:
+Total:
+$1,232.28
+$79.47
+$1,311.75
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : RS-2012-PG8895108-40998

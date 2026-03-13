@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 26496
+
+Bill To:
+Sylvia Foulston
+Ship To:
+Newcastle, New
+South Wales,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Aug 16 2012
+Same Day
+$3,576.76
+
+Item Quantity Rate Amount
+
+SAFCO Swivel Stool, Red 5 $755.73 $3,778.65
+Chairs, Furniture, FUR-CH-5807
+
+Subtotal: $3,778.65
+Discount (10%): $377.87
+Shipping: $175.98
+Total: $3,576.76
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SF209657-41137

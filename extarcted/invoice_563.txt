@@ -1,0 +1,22 @@
+SuperStore INVOICE
+# 48482
+
+Date: Aug 29 2012
+Bill To: Ship To: Ship Mode: Same Day
+Joe Kamberova Vladimir, Vladimir,
+Russia Balance Due: $678.49
+
+Item Quantity Rate Amount
+
+Hoover Stove, Silver 1 $569.22 $569.22
+Appliances, Office Supplies, OFF-AP-4744
+
+Subtotal: $569.22
+Shipping: $109.27
+Total: $678.49
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : RS-2012-JK5730108-41150

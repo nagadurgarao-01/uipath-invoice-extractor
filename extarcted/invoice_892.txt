@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 30887
+
+Date: Aug 17 2012
+Bill To: Ship To: Ship Mode: First Class
+Shahid Hopkins Geraldton, Western
+Australia, Australia Balance Due: $1,278.93
+
+Item Quantity Rate Amount
+
+Fellowes Lockers, Industrial 4 $498.74 $1,994.98
+Storage, Office Supplies, OFF-ST-4267
+
+Subtotal: $1,994.98
+Discount (40%): $797.99
+Shipping: $81.94
+Total: $1,278.93
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-SH203957-41138

@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 29288
+
+Date: Jul 10 2012
+Bill To: Ship To: Ship Mode: Second Class
+Roland Fjeld Yangon, Yangon,
+Myanmar (Burma) Balance Due: $938.14
+
+Item Quantity Rate Amount
+
+Sharp Copy Machine, Color 3 $455.19 $1,365.56
+Copiers, Technology, TEC-CO-5990
+
+Subtotal: $1,365.56
+Discount (37%): $505.26
+Shipping: $77.84
+Total: $938.14
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-RF1973588-41100

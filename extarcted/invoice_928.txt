@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 26495
+
+Bill To:
+Sylvia Foulston
+Ship To:
+Newcastle, New
+South Wales,
+Australia
+Date:
+Ship Mode:
+Balance Due:
+Aug 16 2012
+Same Day
+$922.97
+
+Item Quantity Rate Amount
+
+GlobeWeis Mailers, with clear poly window 5 $189.41 $947.03
+Envelopes, Office Supplies, OFF-EN-4446
+
+Subtotal: $947.03
+Discount (10%): $94.70
+Shipping: $70.64
+Total: $922.97
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SF209657-41137

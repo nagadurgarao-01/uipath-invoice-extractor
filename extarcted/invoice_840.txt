@@ -1,0 +1,29 @@
+SuperStore INVOICE
+# 50119
+
+Bill To:
+Rose O'Brian
+Ship To:
+Algiers, Alger,
+Algeria
+Date:
+Ship Mode:
+Balance Due:
+Feb 25 2012
+Same Day
+$898.52
+
+Item Quantity Rate Amount
+
+Eldon Lockers, Wire Frame 2 $393.96 $787.92
+Storage, Office Supplies, OFF-ST-4081
+
+Subtotal: $787.92
+Shipping: $110.60
+Total: $898.52
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : AG-2012-RO97803-40964

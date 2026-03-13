@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 31134
+
+Bill To:
+Shaun Weien
+Ship To:
+Manukau City,
+Auckland, New
+Zealand
+Date:
+Ship Mode:
+Balance Due:
+May 22 2012
+Second Class
+$1,955.03
+
+Item Quantity Rate Amount
+
+Brother Fax Machine, Color 4 $767.95 $3,071.81
+Copiers, Technology, TEC-CO-3595
+
+Subtotal: $3,071.81
+Discount (40%): $1,228.72
+Shipping: $111.94
+Total: $1,955.03
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-SW2045592-41051

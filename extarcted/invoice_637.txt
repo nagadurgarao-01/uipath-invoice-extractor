@@ -1,0 +1,22 @@
+SuperStore INVOICE
+# 19562
+
+Date: Dec 05 2012
+Bill To: Ship To: Ship Mode: Same Day
+Liz Thompson Hamburg, Hamburg,
+Germany Balance Due: $787.41
+
+Item Quantity Rate Amount
+
+Apple Smart Phone, Cordless 1 $636.30 $636.30
+Phones, Technology, TEC-PH-3147
+
+Subtotal: $636.30
+Shipping: $151.11
+Total: $787.41
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-LT1711048-41248

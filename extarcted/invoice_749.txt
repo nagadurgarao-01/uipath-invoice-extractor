@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 19569
+
+Bill To:
+Pamela Stobb
+Ship To:
+Vienna, Vienna,
+Austria
+Date:
+Ship Mode:
+Balance Due:
+Jul 15 2012
+Second Class
+$1,146.52
+
+Item Quantity Rate Amount
+
+Brother Copy Machine, Laser 2 $523.86 $1,047.72
+Copiers, Technology, TEC-CO-3589
+
+Subtotal:
+Shipping:
+Total:
+$1,047.72
+$98.80
+$1,146.52
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-PS187608-41105

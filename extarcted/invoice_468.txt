@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 49474
+
+Bill To:
+Frank Carlisle
+Ship To:
+Juba, Central
+Equatoria, South
+Sudan
+Date:
+Ship Mode:
+Balance Due:
+Apr 19 2012
+Standard Class
+$2,739.28
+
+Item Quantity Rate Amount
+
+Samsung Audio Dock, with Caller ID 4 $667.32 $2,669.28
+Phones, Technology, TEC-PH-5815
+
+Subtotal:
+Shipping:
+Total:
+$2,669.28
+$70.00
+$2,739.28
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : OD-2012-FC4245119-41018

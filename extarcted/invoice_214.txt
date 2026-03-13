@@ -1,0 +1,31 @@
+SuperStore INVOICE
+# 38318
+
+Bill To:
+Arthur Prichep
+Ship To:
+80219, Denver,
+Colorado, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Aug 22 2012
+Standard Class
+$11.47
+
+Item Quantity Rate Amount
+
+Regeneration Desk Collection 3 $4.22 $12.67
+Furnishings, Furniture, FUR-FU-5679
+
+Subtotal: $12.67
+Discount (20%): $2.53
+Shipping: $1.33
+Total: $11.47
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AP10915140-41143

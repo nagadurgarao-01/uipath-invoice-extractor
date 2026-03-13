@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 12664
+
+Bill To:
+Paul Gonzalez
+Ship To:
+Grosseto, Tuscany,
+Italy
+Date:
+Ship Mode:
+Balance Due:
+Feb 22 2012
+Standard Class
+$944.14
+
+Item Quantity Rate Amount
+
+Konica Printer, Red 3 $476.98 $1,430.95
+Machines, Technology, TEC-MA-5015
+
+Subtotal: $1,430.95
+Discount (40%): $572.38
+Shipping: $85.57
+Total: $944.14
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-PG1889564-40961

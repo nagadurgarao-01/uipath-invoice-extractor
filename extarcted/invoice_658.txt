@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 28870
+
+Bill To:
+Matt Connell
+Ship To:
+Perth, Western
+Australia, Australia
+Date:
+Ship Mode:
+Balance Due:
+Dec 11 2012
+Standard Class
+$3,110.79
+
+Item Quantity Rate Amount
+
+Bush Classic Bookcase, Metal 3 $1,112.78 $3,338.33
+Bookcases, Furniture, FUR-BO-3624
+
+Subtotal: $3,338.33
+Discount (10%): $333.83
+Shipping: $106.29
+Total: $3,110.79
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-MC176057-41254

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 21500
+
+Bill To:
+Eleni McCrary
+Ship To:
+Dehra Dun,
+Uttarakhand, India
+Date:
+Ship Mode:
+Balance Due:
+Feb 03 2013
+Second Class
+$21,894.77
+
+Item Quantity Rate Amount
+
+Safco Classic Bookcase, Pine 7 $3,076.50 $21,535.50
+Bookcases, Furniture, FUR-BO-5762
+
+Subtotal:
+Shipping:
+Total:
+$21,535.50
+$359.27
+$21,894.77
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-EM1381058-41308

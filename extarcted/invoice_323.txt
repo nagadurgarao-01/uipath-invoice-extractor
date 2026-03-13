@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 21707
+
+Bill To:
+Christina DeMoss
+Ship To:
+Amritsar, Punjab,
+India
+Date:
+Ship Mode:
+Balance Due:
+Feb 06 2013
+Standard Class
+$5,210.05
+
+Item Quantity Rate Amount
+
+Hewlett Fax Machine, Color 4 $1,285.44 $5,141.76
+Copiers, Technology, TEC-CO-4575
+
+Subtotal:
+Shipping:
+Total:
+$5,141.76
+$68.29
+$5,210.05
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-CD1228058-41311

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 1815
+
+Bill To:
+Neola Schneider
+Ship To:
+Puebla, Puebla,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+Nov 10 2012
+Standard Class
+$15,707.84
+
+Item Quantity Rate Amount
+
+Motorola Smart Phone, with Caller ID 6 $2,582.16 $15,492.96
+Phones, Technology, TEC-PH-5269
+
+Subtotal:
+Shipping:
+Total:
+$15,492.96
+$214.88
+$15,707.84
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-NS1850582-41223

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 20232
+
+Date: Dec 18 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Jim Kriz Vienna, Vienna,
+Austria Balance Due: $14,009.44
+
+Item Quantity Rate Amount
+
+Safco 3-Shelf Cabinet, Mobile 9 $1,542.24 $13,880.16
+Bookcases, Furniture, FUR-BO-5746
+
+Subtotal:
+Shipping:
+Total:
+$13,880.16
+$129.28
+$14,009.44
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-JK156408-41261

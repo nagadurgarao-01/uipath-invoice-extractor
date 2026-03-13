@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 15376
+
+Date: Nov 02 2012
+Bill To: Ship To: Ship Mode: First Class
+Greg Matthias Amsterdam, North
+Holland, Netherlands Balance Due: $7,414.24
+
+Item Quantity Rate Amount
+
+Hoover Stove, White 7 $1,983.14 $13,881.95
+Appliances, Office Supplies, OFF-AP-4745
+
+Subtotal: $13,881.95
+Discount (50%): $6,940.98
+Shipping: $473.27
+Total: $7,414.24
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-GM1468091-41215

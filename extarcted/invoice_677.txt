@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 15743
+
+Bill To:
+Michael Grace
+Ship To:
+Genk, Limburg,
+Belgium
+Date:
+Ship Mode:
+Balance Due:
+Nov 30 2012
+Standard Class
+$12,726.05
+
+Item Quantity Rate Amount
+
+Belkin Router, Erganomic 7 $1,795.92 $12,571.44
+Accessories, Technology, TEC-AC-3403
+
+Subtotal:
+Shipping:
+Total:
+$12,571.44
+$154.61
+$12,726.05
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-MG1787514-41243

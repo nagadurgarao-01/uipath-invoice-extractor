@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 1235
+
+Bill To:
+Natalie Webber
+Ship To:
+Coacalco, México,
+Mexico
+Date:
+Ship Mode:
+Balance Due:
+Sep 12 2012
+Standard Class
+$3,618.43
+
+Item Quantity Rate Amount
+
+Bevis Conference Table, Rectangular 3 $1,474.13 $4,422.38
+Tables, Furniture, FUR-TA-3421
+
+Subtotal: $4,422.38
+Discount (20%): $884.48
+Shipping: $80.53
+Total: $3,618.43
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-NW1840082-41164

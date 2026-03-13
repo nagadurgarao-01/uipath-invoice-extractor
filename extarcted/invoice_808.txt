@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 30200
+
+Date: Oct 27 2012
+Bill To: Ship To: Ship Mode: Same Day
+Raymond Messe Naihati, West Bengal,
+India Balance Due: $1,821.22
+
+Item Quantity Rate Amount
+
+Tenex Frame, Erganomic 4 $434.40 $1,737.60
+Furnishings, Furniture, FUR-FU-6256
+
+Subtotal:
+Shipping:
+Total:
+$1,737.60
+$83.62
+$1,821.22
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-RM1937558-41209

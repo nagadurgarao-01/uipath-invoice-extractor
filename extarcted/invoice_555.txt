@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 29626
+
+Bill To:
+Jill Stevenson
+Ship To:
+Medan, Sumatera
+Utara, Indonesia
+Date:
+Ship Mode:
+Balance Due:
+Jan 01 2013
+Standard Class
+$14,353.42
+
+Item Quantity Rate Amount
+
+Hoover Stove, White 6 $2,821.72 $16,930.31
+Appliances, Office Supplies, OFF-AP-4745
+
+Subtotal: $16,930.31
+Discount (17%): $2,878.15
+Shipping: $301.26
+Total: $14,353.42
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2013-JS1559559-41275

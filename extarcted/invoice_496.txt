@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 6712
+
+Date: Mar 07 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Greg Tran San Salvador, San
+Salvador, El Salvador Balance Due: $25,841.94
+
+Item Quantity Rate Amount
+
+Harbour Creations Executive Leather Armchair, Red 9 $2,855.16 $25,696.44
+Chairs, Furniture, FUR-CH-4532
+
+Subtotal:
+Shipping:
+Total:
+$25,696.44
+$145.50
+$25,841.94
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-GT1471039-40975

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 42416
+
+Bill To:
+Hunter Glantz
+Ship To:
+Alexandria, Al
+Iskandariyah, Egypt
+Date:
+Ship Mode:
+Balance Due:
+Apr 13 2012
+Standard Class
+$3,341.58
+
+Item Quantity Rate Amount
+
+Breville Blender, Silver 6 $541.44 $3,248.64
+Appliances, Office Supplies, OFF-AP-3564
+
+Subtotal:
+Shipping:
+Total:
+$3,248.64
+$92.94
+$3,341.58
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : EG-2012-HG502538-41012

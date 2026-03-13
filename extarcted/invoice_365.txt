@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 29912
+
+Bill To:
+Dario Medina
+Ship To:
+Bhavnagar, Gujarat,
+India
+Date:
+Ship Mode:
+Balance Due:
+Aug 21 2012
+Standard Class
+$5,916.24
+
+Item Quantity Rate Amount
+
+Motorola Smart Phone, Cordless 3 $1,928.34 $5,785.02
+Phones, Technology, TEC-PH-5267
+
+Subtotal:
+Shipping:
+Total:
+$5,785.02
+$131.22
+$5,916.24
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-DM1295558-41142

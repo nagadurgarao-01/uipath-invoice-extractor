@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 27071
+
+Bill To:
+Erica Hackney
+Ship To:
+Pune, Maharashtra,
+India
+Date:
+Ship Mode:
+Balance Due:
+Oct 05 2012
+Standard Class
+$6,866.12
+
+Item Quantity Rate Amount
+
+Apple Signal Booster, Full Size 7 $965.58 $6,759.06
+Phones, Technology, TEC-PH-3144
+
+Subtotal:
+Shipping:
+Total:
+$6,759.06
+$107.06
+$6,866.12
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-EH1399058-41187

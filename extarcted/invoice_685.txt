@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 22561
+
+Date: Feb 09 2013
+Bill To: Ship To: Ship Mode: First Class
+Michelle Arnett Medan, Sumatera
+Utara, Indonesia Balance Due: $7,666.41
+
+Item Quantity Rate Amount
+
+Konica Card Printer, Red 8 $1,144.20 $9,153.64
+Machines, Technology, TEC-MA-5003
+
+Subtotal: $9,153.64
+Discount (17%): $1,556.12
+Shipping: $68.89
+Total: $7,666.41
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-MA1799559-41314

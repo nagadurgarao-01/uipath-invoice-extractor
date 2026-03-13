@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 39300
+
+Bill To:
+Anna Andreadi
+Ship To:
+1852, Lowell,
+Massachusetts,
+United States
+Date:
+Ship Mode:
+Balance Due:
+Nov 30 2012
+First Class
+$606.34
+
+Item Quantity Rate Amount
+
+Cisco IP Phone 7961G VoIP phone - Dark gray 2 $271.90 $543.80
+Phones, Technology, TEC-PH-3795
+
+Subtotal: $543.80
+Shipping: $62.54
+Total: $606.34
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AA10645140-41243

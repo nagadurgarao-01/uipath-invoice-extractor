@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 24689
+
+Date: Nov 03 2012
+Bill To: Ship To: Ship Mode: Second Class
+Jason Klamczynski Jiangyou, Sichuan,
+China Balance Due: $7,274.75
+
+Item Quantity Rate Amount
+
+Hewlett Ink, High-Speed 7 $1,028.16 $7,197.12
+Copiers, Technology, TEC-CO-4581
+
+Subtotal:
+Shipping:
+Total:
+$7,197.12
+$77.63
+$7,274.75
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-JK1532527-41216

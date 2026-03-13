@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 24939
+
+Date: Jun 07 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Sean Wendt Depok, Jawa Barat,
+Indonesia Balance Due: $7,426.59
+
+Item Quantity Rate Amount
+
+Cisco Smart Phone, Full Size 4 $2,166.90 $8,667.59
+Phones, Technology, TEC-PH-3806
+
+Subtotal: $8,667.59
+Discount (17%): $1,473.49
+Shipping: $232.49
+Total: $7,426.59
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SW2035059-41067

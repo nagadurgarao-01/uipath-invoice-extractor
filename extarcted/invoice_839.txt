@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 50118
+
+Bill To:
+Rose O'Brian
+Ship To:
+Algiers, Alger,
+Algeria
+Date:
+Ship Mode:
+Balance Due:
+Feb 25 2012
+Same Day
+$1,467.85
+
+Item Quantity Rate Amount
+
+Epson Inkjet, Durable 2 $613.26 $1,226.52
+Machines, Technology, TEC-MA-4197
+
+Subtotal:
+Shipping:
+Total:
+$1,226.52
+$241.33
+$1,467.85
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : AG-2012-RO97803-40964

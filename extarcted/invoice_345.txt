@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 4723
+
+Bill To:
+Corey-Lock
+Ship To:
+Carora, Lara,
+Venezuela
+Date:
+Ship Mode:
+Balance Due:
+Jun 19 2012
+First Class
+$1,553.05
+
+Item Quantity Rate Amount
+
+Samsung Smart Phone, Full Size 3 $764.93 $2,294.78
+Phones, Technology, TEC-PH-5840
+
+Subtotal: $2,294.78
+Discount (40%): $917.91
+Shipping: $176.18
+Total: $1,553.05
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-Co12640143-41079

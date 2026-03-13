@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 27048
+
+Date: Nov 29 2012
+Bill To: Ship To: Ship Mode: Same Day
+Paul Gonzalez Jiangmen,
+Guangdong, China Balance Due: $2,374.78
+
+Item Quantity Rate Amount
+
+Ames Mailers, Set of 50 8 $286.80 $2,294.40
+Envelopes, Office Supplies, OFF-EN-3102
+
+Subtotal:
+Shipping:
+Total:
+$2,294.40
+$80.38
+$2,374.78
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-PG1889527-41242

@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 15531
+
+Date: Sep 07 2012
+Bill To: Ship To: Ship Mode: Same Day
+David Philippe Bordeaux, Aquitaine-
+Limousin-Poitou- Balance Due: $9,127.02
+Charentes, France
+
+Item Quantity Rate Amount
+
+Hoover Microwave, Red 6 $1,666.66 $9,999.94
+Appliances, Office Supplies, OFF-AP-4731
+
+Subtotal: $9,999.94
+Discount (10%): $999.99
+Shipping: $127.07
+Total: $9,127.02
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-DP1316545-41159

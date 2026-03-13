@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 15210
+
+Date: Dec 19 2012
+Bill To: Ship To: Ship Mode: Second Class
+Trudy Brown Bayonne, Aquitaine-
+Limousin-Poitou- Balance Due: $2,637.43
+Charentes, France
+
+Item Quantity Rate Amount
+
+Sauder Floating Shelf Set, Pine 4 $705.35 $2,821.39
+Bookcases, Furniture, FUR-BO-5961
+
+Subtotal: $2,821.39
+Discount (10%): $282.14
+Shipping: $98.18
+Total: $2,637.43
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-TB2162545-41262

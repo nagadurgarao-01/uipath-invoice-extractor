@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 40955
+
+Bill To:
+Adam Shillingsburg
+Ship To:
+10035, New York City,
+New York, United
+States
+Date:
+Ship Mode:
+Balance Due:
+Sep 21 2012
+Standard Class
+$2,150.86
+
+Item Quantity Rate Amount
+
+Office Star - Mid Back Dual function Ergonomic High Back Chair 4 $579.53 $2,318.11
+with 2-Way Adjustable Arms
+Chairs, Furniture, FUR-CH-5430
+
+Subtotal: $2,318.11
+Discount (10%): $231.81
+Shipping: $64.56
+Total: $2,150.86
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : CA-2012-AS10090140-41173

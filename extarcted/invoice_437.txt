@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 13561
+
+Date: Sep 07 2012
+Bill To: Ship To: Ship Mode: Second Class
+Elpida Rittenbach Lugo, Galicia, Spain
+Balance Due: $3,803.66
+
+Item Quantity Rate Amount
+
+Fellowes Trays, Wire Frame 9 $457.33 $4,115.93
+Storage, Office Supplies, OFF-ST-4296
+
+Subtotal: $4,115.93
+Discount (10%): $411.59
+Shipping: $99.32
+Total: $3,803.66
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-ER13855120-41159

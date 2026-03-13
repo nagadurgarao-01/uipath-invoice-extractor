@@ -1,0 +1,24 @@
+SuperStore INVOICE
+# 17047
+
+Date: Jun 09 2012
+Bill To: Ship To: Ship Mode: First Class
+Marc Crier Lille, Nord-Pas-de-
+Calais-Picardie, Balance Due: $2,462.58
+France
+
+Item Quantity Rate Amount
+
+KitchenAid Microwave, Red 3 $837.86 $2,513.59
+Appliances, Office Supplies, OFF-AP-4957
+
+Subtotal: $2,513.59
+Discount (10%): $251.36
+Shipping: $200.35
+Total: $2,462.58
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-MC1727545-41069

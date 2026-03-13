@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 27639
+
+Bill To:
+Steve Carroll
+Ship To:
+Phnom Penh, Phnom
+Penh, Cambodia
+Date:
+Ship Mode:
+Balance Due:
+Mar 07 2012
+Standard Class
+$4,069.53
+
+Item Quantity Rate Amount
+
+Chromcraft Computer Table, with Bottom Storage 3 $1,330.29 $3,990.87
+Tables, Furniture, FUR-TA-3762
+
+Subtotal:
+Shipping:
+Total:
+$3,990.87
+$78.66
+$4,069.53
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-SC2068021-40975

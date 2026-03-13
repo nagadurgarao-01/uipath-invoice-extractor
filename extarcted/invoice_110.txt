@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 21464
+
+Bill To:
+Andrew Roberts
+Ship To:
+Jining, Inner
+Mongolia, China
+Date:
+Ship Mode:
+Balance Due:
+Dec 23 2012
+Standard Class
+$16,603.70
+
+Item Quantity Rate Amount
+
+Cisco Smart Phone, with Caller ID 5 $3,271.20 $16,356.00
+Phones, Technology, TEC-PH-3807
+
+Subtotal:
+Shipping:
+Total:
+$16,356.00
+$247.70
+$16,603.70
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2012-AR1051027-41266

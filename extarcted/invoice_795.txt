@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 5569
+
+Date: Jan 07 2013
+Bill To: Ship To: Ship Mode: Standard Class
+Phillip Flathmann Reynosa,
+Tamaulipas, Mexico Balance Due: $15,237.75
+
+Item Quantity Rate Amount
+
+Sauder Classic Bookcase, Traditional 9 $2,092.75 $18,834.77
+Bookcases, Furniture, FUR-BO-5951
+
+Subtotal: $18,834.77
+Discount (20%): $3,766.95
+Shipping: $169.93
+Total: $15,237.75
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2013-PF1922582-41281

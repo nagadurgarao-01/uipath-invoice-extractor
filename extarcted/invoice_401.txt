@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 22711
+
+Date: Feb 23 2013
+Bill To: Ship To: Ship Mode: Standard Class
+Denise Leinenbach Nagpur, Maharashtra,
+India Balance Due: $16,225.17
+
+Item Quantity Rate Amount
+
+Samsung Smart Phone, Full Size 5 $3,187.20 $15,936.00
+Phones, Technology, TEC-PH-5840
+
+Subtotal:
+Shipping:
+Total:
+$15,936.00
+$289.17
+$16,225.17
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-DL1333058-41328

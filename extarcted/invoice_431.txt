@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 14641
+
+Date: Feb 02 2012
+Bill To: Ship To: Ship Mode: Second Class
+Ed Braxton Seville, Andalusía,
+Spain Balance Due: $606.67
+
+Item Quantity Rate Amount
+
+Cisco Smart Phone, Full Size 1 $587.41 $587.41
+Phones, Technology, TEC-PH-3806
+
+Subtotal: $587.41
+Discount (10%): $58.74
+Shipping: $78.00
+Total: $606.67
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-EB13705120-40941

@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 14005
+
+Date: May 02 2012
+Bill To: Ship To: Ship Mode: Second Class
+Muhammed Bremen, Bremen,
+MacIntyre Germany Balance Due: $3,845.05
+
+Item Quantity Rate Amount
+
+Apple Headset, Cordless 7 $532.77 $3,729.39
+Phones, Technology, TEC-PH-3132
+
+Subtotal:
+Shipping:
+Total:
+$3,729.39
+$115.66
+$3,845.05
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-MM1828048-41031

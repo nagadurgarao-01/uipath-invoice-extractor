@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 20233
+
+Date: Dec 18 2012
+Bill To: Ship To: Ship Mode: Standard Class
+Jim Kriz Vienna, Vienna,
+Austria Balance Due: $4,301.41
+
+Item Quantity Rate Amount
+
+Office Star Executive Leather Armchair, Adjustable 3 $1,395.00 $4,185.00
+Chairs, Furniture, FUR-CH-5441
+
+Subtotal:
+Shipping:
+Total:
+$4,185.00
+$116.41
+$4,301.41
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-JK156408-41261

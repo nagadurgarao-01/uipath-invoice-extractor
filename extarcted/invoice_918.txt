@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 20955
+
+Bill To:
+Stuart Calhoun
+Ship To:
+Bhilai, Chhattisgarh,
+India
+Date:
+Ship Mode:
+Balance Due:
+Feb 05 2013
+Standard Class
+$19,302.32
+
+Item Quantity Rate Amount
+
+Safco Library with Doors, Pine 7 $2,737.98 $19,165.86
+Bookcases, Furniture, FUR-BO-5787
+
+Subtotal:
+Shipping:
+Total:
+$19,165.86
+$136.46
+$19,302.32
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IN-2013-SC2080058-41310

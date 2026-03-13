@@ -1,0 +1,25 @@
+SuperStore INVOICE
+# 11713
+
+Date: Jun 06 2012
+Bill To: Ship To: Ship Mode: First Class
+Jim Sink Worcester, England,
+United Kingdom Balance Due: $1,600.26
+
+Item Quantity Rate Amount
+
+Dania Floating Shelf Set, Metal 3 $506.43 $1,519.29
+Bookcases, Furniture, FUR-BO-3897
+
+Subtotal:
+Shipping:
+Total:
+$1,519.29
+$80.97
+$1,600.26
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-JS15685139-41066

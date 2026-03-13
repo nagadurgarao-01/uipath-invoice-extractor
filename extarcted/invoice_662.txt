@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 19057
+
+Bill To:
+Maureen Fritzler
+Ship To:
+Marly-le-Roi, Ile-de-
+France, France
+Date:
+Ship Mode:
+Balance Due:
+Dec 14 2012
+Standard Class
+$1,990.15
+
+Item Quantity Rate Amount
+
+Cisco Smart Phone, with Caller ID 2 $1,112.21 $2,224.42
+Phones, Technology, TEC-PH-3807
+
+Subtotal: $2,224.42
+Discount (15%): $333.66
+Shipping: $99.39
+Total: $1,990.15
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-MF1766545-41257

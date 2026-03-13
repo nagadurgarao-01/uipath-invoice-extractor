@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 8859
+
+Bill To:
+Frank Merwin
+Ship To:
+Spanish Town, Saint
+Catherine, Jamaica
+Date:
+Ship Mode:
+Balance Due:
+Nov 03 2012
+Standard Class
+$7,165.76
+
+Item Quantity Rate Amount
+
+Ikea Classic Bookcase, Mobile 5 $1,380.90 $6,904.50
+Bookcases, Furniture, FUR-BO-4849
+
+Subtotal:
+Shipping:
+Total:
+$6,904.50
+$261.26
+$7,165.76
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : MX-2012-FM1429065-41216

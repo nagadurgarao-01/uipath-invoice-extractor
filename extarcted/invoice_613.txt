@@ -1,0 +1,23 @@
+SuperStore INVOICE
+# 4449
+
+Date: Sep 20 2012
+Bill To: Ship To: Ship Mode: Same Day
+Larry Blacks San Juan, San Juan,
+Argentina Balance Due: $1,820.89
+
+Item Quantity Rate Amount
+
+Safco Classic Bookcase, Mobile 4 $705.07 $2,820.29
+Bookcases, Furniture, FUR-BO-5761
+
+Subtotal: $2,820.29
+Discount (40%): $1,128.12
+Shipping: $128.72
+Total: $1,820.89
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : US-2012-LB167355-41172

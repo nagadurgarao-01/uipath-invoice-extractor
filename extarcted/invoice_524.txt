@@ -1,0 +1,30 @@
+SuperStore INVOICE
+# 23609
+
+Bill To:
+James Lanier
+Ship To:
+Bangkok, Bangkok,
+Thailand
+Date:
+Ship Mode:
+Balance Due:
+May 08 2012
+Standard Class
+$2,303.30
+
+Item Quantity Rate Amount
+
+SAFCO Executive Leather Armchair, Adjustable 3 $1,015.98 $3,047.95
+Chairs, Furniture, FUR-CH-5773
+
+Subtotal: $3,047.95
+Discount (27%): $822.95
+Shipping: $78.30
+Total: $2,303.30
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ID-2012-JL15175130-41037

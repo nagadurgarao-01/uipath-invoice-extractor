@@ -1,0 +1,22 @@
+SuperStore INVOICE
+# 13511
+
+Date: Feb 02 2012
+Bill To: Ship To: Ship Mode: Same Day
+Ellis Ballard Rosenheim, Bavaria,
+Germany Balance Due: $450.38
+
+Item Quantity Rate Amount
+
+Brother Wireless Fax, Laser 1 $378.81 $378.81
+Copiers, Technology, TEC-CO-3611
+
+Subtotal: $378.81
+Shipping: $71.57
+Total: $450.38
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : IT-2012-EB1384048-40941

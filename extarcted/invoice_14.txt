@@ -1,0 +1,33 @@
+SuperStore INVOICE
+# 49674
+
+Bill To:
+Aaron Hawkins
+Ship To:
+Kryvyy Rih,
+Dnipropetrovs'k,
+Ukraine
+Date:
+Ship Mode:
+Balance Due:
+Feb 20 2013
+First Class
+$8,376.32
+
+Item Quantity Rate Amount
+
+Hon Rocking Chair, Black 8 $1,025.52 $8,204.16
+Chairs, Furniture, FUR-CH-4682
+
+Subtotal:
+Shipping:
+Total:
+$8,204.16
+$172.16
+$8,376.32
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : UP-2013-AH10030137-41325

@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 14176
+
+Bill To:
+Pamela Stobb
+Ship To:
+Madrid, Madrid,
+Spain
+Date:
+Ship Mode:
+Balance Due:
+Aug 20 2012
+Same Day
+$1,666.58
+
+Item Quantity Rate Amount
+
+Bush Floating Shelf Set, Traditional 3 $513.81 $1,541.43
+Bookcases, Furniture, FUR-BO-3637
+
+Subtotal:
+Shipping:
+Total:
+$1,541.43
+$125.15
+$1,666.58
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-PS18760120-41141

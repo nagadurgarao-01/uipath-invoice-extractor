@@ -1,0 +1,32 @@
+SuperStore INVOICE
+# 14500
+
+Bill To:
+Sandra Flanagan
+Ship To:
+Worcester, England,
+United Kingdom
+Date:
+Ship Mode:
+Balance Due:
+Oct 18 2012
+Standard Class
+$7,051.88
+
+Item Quantity Rate Amount
+
+Sauder Classic Bookcase, Metal 4 $1,741.80 $6,967.20
+Bookcases, Furniture, FUR-BO-5948
+
+Subtotal:
+Shipping:
+Total:
+$6,967.20
+$84.68
+$7,051.88
+
+Notes:
+Thanks for your business!
+
+Terms:
+Order ID : ES-2012-SF20065139-41200
