@@ -27,7 +27,7 @@ PdfAutomachine/
 ├── WriteinExcel.xaml        # Workflow for writing data into Excel
 ├── project.json             # UiPath project configuration
 ├── Sample/                  # Sample invoice PDF files
-├── extracted/               # Extracted text files from invoices
+├── extarcted/               # Extracted text files from invoices
 ├── Output.xlsx              # Final structured output
 ```
 
@@ -36,13 +36,14 @@ PdfAutomachine/
 ## Workflow Process
 
 1. The automation reads invoice PDF files from the **Sample** folder.
-2. The text content of each PDF is extracted.
+2. The text content of each PDF is extracted and saved into the **extarcted** folder.
 3. Relevant fields such as:
 
-   * Invoice Number
-   * Customer Name
+   * File Name
+   * Bill Address
+   * Discount
+   * Total
    * Date
-   * Amount
      are identified using pattern matching.
 4. The extracted data is stored into **Output.xlsx**.
 
@@ -87,9 +88,9 @@ git clone https://github.com/nagadurgarao-01/uipath-invoice-extractor.git
 
 ## Example Output
 
-| Invoice Number | Customer Name | Date        | Amount |
-| -------------- | ------------- | ----------- | ------ |
-| 36258          | Aaron Bergman | Mar 06 2012 | $50.10 |
+| File_Name | Bill_Address  | Discount | Total | Date        |
+| --------- | ------------- | -------- | ----- | ----------- |
+| invoice_Aaron Bergman_36258.pdf | Aaron Bergman | 9.74     | 50.10 | Mar 06 2012 |
 
 ---
 
@@ -108,6 +109,7 @@ git clone https://github.com/nagadurgarao-01/uipath-invoice-extractor.git
 * OCR support for scanned invoices
 * Database integration
 * Automated validation of invoice data
+* Correction of the text extraction directory name (`extarcted` to `extracted`)
 
 ---
 
@@ -115,8 +117,7 @@ git clone https://github.com/nagadurgarao-01/uipath-invoice-extractor.git
 
 **Kothem Naga Durga Rao**
 
-GitHub:
-https://github.com/nagadurgarao-01
+GitHub: https://github.com/nagadurgarao-01
 
 ---
 
